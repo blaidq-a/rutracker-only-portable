@@ -2,6 +2,114 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Hearts of Iron IV (v1.20.1.0.0fd1, Build 26921304) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/CWAelKrS",
+        "https://bzzhr.to/sh1jpkq8mjkq"
+      ],
+      "uploadDate": "2026-11-30T00:59:23Z",
+      "fileSize": "6.01 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/hearts-of-iron-iv-free-download-l2\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/hearts-of-iron-iv-free-download-l2",
+        "base": "Hearts of Iron IV",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Watch_Dogs™ (v1.06.329) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/dB5tbP20",
+        "https://bzzhr.to/tih1vqd4m3nt"
+      ],
+      "uploadDate": "2026-11-30T00:42:26Z",
+      "fileSize": "16.1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/watch-dogs-free-download-7u\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/watch-dogs-free-download-7u",
+        "base": "Watch_Dogs™",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "UNBEATABLE (v2.6.0, Build 24420036) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/rL5JpvHS",
+        "https://bzzhr.to/h8sidw9msu1n"
+      ],
+      "uploadDate": "2026-11-29T22:10:08Z",
+      "fileSize": "11.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/unbeatable-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/unbeatable-free-download",
+        "base": "UNBEATABLE",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Dungeonbound (v1.0.21, Build 26970256) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/ScsYbq88",
+        "https://megadb.net/c33ac84edd3a0019"
+      ],
+      "uploadDate": "2026-11-29T19:43:02Z",
+      "fileSize": "282 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/dungeonbound-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/dungeonbound-free-download",
+        "base": "Dungeonbound",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "ALL WILL FALL (v1.5.5f2, Build 26625304) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/ena8fcGC",
+        "https://megadb.net/c80be980fb2af18d"
+      ],
+      "uploadDate": "2026-11-29T19:17:02Z",
+      "fileSize": "1.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/all-will-fall-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/all-will-fall-free-download",
+        "base": "ALL WILL FALL",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Hotel Architect (v1.1.0.15, Build 26921086) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/roIo75Is",
+        "https://megadb.net/124bdbd9f382b87f"
+      ],
+      "uploadDate": "2026-11-29T19:08:31Z",
+      "fileSize": "1.1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/hotel-architect-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/hotel-architect-free-download",
+        "base": "Hotel Architect",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "No Asteroids (v1.0.7, Build 26947642) (SteamRIP)",
       "uris": [
         "https://megadb.net/e4b0fcb8c598087b",
@@ -47,23 +155,6 @@
       "debug": {
         "page": "https://steamrip.com/arctic-drive-free-download",
         "base": "Arctic Drive",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Dungeonbound (v1.0.19, Build 26849433) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/2afe110bb9a566b6"
-      ],
-      "uploadDate": "2026-11-26T22:21:03Z",
-      "fileSize": "282 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/dungeonbound-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/dungeonbound-free-download",
-        "base": "Dungeonbound",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -456,24 +547,6 @@
       "debug": {
         "page": "https://steamrip.com/slay-the-spire-2-free-download",
         "base": "Slay the Spire 2",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Hearts of Iron IV (v1.20.0, Build 26733403) (SteamRIP)",
-      "uris": [
-        "https://itsfileditchfiles.st/alpha44/a569625f082f7a7c39e1/Hearts-of-Iron4-SteamRIP.com.rar",
-        "https://bzzhr.to/xjjz8ud6my8o"
-      ],
-      "uploadDate": "2026-11-20T21:58:44Z",
-      "fileSize": "6.01 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/hearts-of-iron-iv-free-download-l2\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/hearts-of-iron-iv-free-download-l2",
-        "base": "Hearts of Iron IV",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -24757,24 +24830,6 @@
       }
     },
     {
-      "title": "ALL WILL FALL (v1.3.3, Build 24654363) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/kYyL8L8N",
-        "https://megadb.net/3c117a5e4978dab5"
-      ],
-      "uploadDate": "2026-08-14T22:26:58Z",
-      "fileSize": "2.2 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/all-will-fall-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/all-will-fall-free-download",
-        "base": "ALL WILL FALL",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Spindle (Build 21284142) (SteamRIP)",
       "uris": [
         "https://megadb.net/be18d49579666cd6",
@@ -28083,24 +28138,6 @@
       }
     },
     {
-      "title": "UNBEATABLE (Build 24420036) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/Rseb2X",
-        "https://bzzhr.to/70k9jhqrebjy"
-      ],
-      "uploadDate": "2026-07-28T12:30:31Z",
-      "fileSize": "12.2 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/unbeatable-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/unbeatable-free-download",
-        "base": "UNBEATABLE",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Forsaken Realms: Vahrin's Call (Build 24413366) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/rJBSxP",
@@ -31220,23 +31257,6 @@
       }
     },
     {
-      "title": "Watch_Dogs™ (v1.06.329) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/tih1vqd4m3nt"
-      ],
-      "uploadDate": "2026-07-17T18:28:30Z",
-      "fileSize": "16.1 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/watch-dogs-free-download-7u\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/watch-dogs-free-download-7u",
-        "base": "Watch_Dogs™",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Ghostrunner (v42441_444) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/rlghZ6",
@@ -32178,23 +32198,6 @@
       "debug": {
         "page": "https://steamrip.com/fifa-14-free-download-2u",
         "base": "FIFA 14",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Hotel Architect (v1.0.2, Build 23741912) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/4rcgzgbk2pbw"
-      ],
-      "uploadDate": "2026-07-14T12:20:24Z",
-      "fileSize": "1.2 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/hotel-architect-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/hotel-architect-free-download",
-        "base": "Hotel Architect",
         "kind": "main",
         "section": null,
         "notes": [],
