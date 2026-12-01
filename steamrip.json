@@ -2,6 +2,187 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "NBA 2K27 (v3.0, Build 26799507) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/efs0kl45hsiv"
+      ],
+      "uploadDate": "2026-12-01T02:01:45Z",
+      "fileSize": "106 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/nba-2k27-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/nba-2k27-free-download",
+        "base": "NBA 2K27",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": [
+          {
+            "provider": "GOFILE",
+            "host": "filecrypt",
+            "url": "https://filecrypt.cc/Container/039FDC181D"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV (Build 26978849) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/jbh3bljikqtg"
+      ],
+      "uploadDate": "2026-12-01T01:06:11Z",
+      "fileSize": "65.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/warhammer-40000-dawn-of-war-iv-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/warhammer-40000-dawn-of-war-iv-free-download",
+        "base": "Warhammer 40,000: Dawn of War IV",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Valor Mortis (Build 26954193) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/XyxeSKbR",
+        "https://bzzhr.to/69rk917huidi"
+      ],
+      "uploadDate": "2026-11-30T21:51:08Z",
+      "fileSize": "40.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/valor-mortis-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/valor-mortis-free-download",
+        "base": "Valor Mortis",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Lords of the Fallen (v2.5.666, Build 25055659, Build 26891106) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/WhWGqX80",
+        "https://bzzhr.to/7lccfvduz8f0"
+      ],
+      "uploadDate": "2026-11-30T19:25:14Z",
+      "fileSize": "33.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/lords-of-the-fallen-free-download-1z\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/lords-of-the-fallen-free-download-1z",
+        "base": "Lords of the Fallen",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Flick (v1.0, Build 26777874) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/KkbufdEJ",
+        "https://megadb.net/134ba20bbafcede3"
+      ],
+      "uploadDate": "2026-11-30T19:24:23Z",
+      "fileSize": "2.7 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/flick-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/flick-free-download",
+        "base": "Flick",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "SHRED A BILLION (Build 26910091) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/a28c5b936a8d834b"
+      ],
+      "uploadDate": "2026-11-30T18:50:11Z",
+      "fileSize": "204 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/shred-a-billion-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/shred-a-billion-free-download",
+        "base": "SHRED A BILLION",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Am I Nima (v1.0.8, Build 27021442) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/7cdbb380caf088f1"
+      ],
+      "uploadDate": "2026-11-30T18:42:32Z",
+      "fileSize": "2.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/am-i-nima-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/am-i-nima-free-download",
+        "base": "Am I Nima",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Baldur's Gate 3 (v4.1.1.7631656, Build 25605617) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/vz8t4ewgbzyh",
+        "https://gofile.io/d/hoyUkaX6"
+      ],
+      "uploadDate": "2026-11-30T05:52:30Z",
+      "fileSize": "123 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/baldurs-gate-3-free-download-3p\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/baldurs-gate-3-free-download-3p",
+        "base": "Baldur's Gate 3",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Baldur's Gate 3 (v4.1.1.7631656, Build 25605617) (Language Packs, add-on, requires base game) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/wr1jm7cv6ypv"
+      ],
+      "uploadDate": "2026-11-30T05:52:30Z",
+      "fileSize": "218 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/baldurs-gate-3-free-download-3p\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/baldurs-gate-3-free-download-3p",
+        "base": "Baldur's Gate 3",
+        "kind": "addon",
+        "section": "Language Packs",
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "LIGHTNING RETURNS™: FINAL FANTASY® XIII (Build 6942799) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/sBCFfiXz",
+        "https://bzzhr.to/rjzn89g9wtkv"
+      ],
+      "uploadDate": "2026-11-30T03:34:36Z",
+      "fileSize": "18.6 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/lightning-returns-final-fantasy-xiii-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/lightning-returns-final-fantasy-xiii-free-download",
+        "base": "LIGHTNING RETURNS™: FINAL FANTASY® XIII",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "Hearts of Iron IV (v1.20.1.0.0fd1, Build 26921304) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/CWAelKrS",
@@ -207,23 +388,6 @@
       "debug": {
         "page": "https://steamrip.com/slime-rancher-2-free-download-1k",
         "base": "Slime Rancher 2",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Valor Mortis (Build 26788083) (SteamRIP)",
-      "uris": [
-        "https://itsfileditchfiles.st/alpha45/3bffd169a63b91ee5c6d/Valor-Mortis-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-11-25T16:37:20Z",
-      "fileSize": "40.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/valor-mortis-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/valor-mortis-free-download",
-        "base": "Valor Mortis",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -19738,25 +19902,6 @@
       }
     },
     {
-      "title": "Lords of the Fallen (v2.5.624, Build 25055659) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/3ABnKlop",
-        "https://bzzhr.to/x01nbrt4mzmr",
-        "https://fileditchfiles.st/balpha16/acc0468874a07eb8a387/Lords-of-the-Fallen-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-09-08T03:27:29Z",
-      "fileSize": "33.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/lords-of-the-fallen-free-download-1z\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/lords-of-the-fallen-free-download-1z",
-        "base": "Lords of the Fallen",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Fallen Aces (v0.9.4, Build 25148041) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/23v6sv5h",
@@ -21094,41 +21239,6 @@
       }
     },
     {
-      "title": "Baldur's Gate 3 (v4.1.1.7398727, Build 24532579) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/igmcfg4b7j7l",
-        "https://fileditchfiles.st/balpha5/3c6b25251f3d2b9a00e1/Baldurs-Gate-three-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-09-01T20:47:17Z",
-      "fileSize": "123 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/baldurs-gate-3-free-download-3p\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/baldurs-gate-3-free-download-3p",
-        "base": "Baldur's Gate 3",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Baldur's Gate 3 (v4.1.1.7398727, Build 24532579) (Language Packs, add-on, requires base game) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/ubqvmiq8hohu"
-      ],
-      "uploadDate": "2026-09-01T20:47:17Z",
-      "fileSize": "218 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/baldurs-gate-3-free-download-3p\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/baldurs-gate-3-free-download-3p",
-        "base": "Baldur's Gate 3",
-        "kind": "addon",
-        "section": "Language Packs",
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Lunacid (v2.2.0, Build 24780950) (SteamRIP)",
       "uris": [
         "https://megadb.net/b79d259f2bec4f51",
@@ -21254,30 +21364,6 @@
         "section": null,
         "notes": [],
         "containers": []
-      }
-    },
-    {
-      "title": "NBA 2K27 (v1.0) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/fhedk90azq0o",
-        "https://fileditchfiles.st/balpha10/fd040233780e57a307db/NBA.2K27-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-08-30T20:09:13Z",
-      "fileSize": "102.6 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/nba-2k27-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/nba-2k27-free-download",
-        "base": "NBA 2K27",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": [
-          {
-            "provider": "GOFILE",
-            "host": "filecrypt",
-            "url": "https://filecrypt.cc/Container/FF4C68DE58"
-          }
-        ]
       }
     },
     {
@@ -29400,24 +29486,6 @@
             "url": "https://filecrypt.cc/Container/458AF0AA50"
           }
         ]
-      }
-    },
-    {
-      "title": "LIGHTNING RETURNS™: FINAL FANTASY® XIII (Build 6942799) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/iKB4Db",
-        "https://bzzhr.to/rjzn89g9wtkv"
-      ],
-      "uploadDate": "2026-07-24T19:58:03Z",
-      "fileSize": "18.6 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/lightning-returns-final-fantasy-xiii-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/lightning-returns-final-fantasy-xiii-free-download",
-        "base": "LIGHTNING RETURNS™: FINAL FANTASY® XIII",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
       }
     },
     {
