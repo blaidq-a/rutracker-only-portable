@@ -2,6 +2,117 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Stacklands (v1.5.0.21) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/m4qi6mllw4t7",
+        "https://bzzhr.to/p24ew7uhvtpz"
+      ],
+      "uploadDate": "2026-12-02T02:18:36Z",
+      "fileSize": "305 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/stacklands-free-download-w1\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/stacklands-free-download-w1",
+        "base": "Stacklands",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "OCTOPATH TRAVELER 0 (Build 22012444) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/s9o5qPwi",
+        "https://bzzhr.to/mmvjowi2jqh3"
+      ],
+      "uploadDate": "2026-12-02T02:16:02Z",
+      "fileSize": "6.5 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/octopath-traveler-0-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/octopath-traveler-0-free-download",
+        "base": "OCTOPATH TRAVELER 0",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Schedule I (v0.4.7f12, Build 25796331) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/3tqmfo9ctwv4",
+        "https://itsfileditchfiles.st/balpha28/b5b71504ac0a59fbe46a/Skedule-I-SteamRIP.com.rar"
+      ],
+      "uploadDate": "2026-12-02T02:05:40Z",
+      "fileSize": "2.03 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/schedule-i-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/schedule-i-free-download",
+        "base": "Schedule I",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "DRAGON BALL XENOVERSE 2 (Build 24379893) (Note: Run GDK_Helper.bat, which is located in the game folder.…) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/Cv7fZ3SW",
+        "https://bzzhr.to/vfa16esw9aze",
+        "https://fileditchfiles.st/alpha34/24e0d05a25b5699e4bba/DRAGON.BALL.XENOVERSE.2-SteamRIP.com.rar"
+      ],
+      "uploadDate": "2026-12-02T01:58:48Z",
+      "fileSize": "33.6 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/dragon-ball-xenoverse-2-free-download-p1\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/dragon-ball-xenoverse-2-free-download-p1",
+        "base": "DRAGON BALL XENOVERSE 2",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "INSTALLATION GUIDE 1. Run GDK_Helper.bat , which is located in the game folder. (This step is performed once.) 2. Enable Developer Mode. (Restart your PC if necessary.) (This step is performed once.) Before enabling Developer Mode, read up on what it is online. 3. Install the game. (This step is performed once.) 4. Disable Developer Mode. (This step is performed once.) 5. Launch the game from the Start menu."
+        ],
+        "containers": []
+      }
+    },
+    {
+      "title": "Atomfall (v1.2.2, Build 20373765) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/7HdIxYOT",
+        "https://bzzhr.to/t4hvy5lqfolr"
+      ],
+      "uploadDate": "2026-12-01T13:41:04Z",
+      "fileSize": "57.5 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/atomfall-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/atomfall-free-download",
+        "base": "Atomfall",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Zombies Aren't Real (v0.45.1-5-ge8c1348dd, Build 26920962, Build 26692741) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/01f9e8bd91ec7aa0",
+        "https://bzzhr.to/5qvgxt3b8g9j"
+      ],
+      "uploadDate": "2026-12-01T05:56:36Z",
+      "fileSize": "303 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/zombies-arent-real-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/zombies-arent-real-free-download",
+        "base": "Zombies Aren't Real",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "NBA 2K27 (v3.0, Build 26799507) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/efs0kl45hsiv"
@@ -497,23 +608,6 @@
       "debug": {
         "page": "https://steamrip.com/phantom-blade-zero-free-download",
         "base": "Phantom Blade Zero",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Zombies Aren't Real (Build 26692741) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/eb27eb975a495b4d"
-      ],
-      "uploadDate": "2026-11-23T05:36:52Z",
-      "fileSize": "302 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/zombies-arent-real-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/zombies-arent-real-free-download",
-        "base": "Zombies Aren't Real",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -6910,24 +7004,6 @@
       }
     },
     {
-      "title": "Schedule I (v0.4.7f12, Build 25796331) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/j5dej8wrl2cr",
-        "https://itsfileditchfiles.st/balpha28/b5b71504ac0a59fbe46a/Skedule-I-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-15T13:12:02Z",
-      "fileSize": "2.03 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/schedule-i-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/schedule-i-free-download",
-        "base": "Schedule I",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Beholder: Conductor (v1.0.4.293) (SteamRIP)",
       "uris": [
         "https://megadb.net/5b34299635c092f0",
@@ -9855,23 +9931,6 @@
       }
     },
     {
-      "title": "Atomfall (v1.2.2, Build 20373765) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/j9igl1leu2ro"
-      ],
-      "uploadDate": "2026-10-08T17:09:31Z",
-      "fileSize": "57.5 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/atomfall-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/atomfall-free-download",
-        "base": "Atomfall",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Dead Space (2023) (Build 10602756) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/ay1lzg3dfz78"
@@ -10628,25 +10687,6 @@
       "debug": {
         "page": "https://steamrip.com/pinball-fx-free-download",
         "base": "Pinball FX",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "DRAGON BALL XENOVERSE 2 (Build 24379893) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/Cv7fZ3SW",
-        "https://bzzhr.to/vfa16esw9aze",
-        "https://fileditchfiles.st/alpha34/24e0d05a25b5699e4bba/DRAGON.BALL.XENOVERSE.2-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-04T17:51:42Z",
-      "fileSize": "33.6 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/dragon-ball-xenoverse-2-free-download-p1\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/dragon-ball-xenoverse-2-free-download-p1",
-        "base": "DRAGON BALL XENOVERSE 2",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -40818,23 +40858,6 @@
       }
     },
     {
-      "title": "OCTOPATH TRAVELER 0 (Build 22012444) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/2fktjdsri1lk"
-      ],
-      "uploadDate": "2026-05-27T09:24:23Z",
-      "fileSize": "6.5 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/octopath-traveler-0-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/octopath-traveler-0-free-download",
-        "base": "OCTOPATH TRAVELER 0",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "NBA 2K17 (Build 1728961) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/h5FaVT",
@@ -68306,23 +68329,6 @@
       "debug": {
         "page": "https://steamrip.com/dead-estate-free-download-r1",
         "base": "Dead Estate",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Stacklands (v1.5.0.21) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/m4qi6mllw4t7"
-      ],
-      "uploadDate": "2024-11-05T05:40:48Z",
-      "fileSize": "305 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/stacklands-free-download-w1\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/stacklands-free-download-w1",
-        "base": "Stacklands",
         "kind": "main",
         "section": null,
         "notes": [],
