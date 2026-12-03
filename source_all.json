@@ -81,7 +81,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D9099D06E619B7D1E4210B54BE0798F7603FAE5C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "53.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6868805\">RuTracker Topic Page</a>"
     },
@@ -2131,7 +2131,7 @@
       "uris": [
         "magnet:?xt=urn:btih:627D98D37ADE682A9642B9D6D57CFAEF10B77355&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "1.04 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945497\">RuTracker Topic Page</a>"
     },
@@ -3771,7 +3771,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2C36DEB356A5C5874F8311143F4DE57ADA26031D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-01-27T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "27.66 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6367268\">RuTracker Topic Page</a>"
     },
@@ -4099,7 +4099,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0EC2D1184DF5027D719F9DD981FDBE7FA0C1F8D0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "212.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6770916\">RuTracker Topic Page</a>"
     },
@@ -4537,6 +4537,15 @@
       "descriptionHtml": "<a href=\"https://fitgirl-repacks.site/ai-roguelite/\">FitGirl Repacks Page</a>"
     },
     {
+      "title": "AI War 2 (v6.008) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:C168C934C7400D90CFD8E8A93C18B2D0A875419F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-27T09:00:00Z",
+      "fileSize": "2.49 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5912359\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "AI War: Fleet Command (v8.024) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:652CBD94D80950627A302F5FF79697EE52EA0DE5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -4800,6 +4809,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/airportsim-free-download\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Airship: Kingdoms Adrift (v1.6.1.2) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:5E4F105C0253F9DBF9C287C150168043B1CBFDB5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-09-29T09:00:00Z",
+      "fileSize": "5.6 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6538746\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Airships: Conquer the Skies (v1.0.21.6) [Online-Fix]",
       "uris": [
         "magnet:?xt=urn:btih:AB4C0ACFD1B2AF901D4FA107F976A67EA3FA54FC&dn=Airships%20Conquer%20the%20Skies&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969"
@@ -4922,7 +4940,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1F178FE28AE1031A1D890FF213D778F9E8288AE8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-28T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "3.57 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6944074\">RuTracker Topic Page</a>"
     },
@@ -6718,6 +6736,15 @@
       "uploadDate": "2024-12-10T09:00:00Z",
       "fileSize": "1.06 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6611777\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "An Amazing Wizard (v0.5.199) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:66D4F5A4A44FC5E014BFA529E8638AF47F53C086&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-11-22T09:00:00Z",
+      "fileSize": "657.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6703765\">RuTracker Topic Page</a>"
     },
     {
       "title": "An Arcade Full of Cats (Build 17291134) [Portable]",
@@ -10235,6 +10262,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6552675\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Asterix & Obelix XXL 2 (v0.43) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:D11131F7901E06E0EED5567230986D87219178E8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-07-10T09:00:00Z",
+      "fileSize": "1.18 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5812388\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Asterix & Obelix XXL 3 - The Crystal Menhir (v1.59) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:C1BA551B71D0144B044B4A58485D9C3620B97421&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -11005,7 +11041,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E8E7F8BBEC6E4CAAEF3D41F3FEFC36E0C76B8538&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "163.41 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6324931\">RuTracker Topic Page</a>"
     },
@@ -11209,6 +11245,15 @@
       "uploadDate": "2019-02-13T09:00:00Z",
       "fileSize": "55.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5689055\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Auto Mechanic Tidy Up (v1.0.3) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:AFCCA39C2EEC6A740C8833332287F57833FC3D73&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-01T09:00:00Z",
+      "fileSize": "1.03 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945793\">RuTracker Topic Page</a>"
     },
     {
       "title": "Auto Rogue [Portable]",
@@ -11659,15 +11704,6 @@
       "uploadDate": "2021-11-07T00:00:00Z",
       "fileSize": "5.30 GB",
       "descriptionHtml": "<a href=\"https://1337x.to/torrent/4999183/AWAY-The-Survival-Series-MULTi7-DODI-Repack/\">1337x Page</a>"
-    },
-    {
-      "title": "Axe Cop (v1.96) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:4669F5E811F632B98EE6321C4744171D043C3EB4&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-06-06T09:00:00Z",
-      "fileSize": "64.3 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6865647\">RuTracker Topic Page</a>"
     },
     {
       "title": "Axel & Pixel [Portable]",
@@ -13318,7 +13354,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3C4627B1B4963BC9AEBFE2236C026DBBE65485D5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "28.94 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6825920\">RuTracker Topic Page</a>"
     },
@@ -13483,7 +13519,7 @@
       "uris": [
         "magnet:?xt=urn:btih:45CF79C174DC0D6ADD68F8FB4FEE458C0D85631C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-23T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "3.45 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6336457\">RuTracker Topic Page</a>"
     },
@@ -13650,15 +13686,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6111441\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Basement (v4.2.0.9) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:D014081497702F686A6562C671749747DD6C7D1B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2024-04-04T09:00:00Z",
-      "fileSize": "688 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6229437\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Basements n' Basilisks: Storms of Sorcery [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:8BE59EB2CAC05E3532EF6F638F3E73D9046A9F3D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -13821,11 +13848,11 @@
       "title": "Batman™: Arkham Origins (v1.0) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/iKUJi1",
-        "https://bzzhr.to/q22diwngc3gk",
+        "https://bzzhr.to/bkfl3g0ofi2n",
         "https://megadb.net/f6iqvbfk8xvu",
         "https://1fichier.com/?hhh15zwtqfjnwdkb369p"
       ],
-      "uploadDate": "2026-05-21T15:16:52Z",
+      "uploadDate": "2026-12-02T04:06:44Z",
       "fileSize": "23.4 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/batman-arkham-origins-free-download\">Website with instructions for launching the game</a>"
     },
@@ -14450,14 +14477,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6263448\">RuTracker Topic Page</a>"
     },
     {
-      "title": "BeamNG.drive (Build 26461569) (SteamRIP)",
+      "title": "BeamNG.drive (v0.40.6.0, Build 26758896) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/Z7okpboL",
-        "https://bzzhr.to/nrdktfdr9uy9",
-        "https://itsfileditchfiles.st/balpha44/d0fe2d44f88ffae4464a/BeamNG.drive-SteamRIP.com.rar"
+        "https://bzzhr.to/wx38evchcqxi"
       ],
-      "uploadDate": "2026-11-07T20:05:40Z",
-      "fileSize": "20.9 GB",
+      "uploadDate": "2026-12-02T06:05:04Z",
+      "fileSize": "52.1 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/beamng-drive-free-download-3e\">Website with instructions for launching the game</a>"
     },
     {
@@ -14665,7 +14691,7 @@
       "uris": [
         "magnet:?xt=urn:btih:01C7C79E1E4D7051593EAEEFB1FCBC43D870A90E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-16T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "5.26 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6696828\">RuTracker Topic Page</a>"
     },
@@ -15803,6 +15829,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/beyond-these-stars-free-download\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Beyond These Stars (v1.0.2269) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:C1F5F0B5E4EF91D40D4F3E1A8BFD0A45029F371A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "5.02 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6924041\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Beyond: Two Souls (SteamRIP)",
       "uris": [
         "https://gofile.io/d/vT5Vhh",
@@ -16709,7 +16744,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2259E9487EC568E2AAB82A69ABA1F9BB99219321&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-04T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "2.25 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857871\">RuTracker Topic Page</a>"
     },
@@ -17875,15 +17910,6 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/blood-west-free-download\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Blood West (v5.1.2) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:26C81BAD03C1D5EBCB21A89641BEB768439F600C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-10T09:00:00Z",
-      "fileSize": "6.65 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6452744\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Blood: Refreshed Supply + Blood: Fresh Supply + Blood: One Unit Whole Blood (v1.9.10) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:5D3840402A9D16779F90F788A3F79E27D390F746&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -18368,7 +18394,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C97ECDC8C9B3F6D4E41CCCCC4FA3C663438977EA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-09T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "3.26 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6935501\">RuTracker Topic Page</a>"
     },
@@ -18780,15 +18806,6 @@
       "uploadDate": "2025-01-30T09:00:00Z",
       "fileSize": "347.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6337766\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "BONEREADER (v0.0.9.5) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:711879C7FC6F0A8801E002CA08AC82AB20469CE2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-08-13T09:00:00Z",
-      "fileSize": "697.9 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6893599\">RuTracker Topic Page</a>"
     },
     {
       "title": "Bonesaw (v1.0) (SteamRIP)",
@@ -19751,6 +19768,15 @@
       "uploadDate": "2026-11-04T09:00:00Z",
       "fileSize": "283.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6806174\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO (Build 26370117) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:F5E0848BE9CDFECD6C7B29A0C835BD8F8CD7701E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-04T09:00:00Z",
+      "fileSize": "185.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6932918\">RuTracker Topic Page</a>"
     },
     {
       "title": "Breach & Clear: Deadline [Installer] (GOG)",
@@ -22395,7 +22421,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1754575DEA117F60C6E94A70EF361A7D99685C2A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-30T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "72.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6924275\">RuTracker Topic Page</a>"
     },
@@ -23182,7 +23208,7 @@
       "uris": [
         "magnet:?xt=urn:btih:EBA77C4460EC6A8FD62A2DE18D98899A6468F01D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "12.37 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945488\">RuTracker Topic Page</a>"
     },
@@ -23690,7 +23716,7 @@
       "uris": [
         "magnet:?xt=urn:btih:9BC56FF8BE10AE825E29D1B329FC199DB389FA71&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-30T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "927.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945065\">RuTracker Topic Page</a>"
     },
@@ -24388,7 +24414,7 @@
       "uris": [
         "magnet:?xt=urn:btih:B9D71E8F723669402583DEE5BC37F597591C1502&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-25T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "346.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6935543\">RuTracker Topic Page</a>"
     },
@@ -26919,7 +26945,7 @@
       "uris": [
         "magnet:?xt=urn:btih:83BE6606D7342CAB5759F3F617CED8D2C88549E4&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "96.47 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6427329\">RuTracker Topic Page</a>"
     },
@@ -27819,7 +27845,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5F7C6CFA943B1ADE63459C255A70B6E251F0AB72&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "76.9 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6919966\">RuTracker Topic Page</a>"
     },
@@ -29066,7 +29092,7 @@
       "uris": [
         "magnet:?xt=urn:btih:BB0A7719F09D53F30C457C19D097B4C361BC9779&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "38.22 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6675499\">RuTracker Topic Page</a>"
     },
@@ -29228,12 +29254,12 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/conan-exiles-free-download\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Conan Exiles Enhanced (v3.1.1) [Portable] (InsaneRamZes)",
+      "title": "Conan Exiles Enhanced (v3.2.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:C1D099A77B66D34255C20D35AEE20A035BE9920A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:149985A91D636208AE8B9B9D22F94403CE93DDA8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-19T09:00:00Z",
-      "fileSize": "58.98 GB",
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "59.69 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6855161\">RuTracker Topic Page</a>"
     },
     {
@@ -29808,7 +29834,7 @@
       "uris": [
         "magnet:?xt=urn:btih:077C160009DBBF63D9C9B072A58D50EA61A6CDA9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-23T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "106.79 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6912737\">RuTracker Topic Page</a>"
     },
@@ -32255,7 +32281,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3267BABBD467934AAB4D54482BA1CD6DD5E946A1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "7.95 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6589065\">RuTracker Topic Page</a>"
     },
@@ -34315,7 +34341,7 @@
       "uris": [
         "magnet:?xt=urn:btih:87DA55445B8FD4D4CDD4EB9D61A9D22BC3FFB5AD&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-22T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "12.85 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6859597\">RuTracker Topic Page</a>"
     },
@@ -35272,6 +35298,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6719256\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Day of the Shell (v1.1.11) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:BDE42D803496DF8732B703B37C217A91F4ED4F2C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-01-11T09:00:00Z",
+      "fileSize": "543.9 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6773305\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Day of the Tentacle Remastered (part of bundle: Maniac Mansion + Day of the Tentacle Remastered) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:A9985F0BF491335C07C0F12D741BFEBB8AD86A2B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -35929,7 +35964,7 @@
       "uris": [
         "magnet:?xt=urn:btih:AA387371DA6ABF6F47003977762FF11100735864&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "37.13 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6797911\">RuTracker Topic Page</a>"
     },
@@ -37300,6 +37335,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/deep-rock-galactic-survivor-free-download\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Deep Rock Galactic: Survivor (v1.2.4) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:750853B93C24F1FF83FF38AFEEE7AC8018206FE8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-28T09:00:00Z",
+      "fileSize": "3.47 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6852647\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Deep Sky Derelicts (v1.5.4) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:491A8991F93D3F0C5E0952526326D8847C24C526&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -38165,7 +38209,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4EBC858B21488ADAF96D2EA8ADA2D0690D7757D2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-12-05T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "660.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6775290\">RuTracker Topic Page</a>"
     },
@@ -38956,15 +39000,6 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/devices-tycoon-free-download\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Devices Tycoon (Build 26089740) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:F88E6F204194567D94572E2E203983F63BEE5CB0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-18T09:00:00Z",
-      "fileSize": "1.16 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6924109\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "DEVIL BLADE REBOOT (v1.2.3) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:69645914C4AFD81A20488AE8D83C2E570C7F1D6D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20devil%20blade%20reboot%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282024%2C%20Arcade%29%20%281.2.3%29%20%5BPortable%5D"
@@ -38987,7 +39022,7 @@
       "uris": [
         "magnet:?xt=urn:btih:388EC9361A9A7DE2B0390535CE8B39961941AC40&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-06T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "11.27 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6709205\">RuTracker Topic Page</a>"
     },
@@ -39109,7 +39144,7 @@
       "uris": [
         "magnet:?xt=urn:btih:FEEF5F5E95C8C94A70F1FA3F71203038CEEFBC58&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-12T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "5.77 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6799307\">RuTracker Topic Page</a>"
     },
@@ -41166,13 +41201,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6161859\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Do Not Feed the Monkeys 2099 (v1.0.9) [Portable]",
+      "title": "Do Not Feed the Monkeys 2099 (v1.0.19) [Installer] (GOG)",
       "uris": [
-        "magnet:?xt=urn:btih:877CAB13B6AC95371226580A808CE6153A6639F4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:92035E35F456845BB43734BD8F545AE4ACAEF88B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2023-05-30T09:00:00Z",
-      "fileSize": "1.65 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6225902\">RuTracker Topic Page</a>"
+      "uploadDate": "2023-08-08T09:00:00Z",
+      "fileSize": "1.12 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6368385\">RuTracker Topic Page</a>"
     },
     {
       "title": "Do Not Feed the Monkeys 2099 (v1.1.50, Build 14147562) (SteamRIP)",
@@ -41582,7 +41617,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1A8043767B055D3191E611661AC5BE5CA0CD6932&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "611.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945516\">RuTracker Topic Page</a>"
     },
@@ -42121,7 +42156,7 @@
       "uris": [
         "magnet:?xt=urn:btih:404CA58D57FBCFBC68385CA90AF6DA643856C140&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "89.53 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5868220\">RuTracker Topic Page</a>"
     },
@@ -43739,6 +43774,15 @@
       "descriptionHtml": "<a href=\"https://fitgirl-repacks.site/dreamless/\">FitGirl Repacks Page</a>"
     },
     {
+      "title": "DREAMOUT (v1.0.3) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:B5BB2E3BD75F94AD8690C65217062A916585A4FE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-10-25T09:00:00Z",
+      "fileSize": "156.5 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6761490\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Dreams in the Witch House (v1.08) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:C9D5F00B3D68DBBA829278406B7CE1FFC24C44A1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -44680,7 +44724,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DEC36B04200619DCCDD0868A70BE47FC75A4F15C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-07-06T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "442.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4952736\">RuTracker Topic Page</a>"
     },
@@ -44698,7 +44742,7 @@
       "uris": [
         "magnet:?xt=urn:btih:16003C837918BC6DA44446D162E8E961979464E7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-13T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "168.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=168985\">RuTracker Topic Page</a>"
     },
@@ -44795,15 +44839,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4205439\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Dune: Awakening (v1.5.20.2.2181988) [Portable] (InsaneRamZes)",
-      "uris": [
-        "magnet:?xt=urn:btih:CCC550FD82507092019C72E87DB41855BB7F7074&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-01T09:00:00Z",
-      "fileSize": "42.98 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6910216\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Dune: Awakening (v1.5.3.5.2134304, Build 25611704) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/3k21atylywfo"
@@ -44811,6 +44846,15 @@
       "uploadDate": "2026-10-01T18:42:38Z",
       "fileSize": "36.3 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/dune-awakening-free-download\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Dune: Awakening (v1.6.0.0.2194562) [Portable] (InsaneRamZes)",
+      "uris": [
+        "magnet:?xt=urn:btih:173BB5D5AEDC2C431582497BBD9F28D711A89AD3&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "45.42 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6910216\">RuTracker Topic Page</a>"
     },
     {
       "title": "Dune: Imperium (Build 29022024) [Online-Fix]",
@@ -48140,7 +48184,7 @@
       "uris": [
         "magnet:?xt=urn:btih:42E8812A4A0D98D8BC8AD9CB0B5E53084EC63539&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-02T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "687.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6910182\">RuTracker Topic Page</a>"
     },
@@ -50143,12 +50187,12 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/euro-truck-simulator-2-free-download-1i\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Euro Truck Simulator 2 (v1.60.1.7s) [Online-Fix]",
+      "title": "Euro Truck Simulator 2 (v1.62.3.3s) [Online-Fix]",
       "uris": [
-        "magnet:?xt=urn:btih:374F4BB4A3717B235F4F82BB2ADA4FBA7C7BE1FF&dn=Euro%20Truck%20Simulator%202&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
+        "magnet:?xt=urn:btih:1E4730FEAB992CFD5F157937409E191DFD42EBB1&dn=Euro%20Truck%20Simulator%202&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
       ],
-      "uploadDate": "2026-08-21T11:26:00Z",
-      "fileSize": "36.32 GB",
+      "uploadDate": "2026-12-02T15:30:00Z",
+      "fileSize": "37.60 GB",
       "descriptionHtml": "<a href=\"https://online-fix.me/games/simulator/16645-euro-truck-simulator-2-po-seti.html\">Online-Fix Page</a>"
     },
     {
@@ -50239,7 +50283,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A392D4BCB0D95046FAA7013C9A23DFF3786F6452&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "7.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6767829\">RuTracker Topic Page</a>"
     },
@@ -51749,15 +51793,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6210328\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Factorio (v2.0.73) [Online-Fix]",
-      "uris": [
-        "magnet:?xt=urn:btih:B52E17E5270908D6F44B7F877A0A992840994ACC&dn=Factorio&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
-      ],
-      "uploadDate": "2026-03-11T17:10:00Z",
-      "fileSize": "5.71 GB",
-      "descriptionHtml": "<a href=\"https://online-fix.me/games/simulator/16189-factorio-po-seti.html\">Online-Fix Page</a>"
-    },
-    {
       "title": "Factorio (v2.0.77) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/n834Wa",
@@ -51766,6 +51801,15 @@
       "uploadDate": "2026-06-24T15:10:46Z",
       "fileSize": "8.8 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/factorio-free-download-3o\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Factorio (v2.1.25) [Online-Fix]",
+      "uris": [
+        "magnet:?xt=urn:btih:A77B815BD3E031C5DF20E37311CB75F5C24A9732&dn=Factorio&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
+      ],
+      "uploadDate": "2026-12-02T15:31:00Z",
+      "fileSize": "6.01 GB",
+      "descriptionHtml": "<a href=\"https://online-fix.me/games/simulator/16189-factorio-po-seti.html\">Online-Fix Page</a>"
     },
     {
       "title": "Factory Default: Build, Trade, Repeat (v0.1.5) [Portable]",
@@ -53957,7 +54001,7 @@
       "uris": [
         "magnet:?xt=urn:btih:47C9413C142F52B6548C5ED68BAE4FAD8E94002E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-23T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "1.14 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6941870\">RuTracker Topic Page</a>"
     },
@@ -54878,7 +54922,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F454D080D23A27DF290907C57F252E63F6CF1437&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-28T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "10.94 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6881976\">RuTracker Topic Page</a>"
     },
@@ -55214,7 +55258,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2B065A50DC2B799ACCBDB26C156D21337D4596E5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-30T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "2.12 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6934017\">RuTracker Topic Page</a>"
     },
@@ -57892,7 +57936,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DDB0E07DB86F00E854F724A47403A95EA3BD30FA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-02T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "159.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857080\">RuTracker Topic Page</a>"
     },
@@ -57984,7 +58028,7 @@
       "uris": [
         "magnet:?xt=urn:btih:B6FD0C94B54BFB50BA4377A68BDFFEC3F0CDAA4C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-09T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "4.13 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5766700\">RuTracker Topic Page</a>"
     },
@@ -58034,15 +58078,6 @@
       "uploadDate": "2025-05-12T14:14:23Z",
       "fileSize": "2.2 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/foundry-free-download\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "FOUNTAINS (v1.0) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:3D29FA8B26AF09C93EFB6D2718C89441E8A50EA4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-04T09:00:00Z",
-      "fileSize": "351.2 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6918094\">RuTracker Topic Page</a>"
     },
     {
       "title": "Fox Girls Never Play Dirty (v1) [Installer] (GOG)",
@@ -59372,7 +59407,7 @@
       "uris": [
         "magnet:?xt=urn:btih:48A7B10E23FCCE9FC6498972C2ED8A94782D8C58&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-22T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "767.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6938860\">RuTracker Topic Page</a>"
     },
@@ -60531,7 +60566,7 @@
     {
       "title": "Garten of Banban 3 (v1.0.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:590E174387E4981EEE1A1173DB9566E4C48B7F69&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Garten%20of%20Banban%203%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20ENG%5D%20%282023%2C%20Horror%29%20%281.0.2%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:590E174387E4981EEE1A1173DB9566E4C48B7F69&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-10-29T09:00:00Z",
       "fileSize": "1.12 GB",
@@ -60862,7 +60897,7 @@
       "uris": [
         "magnet:?xt=urn:btih:CBCB8A41B069630A2B34E2C3F6F73CA6AA576B82&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "130.31 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6919078\">RuTracker Topic Page</a>"
     },
@@ -62666,7 +62701,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D13ED31A5729EE32C600841E9B0C0D072AB2B905&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-29T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "175.95 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6575303\">RuTracker Topic Page</a>"
     },
@@ -64042,9 +64077,9 @@
     {
       "title": "Grand Theft Auto VI (v1.0.2.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:2379D2A9A2451F33FF303560F7B5EBC1C2A7ACCC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:092630C6C88A5D1FE1E5FE67E8528B48D03244A9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-29T02:00:55Z",
+      "uploadDate": "2026-12-02T19:20:49Z",
       "fileSize": "208.77 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6943348\">RuTracker Topic Page</a>"
     },
@@ -64431,9 +64466,9 @@
     {
       "title": "Graveyard Keeper 2 (v1.012.9) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:517590AB026B1723D9DA037C68EB364521B0010B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Graveyard%20Keeper%202%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282026%2C%20Simulation%29%20%281.012.9%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:517590AB026B1723D9DA037C68EB364521B0010B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-22T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "1.31 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6912460\">RuTracker Topic Page</a>"
     },
@@ -64675,13 +64710,13 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/grey-hack-free-download\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Grey Hack (v0.9.6771) [Portable]",
+      "title": "Grey Hack (v0.7.4150) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:15793CF2FA2E8DF22DBB78593477D6E28A7E1650&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Grey%20Hack%20%5BP%5D%20%5BENG%20%2B%201%5D%20%282017%2C%20Simulation%29%20%280.9.6771%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:60981B91FF4FC89CD38F3176C0CF41840229F30B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-25T09:00:00Z",
-      "fileSize": "180 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6256555\">RuTracker Topic Page</a>"
+      "uploadDate": "2025-06-12T09:00:00Z",
+      "fileSize": "120.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6231114\">RuTracker Topic Page</a>"
     },
     {
       "title": "Grey Skies: A War of the Worlds Story (Installed: 13 GB) [Installer] (DODI)",
@@ -66736,7 +66771,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4CD40BAD53E8DE3A1A2F76D9B9CBF9F3B440BF93&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "31.83 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6904199\">RuTracker Topic Page</a>"
     },
@@ -68124,6 +68159,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5879614\">RuTracker Topic Page</a>"
     },
     {
+      "title": "HEART ABYSS [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:C0214041AC41EB8972A049F0E083308A9C0F5F22&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-30T09:00:00Z",
+      "fileSize": "364.5 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6932885\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Heart de Roommate Remastered [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:31331222F6C6E30B840AB6332FA7DCB2F232090B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -68523,6 +68567,15 @@
       "uploadDate": "2025-02-25T10:50:54Z",
       "fileSize": "809.00 MB",
       "descriptionHtml": "<a href=\"https://fitgirl-repacks.site/heistgeist/\">FitGirl Repacks Page</a>"
+    },
+    {
+      "title": "Hela: of Mice & Magic (v1.2.0.28735) [Online-Fix]",
+      "uris": [
+        "magnet:?xt=urn:btih:49DF201F1BA65183BD96AEB6A008A2FBBC82477E&dn=Hela%20of%20Mice%20%26%20Magic&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
+      ],
+      "uploadDate": "2026-12-02T15:36:00Z",
+      "fileSize": "11.34 GB",
+      "descriptionHtml": "<a href=\"https://online-fix.me/games/officialservers/18315-hela-of-mice-and-magic-po-seti.html\">Online-Fix Page</a>"
     },
     {
       "title": "Helicopter Simulator 2025 - Real Flight PC/VR (Build 18972231) [Portable]",
@@ -69843,6 +69896,15 @@
       "uploadDate": "2026-10-28T09:00:00Z",
       "fileSize": "119.5 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6929130\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Hidden Capybaras with Orange and Pumpkins: Spooky Halloween Edition (v1.1.2.34) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:4826CE16FFC3FF19AEA8846FE48E5ABB224F4354&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-27T09:00:00Z",
+      "fileSize": "108.7 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6943841\">RuTracker Topic Page</a>"
     },
     {
       "title": "Hidden Capybaras with Orange in the Whimsical Library (v1.0.4.23) [Installer] (GOG)",
@@ -73781,7 +73843,7 @@
       "uris": [
         "magnet:?xt=urn:btih:853E6981D49D10C375B88AC93CCBABFB8220C508&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "49.66 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6590097\">RuTracker Topic Page</a>"
     },
@@ -76197,7 +76259,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D0AD3F3539189CC05D74718E3ABCC276B94DB20E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-03-22T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "112.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6665895\">RuTracker Topic Page</a>"
     },
@@ -76492,7 +76554,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3514727F89B769955F69EBBBF656B7D2C42F46D1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-13T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "38.29 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6668672\">RuTracker Topic Page</a>"
     },
@@ -77972,7 +78034,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F7D647DD3254EFE97697D096E4E749B335FB5820&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-02T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "63.96 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945726\">RuTracker Topic Page</a>"
     },
@@ -78289,9 +78351,9 @@
         "https://bzzhr.to/1rv0xeou6ix2",
         "https://megadb.net/iuz99n7gt2w3",
         "https://1fichier.com/?x57d92w05qprd55a1z50",
-        "https://megadb.net/d/41"
+        "https://megadb.net/bd482ffddf3a7ace"
       ],
-      "uploadDate": "2026-10-10T00:50:37Z",
+      "uploadDate": "2026-12-02T02:37:38Z",
       "fileSize": "20.3 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/jump-force-free-download-1j\">Website with instructions for launching the game</a>"
     },
@@ -79352,6 +79414,15 @@
       "uploadDate": "2026-04-28T09:00:00Z",
       "fileSize": "1.18 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6697511\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "KaTrain (v1.17.0.0) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:BD1969B50A978AF64BF5CE286418005E45284458&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-11-05T09:00:00Z",
+      "fileSize": "208 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6753602\">RuTracker Topic Page</a>"
     },
     {
       "title": "Kawaii Deathu Desu (v2.0) [Portable]",
@@ -80755,6 +80826,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/kingdom-rush-6-genesis-td-free-download\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Kingdom Rush 6: Genesis TD (v2.00.022) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:C996BBD3265D3AB7FDBBB133AF7285B922845A8B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-28T09:00:00Z",
+      "fileSize": "1.24 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6913997\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Kingdom Rush Vengeance - Tower Defense (v1.16.0.56) (SteamRIP)",
       "uris": [
         "https://megadb.net/nxycw0kicik1"
@@ -81105,15 +81185,6 @@
       "uploadDate": "2024-03-09T21:54:54Z",
       "fileSize": "564 MB",
       "descriptionHtml": "<a href=\"https://steamrip.com/kitaria-fables-free-download-1n\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Kitaria Fables (v1.11) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:9CE34067DF16A9C4649A4EABAED970F428211062&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-03-11T09:00:00Z",
-      "fileSize": "842.2 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6104093\">RuTracker Topic Page</a>"
     },
     {
       "title": "Kitchen Crisis (v1.0.86) (SteamRIP)",
@@ -82654,13 +82725,13 @@
       "descriptionHtml": "<a href=\"https://online-fix.me/games/adventures/16664-lara-croft-and-the-guardian-of-light-po-seti.html\">Online-Fix Page</a>"
     },
     {
-      "title": "LARA CROFT AND THE TEMPLE OF OSIRIS™ (v1.1.240.4.3) (Installed: 4 GB) [Installer] (DODI)",
+      "title": "LARA CROFT AND THE TEMPLE OF OSIRIS™ [Installer] (GOG)",
       "uris": [
-        "magnet:?xt=urn:btih:E93BDA570DAE4E8F6EC7DAADF3A5E98C6170BBF9&dn=Lara+Croft+and+the+Temple+of+Osiris+%28v1.1.240.4.3+2+%2B+All+DLCs+%2B+MULTi8%29+-+%5BDODI+Repack%5D&tr=udp%3A%2F%2F9.rarbg.to%3A2870%2Fannounce&tr=udp%3A%2F%2Feddie4.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Fshadowshq.yi.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.piratepublic.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337&tr=udp%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.wasabii.com.tw%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce"
+        "magnet:?xt=urn:btih:3AB00D804D73CE682CF0000E290791ED128EA0D9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2021-11-07T00:00:00Z",
-      "fileSize": "1.90 GB",
-      "descriptionHtml": "<a href=\"https://1337x.to/torrent/4843548/Lara-Croft-and-the-Temple-of-Osiris-v1-1-240-4-3-2-All-DLCs-MULTi8-DODI-Repack/\">1337x Page</a>"
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "2.62 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4887465\">RuTracker Topic Page</a>"
     },
     {
       "title": "Lara Croft GO (v1) [Installer] (GOG)",
@@ -83552,7 +83623,7 @@
     {
       "title": "Legend of Homebody (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:F88D2793C2C65A5B20EC84C5B096E63890953671&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Legend%20of%20Homebody%20%5BP%5D%20%5BENG%20%2B%202%5D%20%282021%2C%20TBS%29%20%281.0%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:F88D2793C2C65A5B20EC84C5B096E63890953671&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2021-08-18T09:00:00Z",
       "fileSize": "765.3 MB",
@@ -89300,7 +89371,7 @@
       "uris": [
         "magnet:?xt=urn:btih:9562A08521E82FDD38A4CB0B22675D3FAD1FC900&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-26T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "46.55 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6861576\">RuTracker Topic Page</a>"
     },
@@ -89439,15 +89510,6 @@
       "uploadDate": "2024-06-20T09:00:00Z",
       "fileSize": "74.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=871223\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Magical Blush [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:257408BFEDE0647D5C43EA6556E1192034FEE9E4&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-27T09:00:00Z",
-      "fileSize": "141.5 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6921849\">RuTracker Topic Page</a>"
     },
     {
       "title": "Magical Delicacy (Build 15047983) (SteamRIP)",
@@ -91281,6 +91343,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/master-of-command-free-download\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Master of Command (v2.0.5) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:5EAE42D07AF51A482E941719F0E18E056EB54445&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-29T09:00:00Z",
+      "fileSize": "7.74 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6764289\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Master of Command: Supporter Edition (Build 20565020) (Installed: 10.2 GB) [Installer] (FitGirl)",
       "uris": [
         "magnet:?xt=urn:btih:3AA12C9D90191D154BE9816C3BD98EA02F4DF447&dn=Master+of+Command%3A+Supporter+Edition+%28Build+20565020+%2B+DLC%2C+MULTi8%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+2.6+GB%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce"
@@ -91297,6 +91368,15 @@
       "uploadDate": "2026-05-01T09:00:00Z",
       "fileSize": "3.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6295679\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Master of Magic Classic (v1.60.00) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:AD1B8967D2027C25F6731128D5C7F6E42BE016C6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "1.65 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5758343\">RuTracker Topic Page</a>"
     },
     {
       "title": "Master of Orion II: Battle at Antares [Portable]",
@@ -92688,15 +92768,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6669686\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Men of War (v1.17.5) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:54D3E7C003022F747FA9A416B372991BB7040F79&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-11T09:00:00Z",
-      "fileSize": "4.54 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5219841\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Men of War II (v1.040) [Portable] (InsaneRamZes)",
       "uris": [
         "magnet:?xt=urn:btih:7B34004F6AFDA0EDE5C7C45A7A76E87A91051371&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Men%20of%20War%20II%20%282%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20RUS%20%2B%20ENG%5D%20%282024%2C%20RTS%29%20%281.040%20%2B%203%20DLC%29%20%5BPortable%5D"
@@ -92749,6 +92820,15 @@
       "uploadDate": "2026-07-22T09:00:00Z",
       "fileSize": "2.57 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5219854\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Men of War™ (v1.17.5) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:54D3E7C003022F747FA9A416B372991BB7040F79&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-10-11T09:00:00Z",
+      "fileSize": "4.54 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5219841\">RuTracker Topic Page</a>"
     },
     {
       "title": "MENACE (v0.7.18) [Portable] (InsaneRamZes)",
@@ -93696,7 +93776,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4E65C7DFC92592F1412F152BDD78A4F6E902854A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-18T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "7.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6815117\">RuTracker Topic Page</a>"
     },
@@ -95723,6 +95803,15 @@
       "uploadDate": "2026-08-01T09:35:28Z",
       "fileSize": "992.2 MB",
       "descriptionHtml": "<a href=\"https://steamrip.com/mole-free-download\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "MOLE (v2.0.9) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:33549DEEC6869BC57384C51D64D83A23A35AD72A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-01T09:00:00Z",
+      "fileSize": "1.48 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6893616\">RuTracker Topic Page</a>"
     },
     {
       "title": "Moment of Moonset [Portable]",
@@ -98249,7 +98338,7 @@
       "uris": [
         "magnet:?xt=urn:btih:CD2B3C07DD46AD940F468590BC8F8655B8CB31D0&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-28T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "1.51 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5979704\">RuTracker Topic Page</a>"
     },
@@ -103056,7 +103145,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0D5F6D7F3DDB2FD4A227FD3209E216E8B44B6280&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-26T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "126.78 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6812883\">RuTracker Topic Page</a>"
     },
@@ -103191,13 +103280,12 @@
       "descriptionHtml": "<a href=\"https://online-fix.me/games/simulator/18313-no-asteroids-po-seti.html\">Online-Fix Page</a>"
     },
     {
-      "title": "No Asteroids (v1.0.7, Build 26947642) (SteamRIP)",
+      "title": "No Asteroids (v1.0.13, Build 27060457) (SteamRIP)",
       "uris": [
-        "https://megadb.net/e4b0fcb8c598087b",
-        "https://bzzhr.to/mgq6bq5db6b0"
+        "https://megadb.net/ac29d4001148f52f"
       ],
-      "uploadDate": "2026-11-27T15:41:12Z",
-      "fileSize": "537 MB",
+      "uploadDate": "2026-12-02T04:34:50Z",
+      "fileSize": "585 MB",
       "descriptionHtml": "<a href=\"https://steamrip.com/no-asteroids-free-download\">Website with instructions for launching the game</a>"
     },
     {
@@ -105576,6 +105664,15 @@
       "descriptionHtml": "<a href=\"https://fitgirl-repacks.site/oil-refinery-the-simulation/\">FitGirl Repacks Page</a>"
     },
     {
+      "title": "Oirbo (v1.5.3) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:B8DE495A01C9AFF31F74130E553E0D723110B213&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-02-14T09:00:00Z",
+      "fileSize": "473.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6645712\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Okami HD (Build 6990973) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/YC3EfA",
@@ -106251,9 +106348,18 @@
       "uris": [
         "magnet:?xt=urn:btih:AB636CE08C829DEB3B10745EEC88800F9B687662&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-21T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "624.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6939592\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "One More Lawn (v1.0.6) [Online-Fix]",
+      "uris": [
+        "magnet:?xt=urn:btih:532474371590E48CF7997AB6AEA1F922F5CCD6AF&dn=One%20More%20Lawn&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
+      ],
+      "uploadDate": "2026-12-02T15:36:00Z",
+      "fileSize": "485.22 MB",
+      "descriptionHtml": "<a href=\"https://online-fix.me/games/simulator/18311-one-more-lawn-po-seti.html\">Online-Fix Page</a>"
     },
     {
       "title": "One More Night (Installed: 14.7 GB) [Installer] (FitGirl)",
@@ -107400,12 +107506,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5756793\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Osiris: New Dawn (v0.5.616) (SteamRIP)",
+      "title": "Osiris: New Dawn (v1.5.66, Build 14247914) (SteamRIP)",
       "uris": [
-        "https://megadb.net/p4lu63y465md"
+        "https://megadb.net/4a596b4a9a8bdb79",
+        "https://bzzhr.to/84mbqq8il6gz"
       ],
-      "uploadDate": "2024-03-11T12:05:35Z",
-      "fileSize": "2.8 GB",
+      "uploadDate": "2026-12-02T02:58:31Z",
+      "fileSize": "3 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/osiris-new-dawn-free-download-x1\">Website with instructions for launching the game</a>"
     },
     {
@@ -110872,7 +110979,7 @@
       "uris": [
         "magnet:?xt=urn:btih:109270E0F7AF52DC103B552FC9D4205AB00F356C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-26T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "8.69 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6935715\">RuTracker Topic Page</a>"
     },
@@ -111746,7 +111853,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DC7758C38EC88551F3BE4CA21A852A28B39427B5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-02T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "144.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6941868\">RuTracker Topic Page</a>"
     },
@@ -113780,7 +113887,7 @@
     {
       "title": "Pluto (Build 24053116) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:77A25EECFAA9DCD313E00EDFD4F7E02A44A8F00A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Pluto%20%5BP%5D%20%5BENG%5D%20%282026%2C%20TBS%2C%20Roguelike%20Deckbuilder%29%20%2824053116%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:77A25EECFAA9DCD313E00EDFD4F7E02A44A8F00A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-03-22T09:00:00Z",
       "fileSize": "747.4 MB",
@@ -116203,13 +116310,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6929299\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim (v1.0.0.2, Build 26284217) (SteamRIP)",
+      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim (v100-REV13, Build 26525552) (SteamRIP)",
       "uris": [
-        "https://itsfileditchfiles.st/balpha39/d9a796f5cdcb7b23e2cd/Probably-Stolen-SteamRIP.com.rar",
-        "https://megadb.net/5d38e608414c031c"
+        "https://megadb.net/8617f2d149793f4e",
+        "https://bzzhr.to/h7yvw26uu621"
       ],
-      "uploadDate": "2026-10-29T15:22:34Z",
-      "fileSize": "2.08 GB",
+      "uploadDate": "2026-12-02T04:21:00Z",
+      "fileSize": "389 MB",
       "descriptionHtml": "<a href=\"https://steamrip.com/probably-stolen-cyberpunk-shopkeeper-sim-free-download\">Website with instructions for launching the game</a>"
     },
     {
@@ -118135,15 +118242,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6375603\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Quake II: Quad Damage + RTX + Enhanced [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:069242C98DC8DF93ED3DC3B038DBAB0DD8C7DE8F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-14T09:00:00Z",
-      "fileSize": "5.25 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6396034\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Quake III Arena [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:1275178A0A063E49D59F18FC21BF6C359813DD64&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -118287,7 +118385,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2AACF148D61D13C91D33CEA3853B352AF58AFB0F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "18.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6801439\">RuTracker Topic Page</a>"
     },
@@ -118369,7 +118467,7 @@
       "uris": [
         "magnet:?xt=urn:btih:755A339CEFED5395AEE8533828A46BFA1268476A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-02T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "719.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930816\">RuTracker Topic Page</a>"
     },
@@ -119756,15 +119854,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6219939\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Rauniot (v1.0.0.5) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:09E92D24D6F9A0F1F9AAA42A9BF90401975DBFDE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-05-02T09:00:00Z",
-      "fileSize": "9.61 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6515384\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Ravenbound (v1.1) (Installed: 23.3 GB) [Installer] (DODI)",
       "uris": [
         "magnet:?xt=urn:btih:CC5BF79BC373A9CA6ED3FFD3BDDA1A15F0737741&dn=Ravenbound+%28v1.1+%2B+2+DLCs+%2B+MULTi7%29+%5BDODI+Repack%5D&tr=udp%3A%2F%2F9.rarbg.to%3A2870%2Fannounce&tr=udp%3A%2F%2Feddie4.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337&tr=udp%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.wasabii.com.tw%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce"
@@ -120818,7 +120907,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4ADDD79DF9CEEB5E71C59AB6389B0F7792D234D5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "29.62 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5583877\">RuTracker Topic Page</a>"
     },
@@ -121207,7 +121296,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F00FB4AE92567A6F25459CB3DB9DEF2D47CEBDA7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-15T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "10.35 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6909785\">RuTracker Topic Page</a>"
     },
@@ -122452,6 +122541,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/restory-chill-electronics-repairs-free-download\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "ReStory: Chill Electronics Repairs (v1.0.041) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:C0736BBE740FAFF1FD07093B4D30C821AA151EE3&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-28T09:00:00Z",
+      "fileSize": "1.14 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6891719\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Retail Company Simulator (v1.0.61) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:C09053418EBB4B4F648A3FED71D6798FA94B46F3&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -123070,10 +123168,10 @@
     {
       "title": "Rewind 99 (v0.9.33.2) (SteamRIP)",
       "uris": [
-        "https://gofile.io/d/PeWMzj",
-        "https://megadb.net/ejrxa3ge1cxy"
+        "https://megadb.net/ejrxa3ge1cxy",
+        "https://bzzhr.to/1ywyqr5u7psy"
       ],
-      "uploadDate": "2026-03-22T01:55:41Z",
+      "uploadDate": "2026-12-02T02:41:29Z",
       "fileSize": "2.1 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/rewind-99-free-download\">Website with instructions for launching the game</a>"
     },
@@ -123936,7 +124034,7 @@
       "uris": [
         "magnet:?xt=urn:btih:FC8A7627F9BF0D5AA94065DC29BCF01DF36DFBE5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-07-27T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "4.25 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4985509\">RuTracker Topic Page</a>"
     },
@@ -126627,13 +126725,13 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/rustler-free-download-m1\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Rusty Lake (v1.1.11) [Portable]",
+      "title": "Rusty Lake [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:BD958F6B24B9E48C4457AC11A364C85A006DB3B6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BE9B5584EAB0003A4402C2D851AF953BB78C66F9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-25T09:00:00Z",
-      "fileSize": "1.67 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6326697\">RuTracker Topic Page</a>"
+      "uploadDate": "2026-11-24T09:00:00Z",
+      "fileSize": "2.22 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930449\">RuTracker Topic Page</a>"
     },
     {
       "title": "Rusty Lake Hotel (part of bundle: Rusty Lake Hotel + Rusty Lake: Roots + Rusty Lake Paradise) [Installer] (GOG)",
@@ -131003,11 +131101,11 @@
     {
       "title": "Shadow of the Tomb Raider: Definitive Edition (v1.0.453.0) (SteamRIP)",
       "uris": [
-        "https://bzzhr.to/9oi54d06m9ca",
+        "https://bzzhr.to/jyvfdottnum2",
         "https://1fichier.com/?3b470jbzt322bi52g1v6",
         "https://megadb.net/jlixaek2motx"
       ],
-      "uploadDate": "2026-07-10T21:21:33Z",
+      "uploadDate": "2026-12-02T02:39:17Z",
       "fileSize": "45 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/shadow-of-the-tomb-raider-definitive-edition-free-download-q1\">Website with instructions for launching the game</a>"
     },
@@ -131754,6 +131852,15 @@
       "uploadDate": "2023-11-16T22:51:38Z",
       "fileSize": "4.00 GB",
       "descriptionHtml": "<a href=\"https://fitgirl-repacks.site/shattered-heaven/\">FitGirl Repacks Page</a>"
+    },
+    {
+      "title": "Shattered Pixel Dungeon (v4.0.3) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:93A2B0295A4426CD620AC7838959E8F74522A88D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-28T09:00:00Z",
+      "fileSize": "564.6 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6355503\">RuTracker Topic Page</a>"
     },
     {
       "title": "Shatterline (Build 21296014) [Portable]",
@@ -133186,7 +133293,7 @@
       "uris": [
         "magnet:?xt=urn:btih:481BE2E285B647D5D3F2F0092B6A1D0E25288756&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-01-28T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "671.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6776273\">RuTracker Topic Page</a>"
     },
@@ -133282,15 +133389,6 @@
       "uploadDate": "2026-10-05T08:17:44Z",
       "fileSize": "1.1 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/sigilfarer-a-dice-rolling-roguelite-free-download\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Sigilfarer: A Dice-Rolling Roguelite [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:54DF967B75AF949EC7B6A9C9ACDD0B15A91699B1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-10T09:00:00Z",
-      "fileSize": "1.74 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6917738\">RuTracker Topic Page</a>"
     },
     {
       "title": "Sigma Theory: Global Cold War (v1.2.1.2) [Installer] (GOG)",
@@ -136346,7 +136444,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5D4E9586B3BC152715D1C7C07B4BF1D5A2E7A16E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "70.85 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6587635\">RuTracker Topic Page</a>"
     },
@@ -136956,15 +137054,6 @@
       "uploadDate": "2026-09-30T19:04:04Z",
       "fileSize": "2.9 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/songs-of-glimmerwick-free-download\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Songs of Glimmerwick (v1.15) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:7233E5D173FCE645DC4F5D2F805C9771BFF6DB6E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-27T09:00:00Z",
-      "fileSize": "1.24 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6916681\">RuTracker Topic Page</a>"
     },
     {
       "title": "Songs of Silence (v1.2.0.d.8104) [Online-Fix]",
@@ -138606,9 +138695,9 @@
     {
       "title": "SPARTA 2035 (v1.5.0.319) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:1AC31A6DD7B01FFAE9D102E1B7CF06A22E6424E9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%D0%A1%D0%BF%D0%B0%D1%80%D1%82%D0%B0%202035%20/%20Sparta%202035%20%5BP%5D%20%5BRUS%20/%20RUS%5D%20%282025%2C%20TBS%29%20%281.5.0.319%20%2B%203%20DLC%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:1AC31A6DD7B01FFAE9D102E1B7CF06A22E6424E9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-22T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "16.19 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6767709\">RuTracker Topic Page</a>"
     },
@@ -139627,7 +139716,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1485579B3990D40A32787496E8B01D1114C184AD&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "88.84 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6658919\">RuTracker Topic Page</a>"
     },
@@ -139787,7 +139876,7 @@
       "uris": [
         "magnet:?xt=urn:btih:41A10F8B86F038977AE365F0FEFDB9D4D37E845F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-21T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "5.26 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5649174\">RuTracker Topic Page</a>"
     },
@@ -140100,7 +140189,7 @@
       "uris": [
         "magnet:?xt=urn:btih:411809BF4214CA7C994EB13A0180A12B0A90CFF5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2019-07-23T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "1.46 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5758316\">RuTracker Topic Page</a>"
     },
@@ -140692,7 +140781,7 @@
       "uris": [
         "magnet:?xt=urn:btih:91B6DC0CD9D7AB2134FF4991508C7BB523754F11&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "39.32 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6900632\">RuTracker Topic Page</a>"
     },
@@ -140739,7 +140828,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D1C93A6B3AA0724B05F594B98CA391F889FCA603&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "39.99 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6937069\">RuTracker Topic Page</a>"
     },
@@ -143303,6 +143392,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=3786089\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Strategic Command Classic (v1.2) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:C430155DF44C38B7F0DE198DC8A91A80BB943A76&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2024-10-05T09:00:00Z",
+      "fileSize": "2.05 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6498469\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Strategic Command WWII: War in Europe, World at War, World War I (v1.31.01) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:9786A4432C07BFDB65585FBF84195E4733976B9C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -143396,10 +143494,10 @@
     {
       "title": "Strategos [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:27B53B44EF25EB149C792F148D500993CA2F88BC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5DF92C0263AE6A76E4009FCB7A477795FE464C8B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-07T09:00:00Z",
-      "fileSize": "15.53 GB",
+      "fileSize": "15.54 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6806646\">RuTracker Topic Page</a>"
     },
     {
@@ -143417,7 +143515,7 @@
     {
       "title": "Stray (v1.5) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:BE0630848E8B92928A2D9B3E6F3EEAA8C00A7C06&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Stray%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2014%5D%20%282022%2C%20Adventure%29%20%281.5%23368%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:BE0630848E8B92928A2D9B3E6F3EEAA8C00A7C06&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-22T09:00:00Z",
       "fileSize": "6.3 GB",
@@ -143801,9 +143899,10 @@
     {
       "title": "Strike Force Heroes (v1.28) (SteamRIP)",
       "uris": [
-        "https://megadb.net/mszx00yjktmx"
+        "https://megadb.net/mszx00yjktmx",
+        "https://bzzhr.to/d86jjjlm0q3t"
       ],
-      "uploadDate": "2024-09-04T17:48:52Z",
+      "uploadDate": "2026-12-02T03:00:36Z",
       "fileSize": "2.9 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/strike-force-heroes-free-download-o1\">Website with instructions for launching the game</a>"
     },
@@ -143821,7 +143920,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DC0278C7FDEF4D614D26B8D005876F5C2D538E4C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-03T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "17.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6837463\">RuTracker Topic Page</a>"
     },
@@ -144294,23 +144393,23 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/subnautica-free-download-s2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Subnautica 2 (Build 25085363, Build 25400633) (SteamRIP)",
+      "title": "Subnautica 2 (v0.2.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "https://gofile.io/d/3juu4Uwm",
-        "https://bzzhr.to/hptr7stdutz8"
+        "magnet:?xt=urn:btih:B8B8FE601CE4D79EB279A30C602DB7CB22699035&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-14T16:31:32Z",
-      "fileSize": "13.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/subnautica-2-free-download\">Website with instructions for launching the game</a>"
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "16.89 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857785\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Subnautica 2 (v0.1.2.3) [Portable] (InsaneRamZes)",
+      "title": "Subnautica 2 (v0.2.0.0, Build 26494769) (SteamRIP)",
       "uris": [
-        "magnet:?xt=urn:btih:F6E8A35D0984599348379A6F0575DE6CCE00B3AF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "https://gofile.io/d/eWgGbfcN",
+        "https://bzzhr.to/2v4nxronbain"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
-      "fileSize": "15.3 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857785\">RuTracker Topic Page</a>"
+      "uploadDate": "2026-12-02T05:47:56Z",
+      "fileSize": "14.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/subnautica-2-free-download\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Subnautica: Below Zero (Build 03102025) [Online-Fix]",
@@ -144548,6 +144647,15 @@
       "uploadDate": "2026-08-21T09:00:00Z",
       "fileSize": "4.88 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4856703\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Sudocats (v1.11) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:F62333A236F0A47E1C1ACBDF7667A06C7F8F678B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2023-02-24T09:00:00Z",
+      "fileSize": "299.6 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6327215\">RuTracker Topic Page</a>"
     },
     {
       "title": "Sudoku Mansion (v1.3.4) [Portable]",
@@ -145894,9 +146002,10 @@
     {
       "title": "Supercar Collection Simulator (Build 25342118) (SteamRIP)",
       "uris": [
-        "https://megadb.net/23f5602fed9c4ac1"
+        "https://megadb.net/23f5602fed9c4ac1",
+        "https://bzzhr.to/yno8nq93i4gp"
       ],
-      "uploadDate": "2026-10-12T20:25:04Z",
+      "uploadDate": "2026-12-02T03:59:34Z",
       "fileSize": "1.9 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/supercar-collection-simulator-free-download\">Website with instructions for launching the game</a>"
     },
@@ -147320,7 +147429,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6D15866B5BB2474173F03E6911FEA7F68AA76ABA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-21T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "66.2 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5478763\">RuTracker Topic Page</a>"
     },
@@ -150375,7 +150484,7 @@
     {
       "title": "Terry's Other Games (v1.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:8749D03C7835B7CED3BD84D99CDF6DA1998B8FA5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Terry%27s%20Other%20Games%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2019%5D%20%282025%2C%20Arcade%29%20%281.1%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:8749D03C7835B7CED3BD84D99CDF6DA1998B8FA5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-03-21T09:00:00Z",
       "fileSize": "317.9 MB",
@@ -150510,15 +150619,6 @@
       "uploadDate": "2026-09-23T08:43:39Z",
       "fileSize": "5.1 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/tetris-forever-free-download\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Tetris® Forever (v1.06) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:64610FDDBBCC2540DC869AE5610394B467869B55&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-04-18T09:00:00Z",
-      "fileSize": "5.23 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6599324\">RuTracker Topic Page</a>"
     },
     {
       "title": "TETRIS® THE GRAND MASTER 4 -ABSOLUTE EYE- (v1.0.3) (SteamRIP)",
@@ -151352,15 +151452,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6490555\">RuTracker Topic Page</a>"
     },
     {
-      "title": "The Bard's Tale IV : Barrows Deep (v4.18.3) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:3C7803CA446A4B0E0908352E450DB694EAFB4F6F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-07T09:00:00Z",
-      "fileSize": "27.84 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6693932\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "The Bard's Tale IV: Director's Cut (v4) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:38697ADA050456D3522053D0FE6D0CEEEC1843B2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -151646,7 +151737,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A1EC9AB73FA2FC9AA13AD1065D3E3BB33C342D82&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "55.54 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6903361\">RuTracker Topic Page</a>"
     },
@@ -152660,15 +152751,6 @@
       "uploadDate": "2026-07-16T07:15:49Z",
       "fileSize": "5.8 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/the-crimson-maid-free-download\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "The Crimson Maid (v1.0.2) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:7D93B5632D88AB73E4B3025264E7CCA59AEAF894&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-09-05T09:00:00Z",
-      "fileSize": "5.58 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6904498\">RuTracker Topic Page</a>"
     },
     {
       "title": "The Crooked Man [Portable]",
@@ -153898,7 +153980,7 @@
       "uris": [
         "magnet:?xt=urn:btih:71FFC0A85F9493CBC2166AC98CE236498FB0405F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-11-28T09:00:00Z",
       "fileSize": "4.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6944085\">RuTracker Topic Page</a>"
     },
@@ -156771,7 +156853,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C2857C2E08A22E19F33DF51D74888EBC6B63F1F7&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-18T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "13.99 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6608367\">RuTracker Topic Page</a>"
     },
@@ -156862,7 +156944,7 @@
       "uris": [
         "magnet:?xt=urn:btih:673858FD6C9C3387BEA35FE5C32B7EC8C0603297&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "100.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945504\">RuTracker Topic Page</a>"
     },
@@ -157833,7 +157915,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DB3A9DCE21C460C45E9332851BA163C8EB785512&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-30T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "90.1 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6762542\">RuTracker Topic Page</a>"
     },
@@ -158092,12 +158174,12 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/the-precinct-free-download\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "The Precinct (v1.14.25210) [Portable] (InsaneRamZes)",
+      "title": "The Precinct (v1.15.25843) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:5CB3AD779C88C6522301A3A6BA0291D9A9A8FA87&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E629E58F3FB8971FB41CEBEA77693B2189DCEAA6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-12T09:00:00Z",
-      "fileSize": "9.15 GB",
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "7.18 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6692433\">RuTracker Topic Page</a>"
     },
     {
@@ -159750,7 +159832,7 @@
       "uris": [
         "magnet:?xt=urn:btih:55A27DD43BB9424F4520B67B6771B00C74595C5A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "124.76 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6433681\">RuTracker Topic Page</a>"
     },
@@ -160130,6 +160212,15 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/the-universim-free-download-t1\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "The Universim (v1.1.16.49203) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:E1386F80205FB5005EBA5ADE6E3F8B5849F09F8E&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-30T09:00:00Z",
+      "fileSize": "5.12 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5606944\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "The Unknown (Installed: 3.3 GB) [Installer] (FitGirl)",
       "uris": [
         "magnet:?xt=urn:btih:BBA3E4C5D1CF09F0BB9CE6C280165AADA3AD1236&dn=The+Unknown+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce"
@@ -160373,7 +160464,7 @@
       "uris": [
         "magnet:?xt=urn:btih:48884BF66C47E06C5BD0C4234E12427F15034331&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2023-12-02T09:00:00Z",
+      "uploadDate": "2023-12-01T17:49:16Z",
       "fileSize": "57.17 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6450098\">RuTracker Topic Page</a>"
     },
@@ -160730,7 +160821,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E03D0BF309902057044CD0E5E23AAC2F11B11AC8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "97.37 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6915767\">RuTracker Topic Page</a>"
     },
@@ -162521,15 +162612,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6906272\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Tiny Bookshop (v1.1.3) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:6E1D35005A354ABE252EF28D5412810D946EB14B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-08-10T09:00:00Z",
-      "fileSize": "1.65 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6731189\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Tiny Bookshop (v1.1.6) (SteamRIP)",
       "uris": [
         "https://megadb.net/drez4yfdi02i"
@@ -163656,10 +163738,10 @@
       "title": "Tomb Raider Definitive Edition (v1.01.0.0) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/WVU0jB",
-        "https://1fichier.com/?lg5sul2cgxuvlas4sn2g",
-        "https://bzzhr.to/65fwvxizlizs"
+        "https://bzzhr.to/koxuz335s65v",
+        "https://1fichier.com/?lg5sul2cgxuvlas4sn2g"
       ],
-      "uploadDate": "2026-07-10T21:21:08Z",
+      "uploadDate": "2026-12-02T03:07:43Z",
       "fileSize": "22.4 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/tomb-raider-definitive-edition-free-download\">Website with instructions for launching the game</a>"
     },
@@ -163697,7 +163779,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E02253F182AA75E672F1484D41A558FE34963D16&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "145.94 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6397007\">RuTracker Topic Page</a>"
     },
@@ -163919,6 +164001,15 @@
       "descriptionHtml": "<a href=\"https://online-fix.me/games/strategy/17434-topple-tactics-po-seti.html\">Online-Fix Page</a>"
     },
     {
+      "title": "Topple Tactics (v1.3.5) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:F7B4A42F556173997869F7F6CA112677F8BC0E82&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-07-15T09:00:00Z",
+      "fileSize": "291.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6718721\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Torchlight + Torchlight II (v1.25.9.5) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:F29E0145FDDEFD4A4118522FCC9025D7D4DD60F7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -163959,7 +164050,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2F5248D1351761F80DCFD00C8E4E26F4EF9AD298&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2019-03-29T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "243.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5711192\">RuTracker Topic Page</a>"
     },
@@ -164293,15 +164384,6 @@
       "uploadDate": "2026-02-11T15:47:36Z",
       "fileSize": "53.08 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6815588\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Total War: Rome II (v2.5.6) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:14AA73C4E18264EB40005501731AFBB463340827&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-08-24T09:00:00Z",
-      "fileSize": "32.07 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6817978\">RuTracker Topic Page</a>"
     },
     {
       "title": "Total War: ROME II - Emperor Edition (v2.4.0.19534 + All DLCs) (SteamRIP)",
@@ -165646,7 +165728,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5EFBE2E56971AB6AD0D347C1C507F55D4A642DE9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "562.98 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6906786\">RuTracker Topic Page</a>"
     },
@@ -169068,7 +169150,7 @@
       "uris": [
         "magnet:?xt=urn:btih:B837E07FE028C6E552949B9C1669554DBC1933D6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-21T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "15.22 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5758308\">RuTracker Topic Page</a>"
     },
@@ -169398,6 +169480,15 @@
       "uploadDate": "2025-05-31T01:44:37Z",
       "fileSize": "488 MB",
       "descriptionHtml": "<a href=\"https://steamrip.com/union-of-gnomes-free-download\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Union of Gnomes (v1.5.28) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:6B956447A4496B36D73C440F7CC1457224D31FEF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-04-17T09:00:00Z",
+      "fileSize": "586.9 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6687099\">RuTracker Topic Page</a>"
     },
     {
       "title": "United Assault - Battle of the Bulge (v1.0.0) [Installer] (DODI)",
@@ -169792,7 +169883,7 @@
       "uris": [
         "magnet:?xt=urn:btih:FCE9F39EF07696DF5683FDFA4BCCD618B4EBF028&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-16T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "6.78 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5612422\">RuTracker Topic Page</a>"
     },
@@ -171226,22 +171317,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6886600\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Vectronom (v1.1.4.2182.2322) [Portable]",
+      "title": "VED (v1.0) [Installer] (GOG)",
       "uris": [
-        "magnet:?xt=urn:btih:8E972444B0B71262B1481097ADF8E8A1B67722B9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E942B9B7D93FDC246D13EA8233F345CA50614CAB&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-11-22T09:00:00Z",
-      "fileSize": "461.3 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6776143\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "VED (v1.03) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:1EDE5E0581E0CBF12C05B79EC4AB95F97B31F69C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-02-09T09:00:00Z",
-      "fileSize": "2.71 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6600272\">RuTracker Topic Page</a>"
+      "uploadDate": "2022-07-31T09:00:00Z",
+      "fileSize": "1.02 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6241668\">RuTracker Topic Page</a>"
     },
     {
       "title": "Ved: Recure (Build 25455509) (SteamRIP)",
@@ -171735,6 +171817,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6898313\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Vibe Train (Build 27008617) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:6A06FB80A463A767A1EE6729B43AE749C085FEC2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-01T09:00:00Z",
+      "fileSize": "201.8 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945802\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Vibrant Frame (v0.0.5) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:FCC3574C19AC452B337DAE4D5EA2DFE7CBA45E9B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -171789,9 +171880,9 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/victoria-3-free-download-q1\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Victoria 3 (v1.15.2) [Portable] (InsaneRamZes)",
+      "title": "Victoria 3 (v1.15.3) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:EFE9917AC2DBCB792EB2D31A90C6FDBF5705DED6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:EBB7CCA7A59AD23D232166690ED66DFA4DA2F032&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "9 GB",
@@ -172590,6 +172681,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5377421\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Void Reaver (v1.0.3) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:E67424A765726EEFCC6837C6ACADEDBEB48C81DE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-30T09:00:00Z",
+      "fileSize": "2.52 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6936407\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Void Sails (Installed: 7.5 GB) [Installer] (FitGirl)",
       "uris": [
         "magnet:?xt=urn:btih:ABEA2204E9F100F0159AA693C1D40B33A294C61B&dn=Void+Sails+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce"
@@ -172880,7 +172980,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0164EA8476786D4C8F04DFC5A94071C23917BA0E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-29T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "2.76 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6900186\">RuTracker Topic Page</a>"
     },
@@ -173318,6 +173418,15 @@
       "uploadDate": "2026-01-11T09:00:00Z",
       "fileSize": "750.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6771488\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Wall World Strategy (v1.0.2.298) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:02B53E9D3EA19C0BB5968EF74F0609D18DCDE79A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-30T09:00:00Z",
+      "fileSize": "2.37 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6936413\">RuTracker Topic Page</a>"
     },
     {
       "title": "Wallachia: Reign of Dracula (Build 5610992) [Portable]",
@@ -174016,18 +174125,19 @@
     {
       "title": "Warhammer 40,000: Dawn of War IV (Build 26978849) (SteamRIP)",
       "uris": [
+        "https://gofile.io/d/ok2Bighs",
         "https://bzzhr.to/jbh3bljikqtg"
       ],
-      "uploadDate": "2026-12-01T01:06:11Z",
+      "uploadDate": "2026-12-02T05:50:03Z",
       "fileSize": "65.4 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/warhammer-40000-dawn-of-war-iv-free-download\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Warhammer 40,000: Dawn of War IV (v6938.118397) [Portable] (InsaneRamZes)",
+      "title": "Warhammer 40,000: Dawn of War IV (v6968.118629) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:B495B4A7D89BCAE984E92E2AA0DF48212DB3F8A5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:25E10FE378F4AB69B02B012DF5A443CAE7EE03A5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-02T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "97.68 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945421\">RuTracker Topic Page</a>"
     },
@@ -174135,7 +174245,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6F7CD10E3A63D374E3F01BA2B2CA30C10D82A818&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-03T09:00:00Z",
       "fileSize": "41.8 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6293603\">RuTracker Topic Page</a>"
     },
@@ -174284,6 +174394,15 @@
       "uploadDate": "2026-11-10T13:39:11Z",
       "fileSize": "470 MB",
       "descriptionHtml": "<a href=\"https://steamrip.com/warhammer-survivors-free-download\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Warhammer Survivors [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:BD54272442E484B21A5A8A155990C6C4DA1A6EF6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-02T09:00:00Z",
+      "fileSize": "470.7 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6936711\">RuTracker Topic Page</a>"
     },
     {
       "title": "Warhammer Underworlds - Shadespire Edition (v1.8.8) [Installer] (GOG)",
@@ -176519,12 +176638,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6273742\">RuTracker Topic Page</a>"
     },
     {
-      "title": "White Knuckle (Build 25544229) (SteamRIP)",
+      "title": "White Knuckle (Build 27012233) (SteamRIP)",
       "uris": [
-        "https://bzzhr.to/3w24m386dm1x"
+        "https://megadb.net/e77caa383225dedc",
+        "https://bzzhr.to/vc6aqye5453g"
       ],
-      "uploadDate": "2026-09-26T17:08:36Z",
-      "fileSize": "8.8 GB",
+      "uploadDate": "2026-12-02T04:42:59Z",
+      "fileSize": "1.8 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/white-knuckle-free-download\">Website with instructions for launching the game</a>"
     },
     {
@@ -177480,7 +177600,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C701E8F0BE04840AA6DA58DD705218F0E745F041&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-05-04T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "359.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6772130\">RuTracker Topic Page</a>"
     },
@@ -178016,7 +178136,7 @@
       "uris": [
         "magnet:?xt=urn:btih:33BE4EE922DF91DFF64064E61EB00E79A0147EA8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "2.83 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945530\">RuTracker Topic Page</a>"
     },
@@ -180560,7 +180680,7 @@
       "uris": [
         "magnet:?xt=urn:btih:548E767E104F21B80EE4381E024F8BFE70E4D024&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2024-11-11T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "403.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6513113\">RuTracker Topic Page</a>"
     },
@@ -181011,7 +181131,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D7DF720F345B54ECAC2AE0F31CADA155C9E1F6DB&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-07T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "34.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6422925\">RuTracker Topic Page</a>"
     },
@@ -181029,7 +181149,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5EFBFD349855E8DFA9BFB7219927783318DA24B4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-02T09:00:00Z",
       "fileSize": "217.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6944092\">RuTracker Topic Page</a>"
     },
@@ -181807,15 +181927,6 @@
       "uploadDate": "2025-09-19T09:00:00Z",
       "fileSize": "651.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6746408\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Zoeti (v1.2.4) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:82F37FD123B4072E6896D776CDB6920F15009A76&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2025-06-03T09:00:00Z",
-      "fileSize": "2.09 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6353785\">RuTracker Topic Page</a>"
     },
     {
       "title": "Zombie Army 4: Dead War (v2.02 Build 2020.10.21.973201) (SteamRIP)",
