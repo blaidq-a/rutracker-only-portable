@@ -2,6 +2,146 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Killer Bean (v0078c, Build 27108698) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/MyfRXZDx",
+        "https://bzzhr.to/seeulc7m2jv1"
+      ],
+      "uploadDate": "2026-12-04T05:25:48Z",
+      "fileSize": "8.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/killer-bean-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/killer-bean-free-download",
+        "base": "Killer Bean",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "PANICORE (v1.5.5, Build 27036284) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/5QRjQlpg",
+        "https://bzzhr.to/g5ds4y6on0rv"
+      ],
+      "uploadDate": "2026-12-04T04:52:15Z",
+      "fileSize": "17.2 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/panicore-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/panicore-free-download",
+        "base": "PANICORE",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "PowerWash Simulator 2 (Build 25599651) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/kMewzRUS",
+        "https://bzzhr.to/ap6ixyo6edi2"
+      ],
+      "uploadDate": "2026-12-04T04:13:19Z",
+      "fileSize": "10.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/powerwash-simulator-2-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/powerwash-simulator-2-free-download",
+        "base": "PowerWash Simulator 2",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Brotato (v1.2.0.6, Build 27111112) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/d5cbde2c99bd6784"
+      ],
+      "uploadDate": "2026-12-04T03:49:18Z",
+      "fileSize": "1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/brotato-free-download-o1\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/brotato-free-download-o1",
+        "base": "Brotato",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "MY HERO ACADEMIA: All’s Justice (Build 25569308) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/vSvDwQHt",
+        "https://bzzhr.to/v57m3psxt69d"
+      ],
+      "uploadDate": "2026-12-04T03:37:41Z",
+      "fileSize": "12.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/my-hero-academia-alls-justice-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/my-hero-academia-alls-justice-free-download",
+        "base": "MY HERO ACADEMIA: All’s Justice",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Rust (v2637, Build 27094037) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/exxbynpb1u0g"
+      ],
+      "uploadDate": "2026-12-04T03:35:54Z",
+      "fileSize": "31.5 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/rust-free-download-2a\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/rust-free-download-2a",
+        "base": "Rust",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Suzerain (v4.0.0, Build 27088448) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/f389554887ee3130"
+      ],
+      "uploadDate": "2026-12-04T03:26:01Z",
+      "fileSize": "4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/suzerain-free-download-1n\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/suzerain-free-download-1n",
+        "base": "Suzerain",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Bloons TD 6 (v58.1.12441, Build 27107919) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/d6e28xgj6p2e"
+      ],
+      "uploadDate": "2026-12-04T02:54:27Z",
+      "fileSize": "2.22 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/bloons-td-6-free-download-2a\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/bloons-td-6-free-download-2a",
+        "base": "Bloons TD 6",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "Deep Rock Galactic (v1.40.169161.0, Build 27111607) (SteamRIP)",
       "uris": [
         "https://megadb.net/e300b9a070fb4dd7"
@@ -107,33 +247,16 @@
       }
     },
     {
-      "title": "Cities: Skylines II (v1.6.4f1, Build 26404411) (SteamRIP)",
+      "title": "Cities: Skylines II (v1.7.0f1, Build 26983845) (SteamRIP)",
       "uris": [
-        "https://bzzhr.to/8cga8353itvy"
+        "https://bzzhr.to/pjzwb8j1zd3y"
       ],
-      "uploadDate": "2026-11-15T02:32:28Z",
-      "fileSize": "88.2 GB",
+      "uploadDate": "2026-12-04T00:05:15Z",
+      "fileSize": "93.6 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/cities-skylines-two-free-download\">Website with instructions for launching the game</a>",
       "debug": {
         "page": "https://steamrip.com/cities-skylines-two-free-download",
         "base": "Cities: Skylines II",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Bloons TD 6 (v58.0.12416, Build 27098871) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/z8vtaes6o5er"
-      ],
-      "uploadDate": "2026-12-03T23:49:19Z",
-      "fileSize": "2.22 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/bloons-td-6-free-download-2a\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/bloons-td-6-free-download-2a",
-        "base": "Bloons TD 6",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -303,10 +426,10 @@
     {
       "title": "BeamNG.drive (v0.40.6.0, Build 26758896) (SteamRIP)",
       "uris": [
-        "https://gofile.io/d/Z7okpboL",
+        "https://gofile.io/d/792k9Pcp",
         "https://bzzhr.to/wx38evchcqxi"
       ],
-      "uploadDate": "2026-12-02T06:05:04Z",
+      "uploadDate": "2026-12-03T19:07:21Z",
       "fileSize": "52.1 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/beamng-drive-free-download-3e\">Website with instructions for launching the game</a>",
       "debug": {
@@ -735,7 +858,7 @@
       }
     },
     {
-      "title": "Zombies Aren't Real (v0.45.1-5-ge8c1348dd, Build 26920962, Build 26692741) (SteamRIP)",
+      "title": "Zombies Aren't Real (v0.45.1-5-ge8c1348dd, Build 26920962) (SteamRIP)",
       "uris": [
         "https://megadb.net/01f9e8bd91ec7aa0",
         "https://bzzhr.to/5qvgxt3b8g9j"
@@ -953,7 +1076,7 @@
       }
     },
     {
-      "title": "UNBEATABLE (v2.6.0, Build 24420036) (SteamRIP)",
+      "title": "UNBEATABLE (v2.6.0, Build 26986697) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/rL5JpvHS",
         "https://bzzhr.to/h8sidw9msu1n"
@@ -4247,23 +4370,6 @@
       }
     },
     {
-      "title": "Brotato (v1.2.0.1, Build 26406319) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/b5f4ed63cb3f8172"
-      ],
-      "uploadDate": "2026-11-03T16:33:57Z",
-      "fileSize": "1 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/brotato-free-download-o1\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/brotato-free-download-o1",
-        "base": "Brotato",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "SULFUR (v1.0.3, Build 26244323) (SteamRIP)",
       "uris": [
         "https://megadb.net/69f9cbef24dc4e3d"
@@ -4712,24 +4818,6 @@
       "debug": {
         "page": "https://steamrip.com/airport-contraband-free-download",
         "base": "Airport Contraband",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Rust (v2635, Build 26140533) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/dg5fhgcv00i4",
-        "https://itsfileditchfiles.st/alpha41/ce79e83aeb4b2596c5d9/RUST-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-30T23:21:05Z",
-      "fileSize": "31.3 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/rust-free-download-2a\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/rust-free-download-2a",
-        "base": "Rust",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -10717,24 +10805,6 @@
       }
     },
     {
-      "title": "Killer Bean (v0074i, Build 25722013) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/qrCKbXvA",
-        "https://bzzhr.to/swp39o0f94vk"
-      ],
-      "uploadDate": "2026-10-05T19:37:50Z",
-      "fileSize": "8.81 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/killer-bean-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/killer-bean-free-download",
-        "base": "Killer Bean",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Palworld (v1.0.5.102999, Build 25246127) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/02dn9zq6n2oh",
@@ -11879,24 +11949,6 @@
       "debug": {
         "page": "https://steamrip.com/death-delivery-free-download",
         "base": "Death Delivery",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "PowerWash Simulator 2 (Build 24530219) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/pT7uLiHB",
-        "https://bzzhr.to/9dwlezmpm1dq"
-      ],
-      "uploadDate": "2026-10-02T08:17:58Z",
-      "fileSize": "9.6 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/powerwash-simulator-2-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/powerwash-simulator-2-free-download",
-        "base": "PowerWash Simulator 2",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -39912,23 +39964,6 @@
       }
     },
     {
-      "title": "MY HERO ACADEMIA: All’s Justice (Build 21279040) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/eu4y8dxr3905"
-      ],
-      "uploadDate": "2026-06-07T09:40:42Z",
-      "fileSize": "12.6 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/my-hero-academia-alls-justice-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/my-hero-academia-alls-justice-free-download",
-        "base": "MY HERO ACADEMIA: All’s Justice",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "PARANORMASIGHT: The Mermaid's Curse (Build 21290626) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/ousgE4",
@@ -48859,24 +48894,6 @@
       "debug": {
         "page": "https://steamrip.com/seclusa-free-download",
         "base": "Seclusa",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "PANICORE (v1.3.1) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/dqoU7a",
-        "https://bzzhr.to/bo495rj8eo77"
-      ],
-      "uploadDate": "2026-02-24T22:11:08Z",
-      "fileSize": "14.9 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/panicore-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/panicore-free-download",
-        "base": "PANICORE",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -69990,23 +70007,6 @@
       "debug": {
         "page": "https://steamrip.com/cryptmaster-free-download",
         "base": "Cryptmaster",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Suzerain (v3.0.9) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/442hr7veo75y"
-      ],
-      "uploadDate": "2024-09-04T20:55:08Z",
-      "fileSize": "1.7 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/suzerain-free-download-1n\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/suzerain-free-download-1n",
-        "base": "Suzerain",
         "kind": "main",
         "section": null,
         "notes": [],
