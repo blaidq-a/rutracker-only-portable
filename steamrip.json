@@ -2,6 +2,305 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Deep Rock Galactic (v1.40.169161.0, Build 27111607) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/e300b9a070fb4dd7"
+      ],
+      "uploadDate": "2026-12-04T02:32:17Z",
+      "fileSize": "3.6 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/deep-rock-galactic-free-download-1w\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/deep-rock-galactic-free-download-1w",
+        "base": "Deep Rock Galactic",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Dumpster Gang (Build 27058657) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/0711768e8b84a853"
+      ],
+      "uploadDate": "2026-12-04T01:49:27Z",
+      "fileSize": "865 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/dumpster-gang-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/dumpster-gang-free-download",
+        "base": "Dumpster Gang",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Ready or Not (Build 27084019) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/2k07c48cc5qu"
+      ],
+      "uploadDate": "2026-12-04T01:39:52Z",
+      "fileSize": "43.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/ready-or-not-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/ready-or-not-free-download",
+        "base": "Ready or Not",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "GRIME II (v1.3.19021, Build 25903147) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/HAvVtQQw",
+        "https://bzzhr.to/lplkujnhsa84"
+      ],
+      "uploadDate": "2026-12-04T01:24:38Z",
+      "fileSize": "27.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/grime-ii-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/grime-ii-free-download",
+        "base": "GRIME II",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Skul: The Hero Slayer (Build 20492693) (Note: Run: “SkulCCLx64.exe”) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/25066d1cf9660be5"
+      ],
+      "uploadDate": "2026-12-04T01:14:09Z",
+      "fileSize": "1.5 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/skul-the-hero-slayer-free-download-2i\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/skul-the-hero-slayer-free-download-2i",
+        "base": "Skul: The Hero Slayer",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "Note: Run: “SkulCCLx64.exe”"
+        ],
+        "containers": []
+      }
+    },
+    {
+      "title": "Spaceflight Simulator (v1.6.00.16, Build 22590699) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/o4qwjwun4dmw"
+      ],
+      "uploadDate": "2026-12-04T00:34:58Z",
+      "fileSize": "109 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/spaceflight-simulator-free-download-1o\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/spaceflight-simulator-free-download-1o",
+        "base": "Spaceflight Simulator",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Cities: Skylines II (v1.6.4f1, Build 26404411) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/8cga8353itvy"
+      ],
+      "uploadDate": "2026-11-15T02:32:28Z",
+      "fileSize": "88.2 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/cities-skylines-two-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/cities-skylines-two-free-download",
+        "base": "Cities: Skylines II",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Bloons TD 6 (v58.0.12416, Build 27098871) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/z8vtaes6o5er"
+      ],
+      "uploadDate": "2026-12-03T23:49:19Z",
+      "fileSize": "2.22 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/bloons-td-6-free-download-2a\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/bloons-td-6-free-download-2a",
+        "base": "Bloons TD 6",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Horsey Game (v1.7, Build 27098912) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/73b3de4e50a6ef5e"
+      ],
+      "uploadDate": "2026-12-03T22:01:22Z",
+      "fileSize": "76.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/horsey-game-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/horsey-game-free-download",
+        "base": "Horsey Game",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Cronos: The New Dawn (v2.0.0.0, Build 27089355) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/50k0frskthl7",
+        "https://gofile.io/d/Iiww3fpi"
+      ],
+      "uploadDate": "2026-12-03T21:48:15Z",
+      "fileSize": "24.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/cronos-the-new-dawn-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/cronos-the-new-dawn-free-download",
+        "base": "Cronos: The New Dawn",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "SOMBRAS: negative frames (Build 27118116) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/m9ymlH0O",
+        "https://megadb.net/2d5c2ea7edf71545"
+      ],
+      "uploadDate": "2026-12-03T21:42:15Z",
+      "fileSize": "2.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/sombras-negative-frames-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/sombras-negative-frames-free-download",
+        "base": "SOMBRAS: negative frames",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Thief: The Dark Project Remastered (Build 27108750) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/KeT09gfM",
+        "https://bzzhr.to/ab95loooke4l"
+      ],
+      "uploadDate": "2026-12-03T21:40:51Z",
+      "fileSize": "6.14 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/thief-the-dark-project-remastered-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/thief-the-dark-project-remastered-free-download",
+        "base": "Thief: The Dark Project Remastered",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Reshine (Build 26976401) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/UVgN77L1",
+        "https://bzzhr.to/rgcc7r4p14uv"
+      ],
+      "uploadDate": "2026-12-03T21:04:31Z",
+      "fileSize": "4.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/reshine-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/reshine-free-download",
+        "base": "Reshine",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Dungeon Defenders (v10.10.12, Build 27116201) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/whdqfifsbv5f"
+      ],
+      "uploadDate": "2026-12-03T20:24:21Z",
+      "fileSize": "11 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/dungeon-defenders-free-download-1l\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/dungeon-defenders-free-download-1l",
+        "base": "Dungeon Defenders",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Moon Sweepers (v1.0.7, Build 27085255) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/5bcf2b9736152d3f"
+      ],
+      "uploadDate": "2026-12-03T20:12:50Z",
+      "fileSize": "442 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/moon-sweepers-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/moon-sweepers-free-download",
+        "base": "Moon Sweepers",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Minecraft Dungeons II (v1.2.2.0, Build 26808837) (Note: Run GDK_Helper.bat, which is located in the game…) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/Pm1kjfYm",
+        "https://bzzhr.to/rf7dtol8xogn"
+      ],
+      "uploadDate": "2026-12-03T20:02:52Z",
+      "fileSize": "10.2 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/minecraft-dungeons-ii-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/minecraft-dungeons-ii-free-download",
+        "base": "Minecraft Dungeons II",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "1. Run GDK_Helper.bat , which is located in the game folder 2. Turn on the developer mode . (type 3 in cmd then Enter) 3. Install the game. (type 1 in cmd then Enter) 4. Turn off the developer mode . (type 4 in cmd then Enter) 5. Run the game through the start menu shortcut."
+        ],
+        "containers": []
+      }
+    },
+    {
+      "title": "Barotrauma (v1.15.34.1, Build 27058199) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/d9e8d3ccca554691"
+      ],
+      "uploadDate": "2026-12-03T19:35:35Z",
+      "fileSize": "3.87 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/barotrauma-free-download-1r\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/barotrauma-free-download-1r",
+        "base": "Barotrauma",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "BeamNG.drive (v0.40.6.0, Build 26758896) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/Z7okpboL",
@@ -20,6 +319,122 @@
       }
     },
     {
+      "title": "Subnautica 2 (v0.2.0.0, Build 26494769) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/Zla72HiW",
+        "https://bzzhr.to/b4rp21gd1msd"
+      ],
+      "uploadDate": "2026-12-03T12:02:59Z",
+      "fileSize": "14.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/subnautica-2-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/subnautica-2-free-download",
+        "base": "Subnautica 2",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "STEINS;GATE RE:BOOT (Build 25953359) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/DMXxO0Qx",
+        "https://bzzhr.to/90ffnmslfbnu"
+      ],
+      "uploadDate": "2026-12-03T06:32:34Z",
+      "fileSize": "8.83 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/steinsgate-reboot-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/steinsgate-reboot-free-download",
+        "base": "STEINS;GATE RE:BOOT",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Mafia III: Definitive Edition (v1.0.0.1, Build 25654741) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/7qlkc1vkaq94",
+        "https://fileditchfiles.st/balpha28/0db24b7ca4ae9f585915/Mafia-3-DE-SteamRIP.com.rar"
+      ],
+      "uploadDate": "2026-12-03T05:35:08Z",
+      "fileSize": "53.5 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/mafia-three-definitive-edition-free-download-1m\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/mafia-three-definitive-edition-free-download-1m",
+        "base": "Mafia III: Definitive Edition",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Graveyard Keeper 2 (v1.013.4, Build 27081932) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/JunmUVqK",
+        "https://megadb.net/7531438d23ed5c77"
+      ],
+      "uploadDate": "2026-12-03T05:33:48Z",
+      "fileSize": "1.08 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/graveyard-keeper-2-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/graveyard-keeper-2-free-download",
+        "base": "Graveyard Keeper 2",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Plague Inc: Evolved (v1.24.0.9, Build 26621768) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/0bbb54677ea7dc81",
+        "https://bzzhr.to/uuo1o44rdgmr"
+      ],
+      "uploadDate": "2026-12-03T05:31:41Z",
+      "fileSize": "542 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/plague-inc-evolved-free-download-v1\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/plague-inc-evolved-free-download-v1",
+        "base": "Plague Inc: Evolved",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "JUMP FORCE (v3.01) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/zp8xaa1vv3vx",
+        "https://megadb.net/iuz99n7gt2w3",
+        "https://1fichier.com/?x57d92w05qprd55a1z50",
+        "https://megadb.net/bd482ffddf3a7ace"
+      ],
+      "uploadDate": "2026-12-03T05:00:56Z",
+      "fileSize": "20.3 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/jump-force-free-download-1j\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/jump-force-free-download-1j",
+        "base": "JUMP FORCE",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": [
+          {
+            "provider": "GOFILE",
+            "host": "filecrypt",
+            "url": "https://filecrypt.cc/Container/1251CFA504"
+          }
+        ]
+      }
+    },
+    {
       "title": "Warhammer 40,000: Dawn of War IV (Build 26978849) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/ok2Bighs",
@@ -31,24 +446,6 @@
       "debug": {
         "page": "https://steamrip.com/warhammer-40000-dawn-of-war-iv-free-download",
         "base": "Warhammer 40,000: Dawn of War IV",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Subnautica 2 (v0.2.0.0, Build 26494769) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/eWgGbfcN",
-        "https://bzzhr.to/2v4nxronbain"
-      ],
-      "uploadDate": "2026-12-02T05:47:56Z",
-      "fileSize": "14.9 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/subnautica-2-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/subnautica-2-free-download",
-        "base": "Subnautica 2",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -240,32 +637,6 @@
             "provider": "GOFILE",
             "host": "filecrypt",
             "url": "https://filecrypt.cc/Container/33EB541026"
-          }
-        ]
-      }
-    },
-    {
-      "title": "JUMP FORCE (v3.01) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/1rv0xeou6ix2",
-        "https://megadb.net/iuz99n7gt2w3",
-        "https://1fichier.com/?x57d92w05qprd55a1z50",
-        "https://megadb.net/bd482ffddf3a7ace"
-      ],
-      "uploadDate": "2026-12-02T02:37:38Z",
-      "fileSize": "20.3 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/jump-force-free-download-1j\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/jump-force-free-download-1j",
-        "base": "JUMP FORCE",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": [
-          {
-            "provider": "GOFILE",
-            "host": "filecrypt",
-            "url": "https://filecrypt.cc/Container/1251CFA504"
           }
         ]
       }
@@ -1495,23 +1866,6 @@
       }
     },
     {
-      "title": "Cities: Skylines II (v1.6.4f1, Build 26404411) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/8cga8353itvy"
-      ],
-      "uploadDate": "2026-11-15T02:32:28Z",
-      "fileSize": "88.2 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/cities-skylines-two-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/cities-skylines-two-free-download",
-        "base": "Cities: Skylines II",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Lacey's Flash Games (Build 26355347) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/lq98xg3m6gts",
@@ -2113,26 +2467,6 @@
         "kind": "main",
         "section": null,
         "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Minecraft Dungeons II (v1.1.3.0, Build 25910487) (Note: Run GDK_Helper.bat, which is located in the game…) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/FBKEWD3A",
-        "https://bzzhr.to/4z22kdwpq3pd"
-      ],
-      "uploadDate": "2026-11-14T07:04:57Z",
-      "fileSize": "9.1 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/minecraft-dungeons-ii-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/minecraft-dungeons-ii-free-download",
-        "base": "Minecraft Dungeons II",
-        "kind": "main",
-        "section": null,
-        "notes": [
-          "1. Run GDK_Helper.bat , which is located in the game folder 2. Turn on the developer mode . (type 3 in cmd then Enter) 3. Install the game. (type 1 in cmd then Enter) 4. Turn off the developer mode . (type 4 in cmd then Enter) 5. Run the game through the start menu shortcut."
-        ],
         "containers": []
       }
     },
@@ -3355,23 +3689,6 @@
       }
     },
     {
-      "title": "Plague Inc: Evolved (Build 25319476, Build 26078266) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/n8u17wdeqn5b"
-      ],
-      "uploadDate": "2026-11-07T20:06:28Z",
-      "fileSize": "702.6 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/plague-inc-evolved-free-download-v1\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/plague-inc-evolved-free-download-v1",
-        "base": "Plague Inc: Evolved",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Worship (Build 26491933) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/h1kottue3xf4",
@@ -3614,24 +3931,6 @@
       "debug": {
         "page": "https://steamrip.com/crack-free-download",
         "base": "CRACK",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Moon Sweepers (Build 26317497) (SteamRIP)",
-      "uris": [
-        "https://itsfileditchfiles.st/balpha42/8a236625b38f5b24cacb/Moon-Sweepers-SteamRIP.com.rar",
-        "https://megadb.net/adebe2240b5e677e"
-      ],
-      "uploadDate": "2026-11-04T21:27:54Z",
-      "fileSize": "390 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/moon-sweepers-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/moon-sweepers-free-download",
-        "base": "Moon Sweepers",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -3975,24 +4274,6 @@
       "debug": {
         "page": "https://steamrip.com/sulfur-free-download",
         "base": "SULFUR",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Graveyard Keeper 2 (v1.011, Build 26297960) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/Rgn1JpFi",
-        "https://megadb.net/43fb821b80a26872"
-      ],
-      "uploadDate": "2026-11-02T17:10:37Z",
-      "fileSize": "1.1 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/graveyard-keeper-2-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/graveyard-keeper-2-free-download",
-        "base": "Graveyard Keeper 2",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -4492,24 +4773,6 @@
       }
     },
     {
-      "title": "Bloons TD 6 (v57.4.12224, Build 26122510) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/gs2vk7p5vvb7",
-        "https://itsfileditchfiles.st/balpha39/d278531a80903584c0ad/Bloons-TD-6-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-30T14:33:37Z",
-      "fileSize": "2.07 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/bloons-td-6-free-download-2a\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/bloons-td-6-free-download-2a",
-        "base": "Bloons TD 6",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Town to City (v1.1, Build 26218534) (SteamRIP)",
       "uris": [
         "https://megadb.net/0cac45013bf1e5ec"
@@ -4694,24 +4957,6 @@
       }
     },
     {
-      "title": "Ready or Not (Build 25784851) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/blu3tlehp7qn",
-        "https://itsfileditchfiles.st/balpha39/6dc0c9e4a663514b6f93/Ready.Or.Not-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-29T19:58:36Z",
-      "fileSize": "37.1 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/ready-or-not-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/ready-or-not-free-download",
-        "base": "Ready or Not",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "ELDEN RING (Build 25827938) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/qpvferIa",
@@ -4888,24 +5133,6 @@
       "debug": {
         "page": "https://steamrip.com/jalopy-free-download-l1",
         "base": "Jalopy",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Deep Rock Galactic (v1.40.134249.0) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/s53he58ecmlu",
-        "https://bzzhr.to/hl7j8hiqd6rr"
-      ],
-      "uploadDate": "2026-10-28T11:56:32Z",
-      "fileSize": "3.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/deep-rock-galactic-free-download-1w\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/deep-rock-galactic-free-download-1w",
-        "base": "Deep Rock Galactic",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -5277,24 +5504,6 @@
       "debug": {
         "page": "https://steamrip.com/shreddead-free-download",
         "base": "ShredDead",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Cronos: The New Dawn (v1.5.0.0, Build 24470557) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/lbc7ooam4qbz",
-        "https://itsfileditchfiles.st/balpha38/84b6b8c40ffd1cb7beff/Cronos-The-New-Dawn-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-27T11:42:36Z",
-      "fileSize": "22 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/cronos-the-new-dawn-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/cronos-the-new-dawn-free-download",
-        "base": "Cronos: The New Dawn",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -8422,24 +8631,6 @@
       "debug": {
         "page": "https://steamrip.com/used-cars-simulator-free-download",
         "base": "Used Cars Simulator",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Mafia III: Definitive Edition (v1.0.0.1, Build 25654741) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/9dz61qu8tlwa",
-        "https://fileditchfiles.st/balpha28/0db24b7ca4ae9f585915/Mafia-3-DE-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-10-10T03:43:09Z",
-      "fileSize": "53.5 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/mafia-three-definitive-edition-free-download-1m\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/mafia-three-definitive-edition-free-download-1m",
-        "base": "Mafia III: Definitive Edition",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -23353,25 +23544,6 @@
       }
     },
     {
-      "title": "STEINS;GATE RE:BOOT (Build 24796682) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/gb4ztnWx",
-        "https://bzzhr.to/4herkf3yyeno",
-        "https://fileditchfiles.st/balpha7/8439597f030c3c87ae68/Steins.Gate.Re-boot-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-08-22T12:46:35Z",
-      "fileSize": "21.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/steinsgate-reboot-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/steinsgate-reboot-free-download",
-        "base": "STEINS;GATE RE:BOOT",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Yet Another Zombie Survivors (Build 24859542) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/dchx9e26cimk"
@@ -30687,23 +30859,6 @@
       }
     },
     {
-      "title": "Dungeon Defenders (Build 24212142) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/onpxe8geyudk"
-      ],
-      "uploadDate": "2026-07-19T08:38:25Z",
-      "fileSize": "11.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/dungeon-defenders-free-download-1l\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/dungeon-defenders-free-download-1l",
-        "base": "Dungeon Defenders",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Tyranny (Build 3301139) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/CrcA2u",
@@ -37801,23 +37956,6 @@
       }
     },
     {
-      "title": "Barotrauma (v1.13.4.0 + Co-op) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/0z1kv8l936w1"
-      ],
-      "uploadDate": "2026-06-19T14:35:56Z",
-      "fileSize": "3.7 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/barotrauma-free-download-1r\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/barotrauma-free-download-1r",
-        "base": "Barotrauma",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Tormented Souls 2 (Build 23587224) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/1zhmTl",
@@ -41812,24 +41950,6 @@
       }
     },
     {
-      "title": "Horsey Game (v1.59) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/Ui5IYY",
-        "https://megadb.net/xwcliw83hgk6"
-      ],
-      "uploadDate": "2026-05-16T15:29:02Z",
-      "fileSize": "76.1 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/horsey-game-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/horsey-game-free-download",
-        "base": "Horsey Game",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Pizza Slice (v0.67.35) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/L41wmR",
@@ -45707,23 +45827,6 @@
       }
     },
     {
-      "title": "Spaceflight Simulator (v1.6.00.16) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/o4qwjwun4dmw"
-      ],
-      "uploadDate": "2026-04-14T01:11:10Z",
-      "fileSize": "109 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/spaceflight-simulator-free-download-1o\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/spaceflight-simulator-free-download-1o",
-        "base": "Spaceflight Simulator",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "KINGDOM HEARTS HD 2.8 Final Chapter Prologue (Build 15194283) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/eLuuQR",
@@ -46008,25 +46111,6 @@
       "debug": {
         "page": "https://steamrip.com/let-them-trade-free-download",
         "base": "Let Them Trade",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "GRIME II (v1.0.17663) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/5Bt96B",
-        "https://fileditchfiles.me/file.php",
-        "https://bzzhr.to/681gnb9fockn"
-      ],
-      "uploadDate": "2026-04-12T21:24:52Z",
-      "fileSize": "18.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/grime-ii-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/grime-ii-free-download",
-        "base": "GRIME II",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -69923,23 +70007,6 @@
       "debug": {
         "page": "https://steamrip.com/suzerain-free-download-1n",
         "base": "Suzerain",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Skul: The Hero Slayer (v1.09.02) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/21t7wndt86m1"
-      ],
-      "uploadDate": "2024-09-04T20:54:07Z",
-      "fileSize": "1.5 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/skul-the-hero-slayer-free-download-2i\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/skul-the-hero-slayer-free-download-2i",
-        "base": "Skul: The Hero Slayer",
         "kind": "main",
         "section": null,
         "notes": [],
