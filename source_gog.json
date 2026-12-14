@@ -2936,6 +2936,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5795234\">RuTracker Topic Page</a>"
     },
     {
+      "title": "BioShock Infinite (v1.0.1643565) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:9773FC5E7DF9743AE19FD26CE1948892A40A576E&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-10-19T09:00:00Z",
+      "fileSize": "38.42 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5738550\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Bite the Bullet (v1.5.0) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:1F8AF89FE0C47FD33E16FC384E0D3E2B5264099D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -28143,6 +28152,15 @@
       "uploadDate": "2025-05-28T09:00:00Z",
       "fileSize": "1.35 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5920594\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Warhammer 40,000: Gladius - Relics of War (v1.18.03) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:2AF7264137F05B801BD9C992285093C1E4279DF6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-11T09:00:00Z",
+      "fileSize": "5.92 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5586584\">RuTracker Topic Page</a>"
     },
     {
       "title": "Warhammer 40,000: Mechanicus (v1.4.10.0) [Installer] (GOG)",

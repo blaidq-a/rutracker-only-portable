@@ -2,12 +2,12 @@
   "name": "RuTracker Pre-Installed",
   "downloads": [
     {
-      "title": "007 First Light (v1.3.2) [Portable] (InsaneRamZes)",
+      "title": "007 First Light (v1.4.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:D9099D06E619B7D1E4210B54BE0798F7603FAE5C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1C25D917BF7E974447EAEC08DF63E97BB6A10F6B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20007%20First%20Light%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20ENG%5D%20%282026%2C%20Action%29%20%281.4.0%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "53.44 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "53.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6868805\">RuTracker Topic Page</a>"
     },
     {
@@ -31,9 +31,9 @@
     {
       "title": "10 Million Pixels (v1.0.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:BF1BE8C5DF1BA4D4BEA05B9FA7FCE2F7E000ECE4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BF1BE8C5DF1BA4D4BEA05B9FA7FCE2F7E000ECE4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%2010%20Million%20Pixels%20%5BP%5D%20%5BENG%20%2B%202%20/%20ENG%5D%20%282026%2C%20Arcade%29%20%281.0.1%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "637.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950285\">RuTracker Topic Page</a>"
     },
@@ -1111,7 +1111,7 @@
     {
       "title": "Abyssal Lapidary (v1.0.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:E2BC125075CD1AEED02B75A2D64A4EF662EFACA7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E2BC125075CD1AEED02B75A2D64A4EF662EFACA7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Abyssal%20Lapidary%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282026%2C%20Simulation%29%20%281.0.4%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "8.19 GB",
@@ -1176,7 +1176,7 @@
       "uris": [
         "magnet:?xt=urn:btih:95871E1908530200BD5DBC9F9BC7BA8FDDAEF026&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-21T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "3.22 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6917407\">RuTracker Topic Page</a>"
     },
@@ -1379,6 +1379,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6572158\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Aeterna Lucis (v1.260) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:08B726B82BBC0AFEAB17985C54EB359CF6F7B230&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Aeterna%20Lucis%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%5D%20%282026%2C%20Arcade%2C%20Metroidvania%29%20%281.260%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-11T09:00:00Z",
+      "fileSize": "4.01 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949030\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "AeternoBlade [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:253A37F05872614271AB3553CB04B3238F2490BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -1406,12 +1415,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6838848\">RuTracker Topic Page</a>"
     },
     {
-      "title": "AetherCycle (v0.7.3.1) [Portable] (InsaneRamZes)",
+      "title": "AetherCycle (v0.7.3.2) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:306B1E74652FC7E8419A164B34640B92030435EE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:246F53534255D40BCE9D154D9EA2BE3E308E5514&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-12-09T09:00:00Z",
-      "fileSize": "40.91 GB",
+      "fileSize": "40.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6947117\">RuTracker Topic Page</a>"
     },
     {
@@ -1572,7 +1581,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0EC2D1184DF5027D719F9DD981FDBE7FA0C1F8D0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "212.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6770916\">RuTracker Topic Page</a>"
     },
@@ -1968,7 +1977,7 @@
       "uris": [
         "magnet:?xt=urn:btih:365E11CBE1A0F0B2BA81181279A4284EDC3CE84F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-16T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "3.23 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6786244\">RuTracker Topic Page</a>"
     },
@@ -1980,15 +1989,6 @@
       "uploadDate": "2026-08-26T09:00:00Z",
       "fileSize": "176 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6651375\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Ale & Tale Tavern (v1.6.20) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:3FCEB4D2ED8722D0F0596138B6151FFA4856D04D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-30T09:00:00Z",
-      "fileSize": "2.2 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6570356\">RuTracker Topic Page</a>"
     },
     {
       "title": "Alex Hill: Whispers at White Oak Inn [Portable]",
@@ -2128,9 +2128,9 @@
     {
       "title": "Aliens: Fireteam Elite 2 (v1.0.7) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:AB653DBB48B7253599898D709CB1C03398B32287&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AB653DBB48B7253599898D709CB1C03398B32287&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Aliens%3A%20Fireteam%20Elite%202%20%5BP%5D%20%5BENG%20%2B%206%20/%20ENG%5D%20%282026%2C%20Action%29%20%281.0.7%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-07T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "29.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6899825\">RuTracker Topic Page</a>"
     },
@@ -2223,6 +2223,15 @@
       "uploadDate": "2026-10-31T09:00:00Z",
       "fileSize": "9.58 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6634910\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Aloha Solitaire [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:15DB55495D8CEE4B27566CB15EFFFE6A00E08D77&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2010-08-12T09:00:00Z",
+      "fileSize": "15.6 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=2914847\">RuTracker Topic Page</a>"
     },
     {
       "title": "Alone in the Dark (v1.05) [Portable] (InsaneRamZes)",
@@ -2945,15 +2954,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945930\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Anymaker (v0.2) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:BF64BB7EA26C2CD24F5C18008549B5F78882F1B6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "1.07 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6911020\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Ao to ao no shizuku -a calling from tears-, 3days -Michiteyuku koku no kanata de-, Festa!!, 11eyes-Tsumi to batsu to aganai no shoujo [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:291D0EDDCBF60E2025B56EC2C8B2EFEC614EFDBC&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -3111,7 +3111,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D7C9A4E75D4AB2C1E5C17ED916F5B46432F46FEE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-08T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "17.94 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6577325\">RuTracker Topic Page</a>"
     },
@@ -3361,9 +3361,9 @@
     {
       "title": "ARK: Survival Ascended (v97.13) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:FC5CEBBAB5BF2A99F3DFF384E6F3DCA96E99C6CF&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:FC5CEBBAB5BF2A99F3DFF384E6F3DCA96E99C6CF&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Ark%3A%20Survival%20Ascended%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2014%20/%20ENG%5D%20%282023%2C%20Action%29%20%2897.13%20%2B%209%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-14T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "335.8 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6883678\">RuTracker Topic Page</a>"
     },
@@ -3424,9 +3424,9 @@
     {
       "title": "ARMORED CORE™ VI FIRES OF RUBICON™ (v1.09.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:F4F1DEBD02748E8F53272E16C6B4BA6834BDC7B1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:F4F1DEBD02748E8F53272E16C6B4BA6834BDC7B1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Armored%20Core%20VI%20Fires%20Of%20Rubicon%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%5D%20%282023%2C%20TPS%29%20%281.09.1%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "61.12 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6400893\">RuTracker Topic Page</a>"
     },
@@ -3534,7 +3534,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6C4E5D20A17A8A879BE99ED05CD71D4A759BCB2E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "3.31 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6701274\">RuTracker Topic Page</a>"
     },
@@ -3611,12 +3611,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6356565\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Ashes of the Singularity II (v1.0.2.210) [Portable] (InsaneRamZes)",
+      "title": "Ashes of the Singularity II (v1.1.0.4) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:9A87AB9F2F4F755C6413A56AB0FC69526E425AEC&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:7D1921D1E40A85CCD99B646EA597DC9A0A899126&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
-      "fileSize": "16.7 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "16.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6935957\">RuTracker Topic Page</a>"
     },
     {
@@ -3710,20 +3710,20 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6070924\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Assetto Corsa EVO (v0.9.1) [Portable] (InsaneRamZes)",
+      "title": "Assetto Corsa EVO (v0.10.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:DFC5C915BFDE8498E56577673A25743360297649&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:79BFD4E930C513122C13BF126C82870467E5D982&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "64.56 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "98.73 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6689668\">RuTracker Topic Page</a>"
     },
     {
       "title": "ASTLIBRA Revision (v1.3.7) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:96AB4B2456F16BAE58EA0BC519C049731F0FAC3F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:96AB4B2456F16BAE58EA0BC519C049731F0FAC3F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Astlibra%20Revision%20%5BP%5D%20%5BENG%20%2B%204%5D%20%282022%2C%20Arcade%29%20%281.3.7%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2025-10-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "4.39 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6310531\">RuTracker Topic Page</a>"
     },
@@ -3892,9 +3892,9 @@
     {
       "title": "Atelier Ryza Secret Trilogy Deluxe Pack with Pre-purchase Bonus (v1.02) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:AC612A291573162C990729213E0308BEB8D145DA&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AC612A291573162C990729213E0308BEB8D145DA&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%5D%20Atelier%20Ryza%20Secret%20Trilogy%20Deluxe%20%28DX%29%20Pack%20with%20Pre-purchase%20Bonus%20%5BP%5D%20%5BENG%20%2B%204%20/%20JPN%5D%20%282025%2C%20RPG%29%20%281.02%2C%201.01%2C%201.01%20%2B%201%20DLC%29%20%5BPortab"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "58.02 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6808866\">RuTracker Topic Page</a>"
     },
@@ -3991,9 +3991,9 @@
     {
       "title": "Atomfall (v1.2.2) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:6E750EE3D035221F0EB4C397518D937F7312DA8A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:6E750EE3D035221F0EB4C397518D937F7312DA8A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Atomfall%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20ENG%5D%20%282025%2C%20Action%29%20%281.2.2%20%2B%205%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "74.15 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6919619\">RuTracker Topic Page</a>"
     },
@@ -4025,9 +4025,18 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6309552\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Attack of the Astrals (v1.0.12) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:A056DC792765E5B9655BD70E2B96116FB7EBACCD&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Attack%20of%20the%20Astrals%20%5BP%5D%20%5BENG%20%2B%206%5D%20%282026%2C%20TBS%29%20%281.0.12%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-09T09:00:00Z",
+      "fileSize": "270.5 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949369\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Attack on Titan 3 (v1.0.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:9E66F7DFE9A50E82F7C8959D5A23A47D908B7F6F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:9E66F7DFE9A50E82F7C8959D5A23A47D908B7F6F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Attack%20on%20Titan%203%20/%20A.O.T.%203%20%5BP%5D%20%5BENG%20%2B%208%20/%20JPN%5D%20%282026%2C%20Action%29%20%281.0.0.0%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "118.48 GB",
@@ -4108,9 +4117,9 @@
     {
       "title": "Auto Mechanic Tidy Up (v1.0.3) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:AFCCA39C2EEC6A740C8833332287F57833FC3D73&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AFCCA39C2EEC6A740C8833332287F57833FC3D73&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Auto%20Mechanic%20Tidy%20Up%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%5D%20%282025%2C%20Simulation%29%20%281.0.3%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.03 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945793\">RuTracker Topic Page</a>"
     },
@@ -4135,7 +4144,7 @@
     {
       "title": "AUTOMATE DEATH (Build 26744212) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:25E690DD621694161DBB10B4421A861151891F6A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:25E690DD621694161DBB10B4421A861151891F6A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Automate%20Death%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%5D%20%282026%2C%20Strategy%29%20%2826744212%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-23T09:00:00Z",
       "fileSize": "518.7 MB",
@@ -4146,7 +4155,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E1F67C7031516A871DB9861FF65FEED33D442A35&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-15T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "13.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6748686\">RuTracker Topic Page</a>"
     },
@@ -4655,12 +4664,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6850577\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Baldur's Gate 3 (v4.1.1.7631656) [Portable] (InsaneRamZes)",
+      "title": "Baldur's Gate 3 (v4.1.1.7854485) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:4BEF14DA1D7E06AE5B5DE9AC8BFBAE86AB2B6F58&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:07BE009BF010D0A93FE7F90E8AD7BE0DFDAEF5AD&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Baldur%27s%20Gate%20III%20%283%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20ENG%5D%20%282023%2C%20RPG%29%20%284.1.1.7854485%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "148.47 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "148.6 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6588879\">RuTracker Topic Page</a>"
     },
     {
@@ -4945,9 +4954,9 @@
     {
       "title": "Basileia (v1.1.7) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:9767D3838CBF268697B1B6FD7D6C8B6341B0D024&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:9767D3838CBF268697B1B6FD7D6C8B6341B0D024&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Basileia%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282026%2C%20Simulation%29%20%281.1.7%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "410.6 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950823\">RuTracker Topic Page</a>"
     },
@@ -5044,9 +5053,9 @@
     {
       "title": "Battlefield™ Hardline (v12.12.04.15) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:19A518195CAA74948E197947A37E76E50B5855F5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:19A518195CAA74948E197947A37E76E50B5855F5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Battlefield%20Hardline%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20RUS%20%2B%20ENG%20%2B%207%5D%20%282015%2C%20FPS%29%20%2812.12.04.15P%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "77.79 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950607\">RuTracker Topic Page</a>"
     },
@@ -5190,7 +5199,7 @@
       "uris": [
         "magnet:?xt=urn:btih:982ADF101BFA04EA4E4B58D834DFD19208C9E7A1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "52.23 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6888490\">RuTracker Topic Page</a>"
     },
@@ -5755,9 +5764,9 @@
     {
       "title": "BioShock Infinite: Legacy Edition (v1.0.29795) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:0A45F9A6010AF22648D771C1C78F669207E615FE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0A45F9A6010AF22648D771C1C78F669207E615FE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20BioShock%20Infinite%3A%20Legacy%20Edition%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%20%2B%205%5D%20%282013%2C%202026%2C%20FPS%29%20%281.0.29795%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "60.51 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950129\">RuTracker Topic Page</a>"
     },
@@ -5836,7 +5845,7 @@
     {
       "title": "Black (v0.2.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:7FC8312A8E1E728C4A7CF3174A47115998257112&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:7FC8312A8E1E728C4A7CF3174A47115998257112&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Black%20%5BP%5D%20%5BENG%20/%20ENG%5D%20%282006%2C%20Action%29%20%5B0.2.0%2C%20Recomp%5D"
       ],
       "uploadDate": "2026-10-15T15:44:46Z",
       "fileSize": "1.57 GB",
@@ -6122,11 +6131,11 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5865303\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Blind Descent (v0.1.1.8) [Portable] (InsaneRamZes)",
+      "title": "Blind Descent (v0.1.1.9.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:90126E5180D21E62703530848F040878A90A24E3&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0981B2BBAAD27D4742258AE66ABC686CDCFC209E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "28.63 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6946515\">RuTracker Topic Page</a>"
     },
@@ -6286,9 +6295,9 @@
     {
       "title": "Blood of Rome (Build 27261009) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:24CB836434C558E9EE234C58FB96E6D50A446C71&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:24CB836434C558E9EE234C58FB96E6D50A446C71&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Blood%20of%20Rome%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20ENG%5D%20%282026%2C%20Arcade%29%20%2827261009%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "733.5 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949504\">RuTracker Topic Page</a>"
     },
@@ -6754,7 +6763,7 @@
     {
       "title": "Borderlands 3 (Build 8707006) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:55E252CEA51415C19531465B978A1FACCDD9ACBA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:55E252CEA51415C19531465B978A1FACCDD9ACBA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=Borderlands%203%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%20%2B%207%5D%20%282019%2C%20FPS%29%20%288707006%20%2B%2024%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-08-26T09:00:00Z",
       "fileSize": "138.43 GB",
@@ -6799,7 +6808,7 @@
     {
       "title": "Bottle (2023) (v1.0.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:8F3AAEFD88C5F4C91C68521192761DD3105CDC5C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8F3AAEFD88C5F4C91C68521192761DD3105CDC5C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Bottle%20%5BP%5D%20%5BENG%20/%20ENG%5D%20%282023%2C%20Adventure%29%20%281.0.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2025-02-13T09:00:00Z",
       "fileSize": "3.92 GB",
@@ -7517,12 +7526,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6360780\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Bus Bound (Build 174885) [Portable] (InsaneRamZes)",
+      "title": "Bus Bound (Build 176264) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:56B82A50D326B27F5122F6BA121DD991CDD81B00&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:098644BD7C7DEDB49C074D4B66C987F291DCE09B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-11T09:00:00Z",
-      "fileSize": "46.65 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "46.86 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6852548\">RuTracker Topic Page</a>"
     },
     {
@@ -7744,7 +7753,7 @@
     {
       "title": "Call of Duty®: Modern Warfare® 4 (v13.1.29465156) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:1754575DEA117F60C6E94A70EF361A7D99685C2A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1754575DEA117F60C6E94A70EF361A7D99685C2A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Call%20of%20Duty%3A%20Modern%20Warfare%204%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20ENG%5D%20%282026%2C%20FPS%29%20%2813.1.29465156%2C%20Campaign%20Only%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "72.91 GB",
@@ -7753,9 +7762,9 @@
     {
       "title": "Call of Duty: Modern Warfare II (v9.7) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:6DE455D6FCBD7C53E8499FC2BAA0CD4D78B13A96&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:6DE455D6FCBD7C53E8499FC2BAA0CD4D78B13A96&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Call%20of%20Duty%3A%20Modern%20Warfare%20II%20%282%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20RUS%20%2B%20ENG%5D%20%282022%2C%20FPS%29%20%289.7/9.40%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "82.9 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6696933\">RuTracker Topic Page</a>"
     },
@@ -8122,7 +8131,7 @@
     {
       "title": "Caribbean Legend (v1.9.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:09D7CE4E649FBD9399C2A96565F81F7A8E186C91&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:09D7CE4E649FBD9399C2A96565F81F7A8E186C91&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Caribbean%20Legend%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20RUS%20%2B%20ENG%5D%20%282024%2C%20RPG%29%20%281.9.0%20%2B%208%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-11T09:00:00Z",
       "fileSize": "18.56 GB",
@@ -8444,12 +8453,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6313782\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Castlevania: Belmont's Curse (v1.1.4) [Portable] (InsaneRamZes)",
+      "title": "Castlevania: Belmont's Curse (v1.1.5) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:871464A79E0F654A8E3663B74AEE6496629C4A7D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:843CE214AFD57C0986CABD6D6ABB3EFCBC14D9D4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Castlevania%3A%20Belmont%27s%20Curse%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%20%2B%201%5D%20%282026%2C%20Action%29%20%281.1.5%20%2B%203%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "7.56 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "7.62 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6922953\">RuTracker Topic Page</a>"
     },
     {
@@ -8968,7 +8977,7 @@
     {
       "title": "Chessmaster 10th Edition (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:A9F7029433FB4F70E7C64AD483201336B18369D8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A9F7029433FB4F70E7C64AD483201336B18369D8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BCD%5D%20Chessmaster%2010th%20Edition%20%5BP%5D%20%5BENG%20/%20ENG%5D%20%282004%29%20%281.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-04-13T09:00:00Z",
       "fileSize": "36.4 MB",
@@ -9337,7 +9346,7 @@
     {
       "title": "Chuusotsu! 1st graduation [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:8CC179AB313DB75F1AFA95A66C6633216E1B2141&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8CC179AB313DB75F1AFA95A66C6633216E1B2141&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Chuusotsu%21%201st%20graduation%20/%20%3F%3F%3F%3F%3F%21%201st%20graduation%20%5BP%5D%20%5BENG%20%2B%201%20/%20JPN%5D%20%282018%2C%20VN%29%20%5BPortable%5D"
       ],
       "uploadDate": "2018-04-29T09:00:00Z",
       "fileSize": "1.58 GB",
@@ -9558,6 +9567,15 @@
       "uploadDate": "2026-07-25T09:00:00Z",
       "fileSize": "691.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6235914\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Citystate Metropolis (v1.1) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:2AF581994665630297D7C4B5475ADC68BE8C19AD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-14T09:00:00Z",
+      "fileSize": "4.14 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950060\">RuTracker Topic Page</a>"
     },
     {
       "title": "Civil War Generals 2: Grant, Lee, Sherman [Portable]",
@@ -9805,9 +9823,9 @@
     {
       "title": "Clive Barker's Hellraiser: Revival (v1.3.0.228270) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:5F7C6CFA943B1ADE63459C255A70B6E251F0AB72&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5F7C6CFA943B1ADE63459C255A70B6E251F0AB72&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Clive%20Barker%27s%20Hellraiser%3A%20Revival%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%206%20/%20RUS%20%2B%20ENG%5D%20%282026%2C%20Action%29%20%281.3.0.228270%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-07T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "76.9 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6919966\">RuTracker Topic Page</a>"
     },
@@ -9823,9 +9841,9 @@
     {
       "title": "Clone Drone in the Danger Zone (v1.12.1.7) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:DBB4C3D2A1AC6F44B87F6E943F96B107BA4C7D1B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:DBB4C3D2A1AC6F44B87F6E943F96B107BA4C7D1B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Clone%20Drone%20in%20the%20Danger%20Zone%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20ENG%20%2B%203%5D%20%282021%2C%20Action%29%20%281.12.1.7%20%2B%203%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "1.92 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6862405\">RuTracker Topic Page</a>"
     },
@@ -9877,9 +9895,9 @@
     {
       "title": "CloverPit (v1.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:09E6AB0B04BE854EE7D358DAC9DC87136E974884&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:09E6AB0B04BE854EE7D358DAC9DC87136E974884&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20CloverPit%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282025%2C%20Arcade%29%20%281.4%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-08-24T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "100.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6749783\">RuTracker Topic Page</a>"
     },
@@ -10014,7 +10032,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E7B365B9E3B5CD33A64E6C0E0D5ADD4B65444430&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-07-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "322.5 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6861352\">RuTracker Topic Page</a>"
     },
@@ -10030,7 +10048,7 @@
     {
       "title": "COGEN: Sword of Rewind (v1.03) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:8651C449233DF2FD498888C5AB7FDB56C39CC85A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8651C449233DF2FD498888C5AB7FDB56C39CC85A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=COGEN%3A%20Sword%20of%20Rewind%20/%20COGEN%3A%20%3F%3F%3F%3F%3F%3F%3F%3F%3F%20%5BP%5D%20%5BENG%20%2B%206%5D%20%282022%2C%20Arcade%29%20%281.03%29%20%5BPortable%5D"
       ],
       "uploadDate": "2023-05-15T09:00:00Z",
       "fileSize": "591.5 MB",
@@ -10496,12 +10514,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6360345\">RuTracker Topic Page</a>"
     },
     {
-      "title": "CONTROL Resonant (v0.564.629.5) [Portable] (InsaneRamZes)",
+      "title": "CONTROL Resonant (v0.568.690.9) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:077C160009DBBF63D9C9B072A58D50EA61A6CDA9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:F39CD66D9756FF8758EF0A63E40BA62BB3BDE407&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Control%20Resonant%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20ENG%20%2B%207%5D%20%282026%2C%20Action%29%20%280.568.690.9%20%2B%205%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "106.79 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "107.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6912737\">RuTracker Topic Page</a>"
     },
     {
@@ -11121,7 +11139,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D2F70E59D1CBC789B08ADCC197230977B3013BD1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "131.97 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6890644\">RuTracker Topic Page</a>"
     },
@@ -11346,7 +11364,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A4CE430A7E8AA04A4519BFB0F4DCF7846E0A20FD&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "7.96 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6589065\">RuTracker Topic Page</a>"
     },
@@ -11391,7 +11409,7 @@
       "uris": [
         "magnet:?xt=urn:btih:548E43D29503C716F4B76B69EE9CC7F452CDD327&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-23T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "970.6 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6940829\">RuTracker Topic Page</a>"
     },
@@ -11650,7 +11668,7 @@
     {
       "title": "CyberCorp (Build 20251001) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:C77A47A3F6F6EB2875BC4F1B376D48C67FD76C5B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C77A47A3F6F6EB2875BC4F1B376D48C67FD76C5B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20CyberCorp%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%5D%20%282025%2C%20Arcade%29%20%2820251001%29%20%5BPortable%5D"
       ],
       "uploadDate": "2025-10-03T09:00:00Z",
       "fileSize": "2.05 GB",
@@ -11659,9 +11677,9 @@
     {
       "title": "Cyberpunk 2077 (v2.51) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:D685F382279011E4B36F196BE50B6E1AF8DFF3D4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D685F382279011E4B36F196BE50B6E1AF8DFF3D4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Cyberpunk%202077%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2017%20/%20RUS%20%2B%20ENG%20%2B%209%5D%20%282020%2C%20RPG%29%20%282.51%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "141.63 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5981970\">RuTracker Topic Page</a>"
     },
@@ -11922,7 +11940,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C1A7D30EF20301AA0ECEED03C405E5CA48B8AA1A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-09-11T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "785.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6667241\">RuTracker Topic Page</a>"
     },
@@ -12179,6 +12197,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6884318\">RuTracker Topic Page</a>"
     },
     {
+      "title": "DataCenter Tycoon [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:7D30C6C7AA615640BFA1D84EE74211640687250C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "422.9 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950977\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "DATE A LIVE: Rio Reincarnation (v1.00.00) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:6947E42E120CE98EA21A1C4BF0A95280BC557608&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -12312,15 +12339,6 @@
       "uploadDate": "2026-08-28T09:00:00Z",
       "fileSize": "1.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6896052\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Dawnfolk (Build 22025069) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:0352B613BCF3C31EC6DC0DC2C51D885E8DC07F44&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-02-22T09:00:00Z",
-      "fileSize": "225.4 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6820853\">RuTracker Topic Page</a>"
     },
     {
       "title": "Dawnsbury Days (Build 22282077) [Portable]",
@@ -12514,9 +12532,9 @@
     {
       "title": "Dead Space (Build 10602756) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:AA387371DA6ABF6F47003977762FF11100735864&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AA387371DA6ABF6F47003977762FF11100735864&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dead%20Space%20%5BP%5D%20%5BENG%20%2B%2011%20/%20ENG%20%2B%206%5D%20%282023%2C%20Horror%29%20%2810602756%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "37.13 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6797911\">RuTracker Topic Page</a>"
     },
@@ -12685,9 +12703,9 @@
     {
       "title": "Dear Passengers: Airline Chaos (v1.0.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:FDE7CF1963AAE19BFCAB62A975F7D737008885B3&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:FDE7CF1963AAE19BFCAB62A975F7D737008885B3&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dear%20Passengers%3A%20Airline%20Chaos%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2027%5D%20%282026%2C%20Simulation%29%20%281.0.1%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "1.68 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950820\">RuTracker Topic Page</a>"
     },
@@ -13223,6 +13241,24 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5555547\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Demonheart (Build 27088759) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:B3068962D2A6CCC583DD1F3AB80EE370AD292410&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-08T09:00:00Z",
+      "fileSize": "561.9 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6948944\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Demonheart: Hunters (Build 27089645) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:ACF2511437A9999FB9BA3F5D6AD1DA32B1B730A8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-08-27T09:00:00Z",
+      "fileSize": "421.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5844243\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Demonheart: The Cursed Trial [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:43046ED7657648DAE390D6F23047B79CAA6E6CEC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -13477,7 +13513,7 @@
     {
       "title": "Deus Ex Go (v2.1.88971) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5A78B7A04F06692249F1F9CF760D8E8E7EE54794&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5A78B7A04F06692249F1F9CF760D8E8E7EE54794&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Deus%20Ex%20Go%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282017%2C%20Puzzle%29%20%282.1.88971%2C%20UWP%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-05-01T09:00:00Z",
       "fileSize": "335.4 MB",
@@ -13576,9 +13612,9 @@
     {
       "title": "Diablo II: Resurrected – Infernal Edition (v3.3.93847) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:E8941AED410C48F184E367EC1742D3E89C2C472A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E8941AED410C48F184E367EC1742D3E89C2C472A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Diablo%20II%20%282%29%3A%20Resurrected%20-%20Infernal%20Edition%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20RUS%20%2B%20ENG%20%2B%2010%5D%20%282026%2C%20RPG%29%20%283.3.93847%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "38.29 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6818061\">RuTracker Topic Page</a>"
     },
@@ -13621,7 +13657,7 @@
     {
       "title": "Dice A Million (v1.0.26) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5A5C81BAF575B9E430302EDCAB2CEB01F0467899&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5A5C81BAF575B9E430302EDCAB2CEB01F0467899&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dice%20A%20Million%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%205%5D%20%282026%2C%20Arcade%29%20%281.0.26%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-09T09:00:00Z",
       "fileSize": "268.7 MB",
@@ -13801,7 +13837,7 @@
     {
       "title": "Dilbert's Desktop Games [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:B0BE40F134328E1A846BD24FD0900D7132B34D35&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:B0BE40F134328E1A846BD24FD0900D7132B34D35&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BCD%5D%20Dilbert%27s%20Desktop%20Games%20%5BP%5D%20%5BENG%5D%20%281997%2C%20Arcade%29%20%5BPortable%5D"
       ],
       "uploadDate": "2013-11-14T09:00:00Z",
       "fileSize": "15.1 MB",
@@ -14017,10 +14053,10 @@
     {
       "title": "Dirt Town (v0.1.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:520E2FF98BBCE2A77EB10467DB1F4E48D375F6E9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BFE893514F64E4656407A8716E50EED313A54201&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "326.9 MB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "331.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6947017\">RuTracker Topic Page</a>"
     },
     {
@@ -14116,7 +14152,7 @@
     {
       "title": "Disney's Mahjongg [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:6EE69CA7532589E676859F0BE2B22F7E91963AFB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BCD%5D%20Disney%27s%20Mahjongg%20%5BP%5D%20%5BENG%5D%20%282003%2C%20Puzzle%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:6EE69CA7532589E676859F0BE2B22F7E91963AFB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2012-12-11T09:00:00Z",
       "fileSize": "60.1 MB",
@@ -14346,6 +14382,15 @@
       "uploadDate": "2026-06-19T09:00:00Z",
       "fileSize": "1.7 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6095049\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Doki Doki Literature Club Plus! (v1.0.7) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:828E01B4CF9DF35E95369129CC766E651F4EAED6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-11-22T09:00:00Z",
+      "fileSize": "939.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6941763\">RuTracker Topic Page</a>"
     },
     {
       "title": "Doki Doki Literature Club! (v1.1.1) [Portable]",
@@ -14818,7 +14863,7 @@
     {
       "title": "Dragon Age™: The Veilguard (Build 17026604) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:B68403888B8D0698E84F2980715EF769DF7558F9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:B68403888B8D0698E84F2980715EF769DF7558F9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dragon%20Age%3A%20The%20Veilguard%20/%20Dragon%20Age%3A%20%D0%9D%D0%B0%20%D1%81%D1%82%D1%80%D0%B0%D0%B6%D0%B5%20%D0%97%D0%B0%D0%B2%D0%B5%D1%81%D1%8B%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20ENG%20%2B%202%5D%20%282024%2C%20RPG%29%20%2817026604%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "90.54 GB",
@@ -14953,19 +14998,19 @@
     {
       "title": "Dragon's Dogma 2 (v4.2.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:BE4DE3940DF2247F4F1D5D96D86B953075395884&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BE4DE3940DF2247F4F1D5D96D86B953075395884&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dragon%27s%20Dogma%202%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20ENG%20%2B%201%5D%20%282024%2C%20RPG%29%20%284.2.0.0%20%2B%2024%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "92.66 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6850114\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Dragonkin: The Banished (v1.7.79.58651) [Portable] (InsaneRamZes)",
+      "title": "Dragonkin: The Banished (v1.8.80.58786) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:0A35D5F070325C24639D22F10CA478015E0DF12D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E756C1995EED0D4133BC64742CF083EC31E427A0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dragonkin%3A%20The%20Banished%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282026%2C%20Action%29%20%281.8.80.58786%20%2B%206%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-13T09:00:00Z",
-      "fileSize": "39.57 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "39.58 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6831107\">RuTracker Topic Page</a>"
     },
     {
@@ -14985,15 +15030,6 @@
       "uploadDate": "2026-11-29T09:00:00Z",
       "fileSize": "20.98 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6885568\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "DrainSim (v0.3.1.12) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:9E9EAE7033EEFCB606066B089FAD40A399442986&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-07T09:00:00Z",
-      "fileSize": "16.3 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6842452\">RuTracker Topic Page</a>"
     },
     {
       "title": "DRAINUS (v1.0.6.1) [Portable]",
@@ -15140,6 +15176,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6278519\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Dressmaker (Build 27172267) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:231093A2F434B16DC732CCEAA55B6583B079E1D7&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "243.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6912295\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Drift21 (v1.0) [Portable] (InsaneRamZes)",
       "uris": [
         "magnet:?xt=urn:btih:EE87BB63252BECA7578CF4769828D0D756FF5E59&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -15165,15 +15210,6 @@
       "uploadDate": "2026-08-19T09:00:00Z",
       "fileSize": "2.63 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6894656\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Drink the Ocean (v0.5.2) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:4EC426B3AB7425E803AE5AF79DB34FCB93CEBBA9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "181.3 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950644\">RuTracker Topic Page</a>"
     },
     {
       "title": "Drive 4 Survive (v0.07.008) [Portable]",
@@ -15464,12 +15500,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4205439\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Dune: Awakening (v1.6.0.1.2196818) [Portable] (InsaneRamZes)",
+      "title": "Dune: Awakening (v1.6.0.2.2201293) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:42AD989B49B2B52E34DB3CD6687C0926156E6345&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:126DA863A167E476E85ABB69D852918D94AF766D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dune%3A%20Awakening%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20ENG%5D%20%282025%2C%20Action%29%20%281.6.0.2.2201293%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-07T09:00:00Z",
-      "fileSize": "45.42 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "45.46 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6910216\">RuTracker Topic Page</a>"
     },
     {
@@ -15477,7 +15513,7 @@
       "uris": [
         "magnet:?xt=urn:btih:50654C4230978BF9F3633003B05DD4EE78967504&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-03T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "866.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6499644\">RuTracker Topic Page</a>"
     },
@@ -15860,12 +15896,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=1641868\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Dying Light 2 Stay Human: Reloaded Edition (v1.30.3) [Portable] (InsaneRamZes)",
+      "title": "Dying Light 2 Stay Human: Reloaded Edition (v1.31.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:C4AB4A8C729157CFCD6C09FB5793D52ACFD31C69&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:9A70752C4B1DDA050BF9352EF96B487C00B1EA1A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "121.29 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "122.08 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6243056\">RuTracker Topic Page</a>"
     },
     {
@@ -15873,7 +15909,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6B95C7FAFCA340FC1CF06EB6449D4582958A4AF3&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "77.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6746203\">RuTracker Topic Page</a>"
     },
@@ -15990,7 +16026,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5D0F2DD194BC9A6383D319C90722939DFEE9E975&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "85.41 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6936574\">RuTracker Topic Page</a>"
     },
@@ -17138,12 +17174,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6937184\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Esports Manager 2026 (v1.1.4.1) [Portable] (InsaneRamZes)",
+      "title": "Esports Manager 2026 (v1.1.4.8) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:2FEDE5AA45AC0A39EB7532D1169FD66580C69BE4&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BDCFAC894F623E4ECA218D66D2BFF717B88562F6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-01T09:00:00Z",
-      "fileSize": "7.99 GB",
+      "fileSize": "8.02 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6882682\">RuTracker Topic Page</a>"
     },
     {
@@ -17250,16 +17286,16 @@
       "uris": [
         "magnet:?xt=urn:btih:392ED90E74469CC6B8B35D8D1E4572D1EC609DB1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "38.88 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6011864\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Europa Universalis V (v1.4.9) [Portable] (InsaneRamZes)",
+      "title": "Europa Universalis V (v1.4.10) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:A392D4BCB0D95046FAA7013C9A23DFF3786F6452&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:4E25242E3D6FCBE6DADCBF981816974C1C36E9B1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "7.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6767829\">RuTracker Topic Page</a>"
     },
@@ -17345,12 +17381,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4621080\">RuTracker Topic Page</a>"
     },
     {
-      "title": "EverRail (v0.3.5) [Portable] (InsaneRamZes)",
+      "title": "EverRail (v0.4.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:3F11AE87F16018EBBB73EC3F45F33D8795B8160A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:97EE79C531B8512D81465ED4B6EDA28011EF2C32&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-25T09:00:00Z",
-      "fileSize": "10.85 GB",
+      "uploadDate": "2026-12-14T09:00:00Z",
+      "fileSize": "10.7 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6884757\">RuTracker Topic Page</a>"
     },
     {
@@ -17709,7 +17745,7 @@
       "uris": [
         "magnet:?xt=urn:btih:12E6A0CB26E5D58FD53605713CE120F05404F887&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.83 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6941728\">RuTracker Topic Page</a>"
     },
@@ -18128,6 +18164,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6700529\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Farmer's Diary (v0.1.7) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:821FA65F9ADD14F32517E28EC6A8A2706B26D2F7&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-11T09:00:00Z",
+      "fileSize": "6.15 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6947107\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Farmer's Dynasty 2 (v0.49.01) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:73B5684E6BF802DFD9978DA7428AAB008022B3CE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -18364,9 +18409,9 @@
     {
       "title": "Fear & Hunger (v1.4.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:436C115629CEFEEBEC7A0A0B0748DA9F13A0B846&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:436C115629CEFEEBEC7A0A0B0748DA9F13A0B846&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Fear%20and%20Hunger%20%5BP%5D%20%5BENG%5D%20%282018%2C%20RPG%29%20%281.4.1%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-07-27T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "690.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6260292\">RuTracker Topic Page</a>"
     },
@@ -19534,9 +19579,9 @@
     {
       "title": "Football Story (Build 27215798) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:58218D48DA8BADF2E6FA0757BC51152BC0C652B0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:58218D48DA8BADF2E6FA0757BC51152BC0C652B0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Football%20Story%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%207%5D%20%282026%2C%20Sport%29%20%2827215798%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "2.46 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949268\">RuTracker Topic Page</a>"
     },
@@ -19842,7 +19887,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5CE1BD237AA50A0A5FCF7F9513FF23551C5DEECA&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "177.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6588032\">RuTracker Topic Page</a>"
     },
@@ -19851,7 +19896,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DDB0E07DB86F00E854F724A47403A95EA3BD30FA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "159.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857080\">RuTracker Topic Page</a>"
     },
@@ -20225,11 +20270,11 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6779304\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Frosthaven (v1.0.34780) [Portable] (InsaneRamZes)",
+      "title": "Frosthaven (v1.0.34824) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:0565BEF1FFED8E0C87F98CE6C8EFB7E1FC97DD5B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:9DDA7987D7CCF4EEEA50106D6884703603E9DB14&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Frosthaven%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282026%2C%20RPG%29%20%281.0.34824%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-06T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "36.31 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6923119\">RuTracker Topic Page</a>"
     },
@@ -20796,7 +20841,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1EC79633A6AA4D7612D41FB0C37E84296F63FF19&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-14T09:00:00Z",
+      "uploadDate": "2026-09-04T09:00:00Z",
       "fileSize": "851.6 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6904162\">RuTracker Topic Page</a>"
     },
@@ -20805,7 +20850,7 @@
       "uris": [
         "magnet:?xt=urn:btih:15D15DAA2874424EEB8EC7AC851B664746A0D1FA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-02T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.9 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6895092\">RuTracker Topic Page</a>"
     },
@@ -20882,12 +20927,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6920959\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Gears of War: E-Day (Build 4985303) [Portable] (InsaneRamZes)",
+      "title": "Gears of War: E-Day (Build 5004736) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:CBCB8A41B069630A2B34E2C3F6F73CA6AA576B82&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C95FFE59D2150D986084EA130F7ADA12F0C90744&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Gears%20of%20War%3A%20E-Day%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2021%20/%20RUS%20%2B%20ENG%20%2B%209%5D%20%282026%2C%20Action%29%20%285004736%20%2B%207%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
-      "fileSize": "130.31 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "131.23 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6919078\">RuTracker Topic Page</a>"
     },
     {
@@ -20898,15 +20943,6 @@
       "uploadDate": "2026-12-10T09:00:00Z",
       "fileSize": "71.11 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6736923\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "GEARSMITH (Build 27336017) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:88F4426808D0799003B3CC9C33E5B24EAAD0375D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "351.4 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950813\">RuTracker Topic Page</a>"
     },
     {
       "title": "Gecko Gods [Portable]",
@@ -21426,7 +21462,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0065DF71805387BEFF22C4C1086B5EC6F9E31062&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-09-18T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "63.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6673999\">RuTracker Topic Page</a>"
     },
@@ -21604,7 +21640,7 @@
     {
       "title": "Gods Wars: Infinity Epic [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:9DFEEF6242CC819440ABF247AA8B4B0A49C4B62B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:9DFEEF6242CC819440ABF247AA8B4B0A49C4B62B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Gods%20Wars%3A%20Infinity%20Epic%20/%20%E8%AF%B8%E7%A5%9E%E6%88%98%E7%BA%AA%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%20/%20ZHO%5D%20%282024%2C%20Arcade%29%20%5BPortable%5D"
       ],
       "uploadDate": "2024-12-22T09:00:00Z",
       "fileSize": "473.1 MB",
@@ -21712,7 +21748,7 @@
     {
       "title": "GONE Fishing (v8.3.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:3ACCD2DBF39051866515A3422D20815A49100F07&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:3ACCD2DBF39051866515A3422D20815A49100F07&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Gone%20Fishing%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2014%20/%20ENG%5D%20%282025%2C%20Adventure%29%20%288.3.1%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-05T09:00:00Z",
       "fileSize": "4.5 GB",
@@ -21829,9 +21865,9 @@
     {
       "title": "Gothic 1 Remake (Build 176207) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:8F4919F53F759949369681C5355E637BAB1B1A44&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8F4919F53F759949369681C5355E637BAB1B1A44&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Gothic%201%20Remake%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20RUS%20%2B%20ENG%20%2B%202%5D%20%282026%2C%20RPG%29%20%28176207%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "36.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6867205\">RuTracker Topic Page</a>"
     },
@@ -22684,7 +22720,7 @@
     {
       "title": "Guns of Eschaton (v1.0.3.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:34DB92EE8FFFA9651D5BE33B27806B8055FBEE0E&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:34DB92EE8FFFA9651D5BE33B27806B8055FBEE0E&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Guns%20of%20Eschaton%20/%20%E6%9C%AB%E4%B8%96%E7%A5%9E%E6%9E%AA%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2014%20/%20ENG%5D%20%282026%2C%20FPS%29%20%281.0.3.2%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "42.32 GB",
@@ -22882,9 +22918,9 @@
     {
       "title": "Half Sword (v0.7.0.4) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:B80B13DE7E5770F4B78268CB93E7295734E62098&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:B80B13DE7E5770F4B78268CB93E7295734E62098&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Half%20Sword%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%203%5D%20%282026%2C%20Action%29%20%280.7.0.4%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "11.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6809915\">RuTracker Topic Page</a>"
     },
@@ -23008,7 +23044,7 @@
     {
       "title": "Halo: Campaign Evolved (Build 1121610) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:3D973A6E5548E071CF355C31675541538E1E2E76&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:3D973A6E5548E071CF355C31675541538E1E2E76&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Halo%3A%20Campaign%20Evolved%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%20/%20ENG%20%2B%209%5D%20%282026%2C%20Action%29%20%281121610%20%2B%203%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-04T09:00:00Z",
       "fileSize": "74.1 GB",
@@ -23510,15 +23546,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6059839\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Hela: of Mice & Magic (Build 27034156) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:1B25B212C3D8003A00C509B04C08AD9BCBBED6EA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-13T09:00:00Z",
-      "fileSize": "11.39 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945933\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Helicopter Simulator 2025 - Real Flight PC/VR (Build 18972231) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:D1CA90846C5B3AF00F316F184710AC23F1E11AE4&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -23620,9 +23647,9 @@
     {
       "title": "HELLDIVERS™ 2 (Build 25480438) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:32F917357FAD29C928C9D04291BE857DBFFA4506&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:32F917357FAD29C928C9D04291BE857DBFFA4506&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Helldivers%202%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20ENG%5D%20%282024%2C%20Action%29%20%2825480438%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "22.61 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930556\">RuTracker Topic Page</a>"
     },
@@ -24007,7 +24034,7 @@
     {
       "title": "Hidden and Dangerous Deluxe [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:7DEE1BA455FA20497770EED0E5E13FC47B87FF93&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:7DEE1BA455FA20497770EED0E5E13FC47B87FF93&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BCD%5D%20Hidden%20and%20Dangerous%20Deluxe%20%5BP%5D%20%5BENG%5D%20%282002%2C%20TPS%29%20%5BPortable%5D"
       ],
       "uploadDate": "2014-10-13T09:00:00Z",
       "fileSize": "156.5 MB",
@@ -24626,12 +24653,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6897662\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Horse Racing Manager (v0.9.11.6) [Portable]",
+      "title": "Horse Racing Manager (v1.0.0.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:E805353D8159B62BB37557042C9BFF0C78C462BD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D3AC877AA5014C7E1E26A1A7ED6E4FED8E89934B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "749.6 MB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "858.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6896896\">RuTracker Topic Page</a>"
     },
     {
@@ -25267,7 +25294,7 @@
     {
       "title": "I Hate My Waifu Streamer (v1.0.3) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:00BF3907F883AC46386C77E18E44F434EEB2CE17&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:00BF3907F883AC46386C77E18E44F434EEB2CE17&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20I%20Hate%20My%20Waifu%20Streamer%20/%20%D0%9D%D0%B5%D0%BD%D0%B0%D0%B2%D0%B8%D0%B6%D1%83%20%D1%81%D0%B2%D0%BE%D1%8E%20%D0%B2%D0%B0%D0%B9%D1%84%D1%83-%D1%81%D1%82%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%88%D1%83%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%5D%20%282025%2C%20VN%29%20%281.0.3%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-07-03T09:00:00Z",
       "fileSize": "508.8 MB",
@@ -25391,12 +25418,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6694791\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Icarus (v3.0.39.161024) [Portable] (InsaneRamZes)",
+      "title": "Icarus (v3.1.0.161510) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:5F955C2513FDE3305CC9891A925517F911901D9F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:07068F19FF0B17E63666EEBBA61A993A26E447FD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Icarus%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282021%2C%20TPS%29%20%283.1.0.161510%20%2B%2020%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-04T09:00:00Z",
-      "fileSize": "49.66 GB",
+      "fileSize": "49.97 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6590097\">RuTracker Topic Page</a>"
     },
     {
@@ -25474,9 +25501,9 @@
     {
       "title": "Idle King: Loot Together (v1.0.7) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:E75A5F0107194C631F780D6BCF04E737EF491596&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E75A5F0107194C631F780D6BCF04E737EF491596&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Idle%20King%3A%20Loot%20Together%20/%20%D0%92%D0%BC%D0%B5%D1%81%D1%82%D0%B5%20%D0%B7%D0%B0%20%D0%B4%D0%BE%D0%B1%D1%8B%D1%87%D0%B5%D0%B9%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2029%5D%20%282026%2C%20RPG%29%20%281.0.7%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "1.2 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6939400\">RuTracker Topic Page</a>"
     },
@@ -25492,7 +25519,7 @@
     {
       "title": "Idols of Ash (Build 22721777) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:CD37090FB8C5DD7A3BF77E351E534DEDC6DCC7D5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:CD37090FB8C5DD7A3BF77E351E534DEDC6DCC7D5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Idols%20of%20Ash%20%5BP%5D%20%5BENG%5D%20%282026%2C%20Horror%29%20%2822721777%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-10-03T09:00:00Z",
       "fileSize": "99.5 MB",
@@ -25969,7 +25996,7 @@
     {
       "title": "Inkbound (v1.1.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:D64843B541EF1D9031FDE48D7AB6A2DDEE86DBF2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D64843B541EF1D9031FDE48D7AB6A2DDEE86DBF2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Inkbound%20%5BP%5D%20%5BENG%20%2B%204%20/%20ENG%5D%20%282024%2C%20TBS%29%20%281.1.2%29%20%5BPortable%5D"
       ],
       "uploadDate": "2025-05-21T09:00:00Z",
       "fileSize": "1.56 GB",
@@ -26167,9 +26194,9 @@
     {
       "title": "International Football Manager 27 (v1.0.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:AD7B8DF81344A7B7706A301D83952F4A90F613FE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AD7B8DF81344A7B7706A301D83952F4A90F613FE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20International%20Football%20Manager%2027%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%5D%20%282026%2C%20Sports%29%20%281.0.0%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "3.09 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950830\">RuTracker Topic Page</a>"
     },
@@ -26210,11 +26237,11 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6771194\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Into the Dead: Our Darkest Days (v0.20.23595) [Portable] (InsaneRamZes)",
+      "title": "Into the Dead: Our Darkest Days (v0.20.1.23682) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:77A5A98BE1989D001D1C676FA8622E0A420F5946&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:26995C3AAA56F04AF808F078079701FADD182169&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Into%20the%20Dead%3A%20Our%20Darkest%20Days%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282025%2C%20Action%29%20%280.20.1.23682%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "6.72 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6675641\">RuTracker Topic Page</a>"
     },
@@ -26289,15 +26316,6 @@
       "uploadDate": "2019-08-31T09:00:00Z",
       "fileSize": "427.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5772068\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Invokyr (v0.44.11) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:BE3449BE7D19B90B89DA3B02571CB699E276FB57&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-08T09:00:00Z",
-      "fileSize": "4.27 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6920047\">RuTracker Topic Page</a>"
     },
     {
       "title": "inZOI (v0.12.2) [Portable] (InsaneRamZes)",
@@ -26392,7 +26410,7 @@
     {
       "title": "Iron Saga VS (v1.6.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:C8BCDCCCDDAAB8F95B06B457030B6D4703E36D57&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C8BCDCCCDDAAB8F95B06B457030B6D4703E36D57&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Iron%20Saga%20VS%20%5BP%5D%20%5BENG%20%2B%202%20/%20JPN%5D%20%282025%2C%20Fighting%29%20%281.6.0%20%2B%203%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-07-05T09:00:00Z",
       "fileSize": "5.98 GB",
@@ -26527,7 +26545,7 @@
     {
       "title": "Isles of Sea and Sky (v2.5) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:6A0AF886A9557BC7CE6121BF602319528BFC20EB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:6A0AF886A9557BC7CE6121BF602319528BFC20EB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Isles%20of%20Sea%20and%20Sky%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B11%5D%20%282024%2C%20Puzzle%2C%20Arcade%29%20%282.5d%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-01-13T09:00:00Z",
       "fileSize": "472.2 MB",
@@ -26878,7 +26896,7 @@
     {
       "title": "Julian & Friends [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:7A781F405D687FFA035969BFF88B3C06FA947AB9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:7A781F405D687FFA035969BFF88B3C06FA947AB9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Julian%20and%20Friends%20%5BP%5D%20%5BENG%20/%20ENG%5D%20%282025%2C%20Horror%29%20%5BPortable%5D"
       ],
       "uploadDate": "2025-09-12T09:00:00Z",
       "fileSize": "666 MB",
@@ -26896,7 +26914,7 @@
     {
       "title": "Junji Ito Maniac: An Infinite Gaol (v1.1.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:1EA64E08517764498F480679A7B2E05584EBDFEE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1EA64E08517764498F480679A7B2E05584EBDFEE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Junji%20Ito%20Maniac%3A%20An%20Infinite%20Gaol%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20JPN%5D%20%282025%2C%20Horror%29%20%281.1.2%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-08T09:00:00Z",
       "fileSize": "5.13 GB",
@@ -27974,12 +27992,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6657868\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Knights of Honor II: Sovereign (v2.2) [Portable] (InsaneRamZes)",
+      "title": "Knights of Honor II: Sovereign (v2.3) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:BDA61925BD1F02F27C2D4330AA516DD4964EAD58&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:2397B94CF1B79636DEEFFF522E53B6AF110A151B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
-      "fileSize": "8.48 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "8.74 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6293004\">RuTracker Topic Page</a>"
     },
     {
@@ -28057,7 +28075,7 @@
     {
       "title": "KOMMUNALKA (Build 27157430) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:BD2885698C60D5804A4964A8D227CB1CA6F10098&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BD2885698C60D5804A4964A8D227CB1CA6F10098&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Kommunalka%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%20/%20RUS%5D%20%282026%2C%20Horror%29%20%2827157430%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.79 GB",
@@ -28084,9 +28102,9 @@
     {
       "title": "KORRIDOR (Build 27083906) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:9F6A09566B0251C905F61AFE5CC32CDF135079D2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:9F6A09566B0251C905F61AFE5CC32CDF135079D2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20korridor%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%206%5D%20%282026%2C%20Arcade%29%20%2827083906%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "621.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6941233\">RuTracker Topic Page</a>"
     },
@@ -28633,10 +28651,10 @@
     {
       "title": "Le Mans Ultimate (v1.5) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:3ACA29427ECBB11E69EF36A854E6E04534056C70&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D3EE1A74DDFAB2DFCB3B41FE7852F2498B044771&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Le%20Mans%20Ultimate%20%5BP%5D%20%5BENG%20%2B%204%5D%20%282024%2C%20Racing%29%20%281.5%20%2B%2017%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
-      "fileSize": "51.4 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "51.41 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6664722\">RuTracker Topic Page</a>"
     },
     {
@@ -29819,6 +29837,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5802158\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Lord of Undead (v0.5.0) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:9D12E543606D693F72781DB4017C073B573596B1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-09T09:00:00Z",
+      "fileSize": "4.17 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945924\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Lords of Realm II [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:828EB976266B84D00EDFCEB9950DD0CAFAB01404&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -29828,11 +29855,11 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=827203\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Lords of the Fallen (v2.5.666) [Portable] (InsaneRamZes)",
+      "title": "Lords of the Fallen (v2.5.669) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:04BF271BE183EBEE5607FB460647CEEB7F0282DA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:4AB703E98A947B1463F477B9C088F8FD37303C1D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Lords%20of%20the%20Fallen%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%20/%20ENG%5D%20%282023%2C%20RPG%29%20%282.5.669%20%2B%206%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "33.1 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6421573\">RuTracker Topic Page</a>"
     },
@@ -31225,9 +31252,9 @@
     {
       "title": "Marvel’s Spider-Man Remastered (v4.630.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:BBB3C1DCFEC80DA7CCCBB7B97B3E0A8D34546315&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BBB3C1DCFEC80DA7CCCBB7B97B3E0A8D34546315&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Marvel%E2%80%99s%20Spider-Man%20Remastered%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2020%20/%20RUS%20%2B%20ENG%20%2B%2010%5D%20%282022%2C%20TPS%29%20%284.630.0.0%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-07T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "79 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6246031\">RuTracker Topic Page</a>"
     },
@@ -31558,7 +31585,7 @@
     {
       "title": "MediEvil (v1.3.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:89F99E3A6DDDD54F59A0531079911C90482E1B50&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:89F99E3A6DDDD54F59A0531079911C90482E1B50&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20MediEvil%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20RUS%20%2B%20ENG%5D%20%282019%2C%20Action%29%20%281.3.1%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-10-16T15:55:53Z",
       "fileSize": "31.60 GB",
@@ -31817,12 +31844,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6601145\">RuTracker Topic Page</a>"
     },
     {
-      "title": "MENACE (v0.7.18) [Portable] (InsaneRamZes)",
+      "title": "MENACE (v0.8.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:47FA09778BFD21A8BE81258DCE2C0986FE674999&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:10E9A895BFAADDA529176E7305FAE43723145C26&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
-      "fileSize": "11.16 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "12.33 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6812699\">RuTracker Topic Page</a>"
     },
     {
@@ -32366,6 +32393,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6809424\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Million Depth (Build 26914945) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:2384A86B7C384DAFC7229A0801DFEBFAC865DC91&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Million%20Depth%20%5BP%5D%20%5BENG%20%2B%203%5D%20%282025%2C%20Arcade%29%20%2826914945%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2025-11-20T09:00:00Z",
+      "fileSize": "461.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6772592\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Mimpi (v1.1.5) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:0EA664EB3086D6E7139EE23F6E1E151D0987A5A3&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -32647,9 +32683,9 @@
     {
       "title": "MIO: Memories in Orbit [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:070DAF3D0B3D27A39BF14E699B47C946EAF84959&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:070DAF3D0B3D27A39BF14E699B47C946EAF84959&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20MIO%3A%20Memories%20in%20Orbit%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20RUS%20%2B%20ENG%20%2B%205%5D%20%282026%2C%20Adventure%29%20%28r21665%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "3.68 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6805239\">RuTracker Topic Page</a>"
     },
@@ -32784,7 +32820,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D463A979D8B4CA368EFFC720C7183718D800EC84&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "586 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6951167\">RuTracker Topic Page</a>"
     },
@@ -32827,7 +32863,7 @@
     {
       "title": "Mogeko Castle (v1.12) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:8B4CD1604693C05948EED9D5FE7D117086DDA6A5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8B4CD1604693C05948EED9D5FE7D117086DDA6A5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Mogeko%20Castle%20/%20%D0%97%D0%B0%D0%BC%D0%BE%D0%BA%20%D0%9C%D0%BE%D0%B3%D0%B5%D0%BA%D0%BE%20%5BP%5D%20%5BRUS%5D%20%282012%2C%20Horror%29%20%281.12%29%20%5BPortable%5D"
       ],
       "uploadDate": "2024-05-19T09:00:00Z",
       "fileSize": "268.9 MB",
@@ -32917,7 +32953,7 @@
     {
       "title": "Monkey Barrels (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:C2D373C74C31A3CBCB5EBEB0B2AE9C6F83D34628&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C2D373C74C31A3CBCB5EBEB0B2AE9C6F83D34628&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Monkey%20Barrels%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%5D%20%282021%2C%20Arcade%29%20%281.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2021-02-13T09:00:00Z",
       "fileSize": "875 MB",
@@ -32944,9 +32980,9 @@
     {
       "title": "MONOMOON (v1.0.29) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:A87AD9D98757CAD73477FB9F9AE1694F1472AEF7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A87AD9D98757CAD73477FB9F9AE1694F1472AEF7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20monomoon%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2014%5D%20%282026%2C%20Arcade%29%20%281.0.29%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "266.6 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6937359\">RuTracker Topic Page</a>"
     },
@@ -33293,9 +33329,9 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6559782\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Moonlighter 2: The Endless Vault (v1.1.0.4) [Portable] (InsaneRamZes)",
+      "title": "Moonlighter 2: The Endless Vault (v1.1.2.6) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:A0667C9C5B2D66CC95DEBD4E824506585FA83135&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8590A74F0911808C2159D2BC1DB40FE0D262760C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Moonlighter%202%3A%20The%20Endless%20Vault%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282025%2C%20Action%29%20%281.1.2.6%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-01T09:00:00Z",
       "fileSize": "5.27 GB",
@@ -33549,7 +33585,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2D4B12064E186245589A0556104BA63DD7E9FC0B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "90 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6778252\">RuTracker Topic Page</a>"
     },
@@ -33725,6 +33761,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6500497\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Muri: Wildwoods (Build 27187373) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:FC0D06C28F1ADE542E35CF89AF28DF76B1476D2F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Muri%3A%20Wildwoods%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%5D%20%282026%2C%20Arcade%29%20%2827187373%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-10T09:00:00Z",
+      "fileSize": "1.22 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949380\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Murky Divers (v1.1) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:18F8A28AD9E3545B0F4BDECEF7E66D9B9B3BCF96&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -33801,7 +33846,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D6F16A913F667DE1FC48AC87C406DD4A007D5570&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-13T09:00:00Z",
+      "uploadDate": "2026-07-05T09:00:00Z",
       "fileSize": "21.44 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5758680\">RuTracker Topic Page</a>"
     },
@@ -35399,9 +35444,9 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4506912\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Nivalis Nights (v1.1.0058) [Portable] (InsaneRamZes)",
+      "title": "Nivalis Nights (v1.1.0064) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:A0228DF779664889CA1CB00DCC08C1F65CF3EB44&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:F443CB2D81AC6D82C1A2183164344210CDB7D53F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Nivalis%20Nights%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282026%2C%20Adventure%29%20%281.1.0064%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-04T09:00:00Z",
       "fileSize": "29.06 GB",
@@ -35592,7 +35637,7 @@
       "uris": [
         "magnet:?xt=urn:btih:B67631BCF8D62985241876B7F4384D416C464EFE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.23 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6942711\">RuTracker Topic Page</a>"
     },
@@ -35700,7 +35745,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5C56B7DBCF5C0A020AB9900D7126935F0183C3CA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-07T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.05 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6552458\">RuTracker Topic Page</a>"
     },
@@ -36031,7 +36076,7 @@
     {
       "title": "OCTOPATH TRAVELER 0 (v1.0.8.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:D1ADB5C8C0949EB988E038F402A2EBA1FE091DA3&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D1ADB5C8C0949EB988E038F402A2EBA1FE091DA3&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Octopath%20Traveler%200%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%20/%20ENG%20%2B%201%5D%20%282025%2C%20RPG%29%20%281.0.8.0%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "4.98 GB",
@@ -36528,7 +36573,7 @@
       "uris": [
         "magnet:?xt=urn:btih:8205E36B01619FEC5E1F404F1A7E79962B63472A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "57.81 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6931169\">RuTracker Topic Page</a>"
     },
@@ -36589,9 +36634,9 @@
     {
       "title": "OPEN UP! IT'S ME (Build 27265489) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:A65AE8157B64489D2D1BFFA485985B5312E4B00A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A65AE8157B64489D2D1BFFA485985B5312E4B00A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Open%20Up%21%20It%27s%20Me%20/%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%B9%2C%20%D1%8D%D1%82%D0%BE%20%D1%8F%21%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20RUS%5D%20%282026%2C%20Horror%29%20%2827265489%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "6.53 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950838\">RuTracker Topic Page</a>"
     },
@@ -37037,11 +37082,11 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6792665\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Outbound (v1.3.8) [Portable] (InsaneRamZes)",
+      "title": "Outbound (v1.3.10) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:9FAAD09C878074BB8795198384CEF38A6C8E8210&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:CDABBB85DAF95DB52618A3FC820FF56127452F1C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-08T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "14.66 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857374\">RuTracker Topic Page</a>"
     },
@@ -37147,7 +37192,7 @@
     {
       "title": "Outpost: Infinity Siege (Build 20241226) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:920BF5320621335C973EC6B1D447220F4D0B8972&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:920BF5320621335C973EC6B1D447220F4D0B8972&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Outpost%3A%20Infinity%20Siege%20%5BP%5D%20%5BENG%20%2B%206%20/%20ENG%20%2B%201%5D%20%282024%2C%20RTS%29%20%2820241226%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-01T09:00:00Z",
       "fileSize": "37.17 GB",
@@ -37338,7 +37383,7 @@
       "uris": [
         "magnet:?xt=urn:btih:7FB407F0020A06CF651A6E74267DC38C6B02F332&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-28T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "2.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6944078\">RuTracker Topic Page</a>"
     },
@@ -37354,7 +37399,7 @@
     {
       "title": "Paint the Town Red (v1.3.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:CE0B8D3252D123C115CC07E2091D42825FF09133&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:CE0B8D3252D123C115CC07E2091D42825FF09133&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Paint%20the%20Town%20Red%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2025%20/%20ENG%5D%20%282021%2C%20FPS%2C%20VR%20Supported%29%20%281.3.4%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-10-26T09:00:00Z",
       "fileSize": "6.87 GB",
@@ -37595,12 +37640,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6894661\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Paralives (v0.1.10.20685) [Portable] (InsaneRamZes)",
+      "title": "Paralives (v0.1.10) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:365229E4EFABCD057149297D9EE449A8D62C2B36&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1AAE7BD2F694DFCA9943A24F506E6FDAA0C7AA3A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-10-31T09:00:00Z",
-      "fileSize": "6.14 GB",
+      "fileSize": "6.13 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6862818\">RuTracker Topic Page</a>"
     },
     {
@@ -37867,9 +37912,9 @@
     {
       "title": "PAWSHOT (v1.0.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:076FC9E37A81AEAD2255A39C7B955A423AB9E0E4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:076FC9E37A81AEAD2255A39C7B955A423AB9E0E4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Pawshot%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%205%5D%20%282026%2C%20Simulation%29%20%281.0.4%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "320.5 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950630\">RuTracker Topic Page</a>"
     },
@@ -38119,7 +38164,7 @@
     {
       "title": "Persona 4 Golden (v1.05) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:6D059FA9444C54DD4F93A8565C4E100111DF07CD&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:6D059FA9444C54DD4F93A8565C4E100111DF07CD&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Persona%204%20Golden%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%20%2B%201%5D%20%282020%2C%20RPG%29%20%281.05%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "10.51 GB",
@@ -38173,7 +38218,7 @@
     {
       "title": "PGA TOUR 2K25 (Build 25442856) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:D8D5E170E74D4090D08B5B472A3AAF936297141D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D8D5E170E74D4090D08B5B472A3AAF936297141D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20PGA%20Tour%202K25%20%5BP%5D%20%5BENG%20%2B%208%20/%20ENG%5D%20%282025%2C%20Sport%29%20%2825442856%20%2B%2017%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-10-05T00:32:41Z",
       "fileSize": "38.17 GB",
@@ -38182,9 +38227,9 @@
     {
       "title": "Phantom Blade Zero (Build 302256) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:DC7758C38EC88551F3BE4CA21A852A28B39427B5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:DC7758C38EC88551F3BE4CA21A852A28B39427B5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Phantom%20Blade%20Zero%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20RUS%20%2B%20ENG%20%2B%201%5D%20%282026%2C%20Action%29%20%28302256-17280%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "144.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6941868\">RuTracker Topic Page</a>"
     },
@@ -38209,7 +38254,7 @@
     {
       "title": "Phantom Rose (v2.0.5) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:15D8A4227F1BA61D7B03DBD78F7088043D986999&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:15D8A4227F1BA61D7B03DBD78F7088043D986999&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Phantom%20Rose%20%5BP%5D%20%5BENG%20%2B%204%5D%20%282019%2C%20TBS%29%20%282.0.5%29%20%5BPortable%5D"
       ],
       "uploadDate": "2023-01-01T09:00:00Z",
       "fileSize": "869.6 MB",
@@ -38362,7 +38407,7 @@
     {
       "title": "PICO PARK 2 (Build 15876559) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:86AD9E3224C8409B7D66DFD001197914609E740B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:86AD9E3224C8409B7D66DFD001197914609E740B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=Pico%20Park%202%20%5BP%5D%20%5BENG%20%2B%208%5D%20%282024%2C%20Puzzle%29%20%2815876559%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-24T09:00:00Z",
       "fileSize": "131.1 MB",
@@ -39748,7 +39793,7 @@
     {
       "title": "Professor Lupo and his Horrible Pets (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:7B046EBB2E11D8628C006EF78D2CB7E4CDBA123F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:7B046EBB2E11D8628C006EF78D2CB7E4CDBA123F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Professor%20Lupo%20and%20his%20Horrible%20Pets%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%207%20/%20ENG%5D%20%282019%2C%20Puzzle%29%20%281.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2019-09-17T09:00:00Z",
       "fileSize": "2.62 GB",
@@ -39757,7 +39802,7 @@
     {
       "title": "Professor Lupo: Ocean [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5B6EBCDE429225613B367A8E3B9F7B3D4EF64BDE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5B6EBCDE429225613B367A8E3B9F7B3D4EF64BDE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Professor%20Lupo%3A%20Ocean%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%207%20/%20ENG%5D%20%282020%2C%20Adventure%29%20%5BPortable%5D"
       ],
       "uploadDate": "2020-10-13T09:00:00Z",
       "fileSize": "2.92 GB",
@@ -39881,12 +39926,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6788871\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Project Motor Racing (v2.3.0.3) [Portable] (InsaneRamZes)",
+      "title": "Project Motor Racing (v2.4.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:32525925060C44961A13C54CFB3768127DC4C436&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:FCFFEAC7373C095F3E9919EE111CF2329DD2A984&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
-      "fileSize": "71.79 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "70.7 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6777884\">RuTracker Topic Page</a>"
     },
     {
@@ -40693,9 +40738,9 @@
     {
       "title": "Queen's Domain (v1.01.07) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:755A339CEFED5395AEE8533828A46BFA1268476A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:755A339CEFED5395AEE8533828A46BFA1268476A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Queen%27s%20Domain%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%206%5D%20%282026%2C%20RPG%29%20%281.01.07%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "719.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930816\">RuTracker Topic Page</a>"
     },
@@ -41062,7 +41107,7 @@
     {
       "title": "Ramen Shop Simulator (v0.6.8.12) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:305E1673D66279D641FFB7F02B0DD2C4B1F02716&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Ramen%20Shop%20Simulator%20%5BP%5D%20%5BENG%20%2B%203%5D%20%282026%2C%20Simulation%29%20%280.6.8.12%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:305E1673D66279D641FFB7F02B0DD2C4B1F02716&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-12T09:00:00Z",
       "fileSize": "5.71 GB",
@@ -41100,7 +41145,7 @@
       "uris": [
         "magnet:?xt=urn:btih:EA7CC815F72B1B5F821DE142F2B8AF4F4F43CB74&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-13T09:00:00Z",
+      "uploadDate": "2026-08-29T09:00:00Z",
       "fileSize": "8.84 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6895907\">RuTracker Topic Page</a>"
     },
@@ -41244,7 +41289,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4FC23344CFC6E465B068225626731FDD2CC613C9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "100.39 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6939284\">RuTracker Topic Page</a>"
     },
@@ -41710,7 +41755,7 @@
     {
       "title": "Relight (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:E7A07E0B64193926E264EFECBE237B116323E762&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E7A07E0B64193926E264EFECBE237B116323E762&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Relight%20%5BL%5D%20%5BENG%5D%20%282021%2C%20Arcade%29%20%281.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-05T09:00:00Z",
       "fileSize": "83.8 MB",
@@ -41901,7 +41946,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E0574EB18AD5164F3A1899908CFD22695884E02C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "76.14 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6843058\">RuTracker Topic Page</a>"
     },
@@ -42736,9 +42781,9 @@
     {
       "title": "RoboCop: Rogue City (v1.7.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:15EC0891A4D706D769F0F48EB39833409E1EC0A2&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:15EC0891A4D706D769F0F48EB39833409E1EC0A2&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20RoboCop%3A%20Rogue%20City%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20ENG%5D%20%282023%2C%20FPS%29%20%281.7.0.0%20%2B%203%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "38.09 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6432401\">RuTracker Topic Page</a>"
     },
@@ -42846,7 +42891,7 @@
       "uris": [
         "magnet:?xt=urn:btih:94D4F813D8AC68D4FC3C2A9295AC76693C113108&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "12.62 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6847117\">RuTracker Topic Page</a>"
     },
@@ -43132,7 +43177,7 @@
     {
       "title": "ROOM FOOTBALL - Royale Lands (Build 17755064) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:1E446B9A5629A1A2DF3DDDD9404559D6123B04A9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1E446B9A5629A1A2DF3DDDD9404559D6123B04A9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Room%20Football%20-%20Royale%20Lands%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%20101%5D%20%282025%2C%20Action%29%20%2817755064%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-18T09:00:00Z",
       "fileSize": "264 MB",
@@ -43249,7 +43294,7 @@
     {
       "title": "Rubik's Games [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5703CD27AE705E9ED1ED93DCCB40C42BF1A8D410&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5703CD27AE705E9ED1ED93DCCB40C42BF1A8D410&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BCD%5D%20Rubik%27s%20Games%20%5BP%5D%20%5BENG%5D%20%281999%2C%20Puzzle%29%20%5BPortable%5D"
       ],
       "uploadDate": "2014-09-21T09:00:00Z",
       "fileSize": "88.7 MB",
@@ -43465,7 +43510,7 @@
     {
       "title": "Ryuusei World Actor (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:0EAF2C9EE82408E33D27FB5562D71F441645CCDF&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0EAF2C9EE82408E33D27FB5562D71F441645CCDF&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Ryuusei%20World%20Actor%20/%20Meteor%20World%20Actor%20/%20%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%20%5BP%5D%20%5BENG%20%2B%201%20/%20JPN%5D%20%282019%2C%20VN%29%20%281.0%29%20%5BPortable%5D%20%5B18%2B%5D"
       ],
       "uploadDate": "2023-07-01T09:00:00Z",
       "fileSize": "5.49 GB",
@@ -43546,7 +43591,7 @@
     {
       "title": "S.T.A.L.K.E.R.: Shadow of Chornobyl, Clear Sky, Call of Pripyat - Enhanced Edition (v1.3.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:FA890AE3B5157B5B8375082976AC0ABA57720503&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:FA890AE3B5157B5B8375082976AC0ABA57720503&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%90%D0%BD%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%5D%20S.T.A.L.K.E.R.%3A%20Shadow%20of%20Chornobyl%2C%20Clear%20Sky%2C%20Call%20of%20Pripyat%20-%20Enhanced%20Edition%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%20/%20ENG%20%2B%206%5D%20%282025%2C%20FPS%29%20%281.3.1%29"
       ],
       "uploadDate": "2026-11-19T09:00:00Z",
       "fileSize": "29.39 GB",
@@ -43609,9 +43654,9 @@
     {
       "title": "Sacred 2 Remaster [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:5EFDB8A39A2803E6296FA0628ED2B7254ED88189&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5EFDB8A39A2803E6296FA0628ED2B7254ED88189&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Sacred%202%20Remaster%20%5BP%5D%20%5BENG%20%2B%204%20/%20ENG%20%2B%202%5D%20%282025%2C%20RPG%29%20%28CL22266%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "18.36 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6771235\">RuTracker Topic Page</a>"
     },
@@ -43807,9 +43852,9 @@
     {
       "title": "Samson (Build 25802864) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:36E110A5BA767AE56E04442FA76978407F93E954&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:36E110A5BA767AE56E04442FA76978407F93E954&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Samson%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%205%20/%20ENG%5D%20%282026%2C%20TPS%29%20%2825802864%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "13.85 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6842348\">RuTracker Topic Page</a>"
     },
@@ -44194,7 +44239,7 @@
     {
       "title": "SCP: Secret Files (v1.2.28418) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:0565D307920DE0070A9158EAA01BB2DF8469435E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0565D307920DE0070A9158EAA01BB2DF8469435E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=SCP%3A%20Secret%20Files%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282022%2C%20Adventure%29%20%281.2.28418%20Build%209530227%29%20%5BPortable%5D"
       ],
       "uploadDate": "2023-10-22T09:00:00Z",
       "fileSize": "13.49 GB",
@@ -44257,10 +44302,10 @@
     {
       "title": "SCUM (v1.3.6.4.182282) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:BD05740A48FBF9E7DA5279737AB56E655BC72DE5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:6B0CE707BEA8DB6B95B66B71EBEA57A9BB4EA20C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Scum%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%20/%20ENG%5D%20%282025%2C%20Action%29%20%281.3.6.4.182282%20%2B%2017%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-07T09:00:00Z",
-      "fileSize": "75.81 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "75.82 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6708280\">RuTracker Topic Page</a>"
     },
     {
@@ -44401,7 +44446,7 @@
     {
       "title": "Sector Unknown (Build 23689822) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:A7CD525A0F4879A43CD90A5045D992B3DD6A6E6D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A7CD525A0F4879A43CD90A5045D992B3DD6A6E6D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Sector%20Unknown%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%206%5D%20%282026%2C%20RPG%29%20%2823689822%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-06-19T09:00:00Z",
       "fileSize": "21.81 GB",
@@ -44572,7 +44617,7 @@
     {
       "title": "Sensory Overload (v1.01) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:BCA4CF187DC3695B4C2F34FD0E4F4B058D2DE055&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BCA4CF187DC3695B4C2F34FD0E4F4B058D2DE055&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Sensory%20Overload%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%207%5D%20%282026%2C%20Action%29%20%281.01%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-09-04T09:00:00Z",
       "fileSize": "179.9 MB",
@@ -44977,7 +45022,7 @@
     {
       "title": "shapez 2 (v1.2.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5B98BB979A7926B25C65649D2BCAED3AE643E8DA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:5B98BB979A7926B25C65649D2BCAED3AE643E8DA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20shapez%202%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%5D%20%282026%2C%20Strategy%2C%20Simulator%29%20%281.2.0%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-09-05T09:00:00Z",
       "fileSize": "1.94 GB",
@@ -44995,7 +45040,7 @@
     {
       "title": "Shardlight (v2.1.0.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:FE571CFD88E758AFB3A1157BB53818AC4CA63F1E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:FE571CFD88E758AFB3A1157BB53818AC4CA63F1E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Shardlight%20%5BP%5D%20%5BRUS%20/%20ENG%5D%20%282016%2C%20Adventure%29%20%282.1.0.4%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-05-15T09:00:00Z",
       "fileSize": "567.2 MB",
@@ -45175,7 +45220,7 @@
     {
       "title": "Shieldwall (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:C48C29191071F4C8E42CD7D190B39E20ADF306BB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C48C29191071F4C8E42CD7D190B39E20ADF306BB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Shieldwall%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282023%2C%20RTS%29%20%281.0%20%2B%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-04T09:00:00Z",
       "fileSize": "2.84 GB",
@@ -45294,7 +45339,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5B3278CA8F2D363C06B4FE296AAE19DD86BCAD61&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-14T09:00:00Z",
+      "uploadDate": "2026-09-12T09:00:00Z",
       "fileSize": "9.86 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6900131\">RuTracker Topic Page</a>"
     },
@@ -45445,7 +45490,7 @@
     {
       "title": "Shovel Knight Pocket Dungeon (v1.1.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:BA8F31F32E599FDCCFC08C41282A1E196DBB98E8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BA8F31F32E599FDCCFC08C41282A1E196DBB98E8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Shovel%20Knight%20Pocket%20Dungeon%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%5D%20%282021%2C%20Puzzle%29%20%281.1.2%29%20%5BPortable%5D"
       ],
       "uploadDate": "2022-05-18T09:00:00Z",
       "fileSize": "270.4 MB",
@@ -45659,12 +45704,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5868001\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Silica (v1.0.17) [Portable] (InsaneRamZes)",
+      "title": "Silica (v1.0.29) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:ABD6C493E3E81CB196306CB0312263B6CDAB2FAF&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:17CE44E0F2C2D6E3463B4B5A8F7FA5C7C180A51A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Silica%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%207%20/%20ENG%5D%20%282026%2C%20FPS%29%20%281.0.29%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
-      "fileSize": "43.21 GB",
+      "fileSize": "44.8 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6359799\">RuTracker Topic Page</a>"
     },
     {
@@ -45708,7 +45753,7 @@
       "uris": [
         "magnet:?xt=urn:btih:FB8F1F3A03D5859E4067DC096E40EF98791C1EC6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "6.21 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6920002\">RuTracker Topic Page</a>"
     },
@@ -46365,7 +46410,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3D23FAFD191FACFB7D9A06529C20047BF5C34C44&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "161 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6938003\">RuTracker Topic Page</a>"
     },
@@ -46399,7 +46444,7 @@
     {
       "title": "Sludgineers (v1.01.00) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:2F3A1F146388CAD4C317086180EBD50CBE5A70C6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:2F3A1F146388CAD4C317086180EBD50CBE5A70C6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Sludgineers%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%5D%20%282026%2C%20Arcade%29%20%281.01.00%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-08-30T09:00:00Z",
       "fileSize": "152.2 MB",
@@ -46570,7 +46615,7 @@
     {
       "title": "Sniper Ghost Warrior Contracts 2 - Deluxe Arsenal Edition (v1.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:86A93EFB9D6FAF1D7D0936764A2858A7E1DDC5FB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:86A93EFB9D6FAF1D7D0936764A2858A7E1DDC5FB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Sniper%20Ghost%20Warrior%20Contracts%202%20-%20Deluxe%20Arsenal%20Edition%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282021%2C%20FPS%29%20%281.0%20%2B%2023%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-04-05T09:00:00Z",
       "fileSize": "15.95 GB",
@@ -46653,7 +46698,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E55FE910EAEF74C5ABF32B2DE1772D05122A42D9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-26T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "4.25 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6497191\">RuTracker Topic Page</a>"
     },
@@ -46712,15 +46757,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6705545\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Sol One (v0.1.5) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:91E730827032DAE0FF38B475F33EA497FB822C73&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "2.97 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6939446\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Solar Ash (v1.0) [Portable] (InsaneRamZes)",
       "uris": [
         "magnet:?xt=urn:btih:073325D9981406153FCA9902AEDDFEBC2BA295BA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -46757,18 +46793,18 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6232512\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Solarpunk™ (v1.3.0) [Portable] (InsaneRamZes)",
+      "title": "Solarpunk™ (v1.4.1) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:054D3B048F477A7DDE999BE40AB882DF8064DB2D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:102754E1A0269CD8259603F44AD3065D617D3F23&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-10-02T09:00:00Z",
-      "fileSize": "793.9 MB",
+      "fileSize": "819 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6868332\">RuTracker Topic Page</a>"
     },
     {
       "title": "Solasta II (v0.4.5.115401) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:19B03BA40FBCD3DE6FE43852E3A35D06F03493C1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:19B03BA40FBCD3DE6FE43852E3A35D06F03493C1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Solasta%20II%20%282%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%207%20/%20ENG%5D%20%282025%2C%20Action%29%20%280.4.5.115401%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-30T09:00:00Z",
       "fileSize": "33.58 GB",
@@ -47351,12 +47387,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5426087\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Spark in the Dark (v0.3.19.1) [Portable] (InsaneRamZes)",
+      "title": "Spark in the Dark (v0.4) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:B0EBD8C0DC9BCF72C6E5077EC4125829CB680C2E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8A3C3AD5528FA0DEA090C2B15DBAC017D6A0E887&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Spark%20in%20the%20Dark%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%5D%20%282026%2C%20Action%29%20%280.4%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
-      "fileSize": "6.56 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "8.65 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6842482\">RuTracker Topic Page</a>"
     },
     {
@@ -47391,7 +47427,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1AC31A6DD7B01FFAE9D102E1B7CF06A22E6424E9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "16.19 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6767709\">RuTracker Topic Page</a>"
     },
@@ -47776,9 +47812,9 @@
     {
       "title": "SPRAWL zero (Build 25159858) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:A1302D3C21F1CCC7A71971731558CCE672A4549C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A1302D3C21F1CCC7A71971731558CCE672A4549C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Sprawl%20zero%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282026%2C%20FPS%29%20%2825159858%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-05T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "3.96 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6905896\">RuTracker Topic Page</a>"
     },
@@ -47990,6 +48026,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6463270\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Star Trek: Outposts Unknown (v1.3.3) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:7C8A1BC9DD23B58A66BD3B035C5CD4D9B6103B6F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Star%20Trek%20Outposts%20Unknown%20%5BP%5D%20%5BENG%20%2B%207%20/%20ENG%5D%20%282026%2C%20Strategy%29%20%281.3.3%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-10T09:00:00Z",
+      "fileSize": "5.99 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6925602\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Star Trek Prodigy: Supernova (Build 9497857) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:E3330F59A9A53E9775A3C385FC5D66011CF69D14&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -48017,18 +48062,18 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6421072\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Star Trek: Voyager - Across the Unknown (v2.1.27832.715) [Portable] (InsaneRamZes)",
+      "title": "Star Trek: Voyager - Across the Unknown (v2.3.29287.00) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:99E55789FF66141895E39E8236CE38EF08EB69AE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:224E41B3529E0846E7D63B7CCD0B9D71BD9AD5F0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
-      "fileSize": "9.66 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "10.49 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6818993\">RuTracker Topic Page</a>"
     },
     {
       "title": "Star Valor (v2.2.5) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:E43E1045E3110F890235515333BA76C233596BD6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E43E1045E3110F890235515333BA76C233596BD6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Star%20Valor%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%5D%20%282.2.5a%20%2B%201%20DLC%29%20%282022%2C%20RPG%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "987.3 MB",
@@ -48055,9 +48100,9 @@
     {
       "title": "STAR WARS™ Battlefront™ II (v1.1.8.16426) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:C1F9F4FF3CA212C2F68859E076360B890D5B355C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C1F9F4FF3CA212C2F68859E076360B890D5B355C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Star%20Wars%20Battlefront%20II%20%282%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%20%2B%207%5D%20%282017%2C%20FPS%29%20%281.1.8.16426%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "89.97 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950609\">RuTracker Topic Page</a>"
     },
@@ -48190,9 +48235,9 @@
     {
       "title": "Starfield (v1.16.244.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:ACE56E111A124F8223F7B706D3D36C9417770FC8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:ACE56E111A124F8223F7B706D3D36C9417770FC8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Starfield%20%5BP%5D%20%5BENG%20%2B%208%20/%20ENG%5D%20%282023%2C%20RPG%29%20%281.16.244.0%20%2B%204%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-25T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "192.2 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6403460\">RuTracker Topic Page</a>"
     },
@@ -48242,20 +48287,20 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6154023\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Starsand Island (v1.0.0.15866.224872) [Portable] (InsaneRamZes)",
+      "title": "Starsand Island (v1.0.0.15969.225032) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:D68DEB57C61E41ADFA0AED983F73B367B6A5C08F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:34A90B51C1A5BE0676179775C6A7EFF480CFA725&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-04T09:00:00Z",
-      "fileSize": "9.7 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "9.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6815746\">RuTracker Topic Page</a>"
     },
     {
       "title": "Starship Troopers: Ultimate Bug War! (v1.2.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:038BA23044057C4E78B9DA69BBF9A815D912C00A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:038BA23044057C4E78B9DA69BBF9A815D912C00A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Starship%20Troopers%3A%20Ultimate%20Bug%20War%21%20%5BL%5D%20%5BRUS%20%2B%20ENG%20%2B%209%20/%20ENG%5D%20%282026%2C%20Action%29%20%281.2.0%29%20%5BGOG%5D"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "6.8 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6831212\">RuTracker Topic Page</a>"
     },
@@ -48552,7 +48597,7 @@
       "uris": [
         "magnet:?xt=urn:btih:75152C0B43B077179D7B58916436167FE758C8AB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "5.49 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6522225\">RuTracker Topic Page</a>"
     },
@@ -48775,10 +48820,10 @@
     {
       "title": "Strategos [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:E48D922EFD9A643FF7AC896E837241D7F56F2794&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:C4E73EDE290E97881CEED4C05E752669B07279EF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-07T09:00:00Z",
-      "fileSize": "15.54 GB",
+      "fileSize": "15.65 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6806646\">RuTracker Topic Page</a>"
     },
     {
@@ -49034,11 +49079,11 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6188571\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Subnautica 2 (v0.2.0.1) [Portable] (InsaneRamZes)",
+      "title": "Subnautica 2 (v0.2.0.2) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:FAA993D72C39103C7359F657CC26AA8EE68AB9F0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:86913145284E165F8709629EA71D2440FBF27644&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "16.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857785\">RuTracker Topic Page</a>"
     },
@@ -49745,12 +49790,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6689715\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Surviving Mars: Relaunched (v1.1.1.406343) [Portable] (InsaneRamZes)",
+      "title": "Surviving Mars: Relaunched (v1.2.0.411514) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:60EFEE1E184E8C66E7868A6B40845B0C9BD752EF&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A23CDDC91B96CAA3AA189FB42FE6CF221E41AAE4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
-      "fileSize": "10.08 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "10.54 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6770998\">RuTracker Topic Page</a>"
     },
     {
@@ -49945,7 +49990,7 @@
     {
       "title": "Swordsman VR (v1.79) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:BEF51AD03CD0D1E711E9FA63A6EC2CC5EBAB2AC9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BEF51AD03CD0D1E711E9FA63A6EC2CC5EBAB2AC9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Swordsman%20VR%20%5BP%5D%20%5BENG%20%2B%208%20/%20ENG%5D%20%282020%2C%20Action%2C%20VR%20Only%29%20%281.79%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-09-06T09:00:00Z",
       "fileSize": "8.14 GB",
@@ -50069,11 +50114,20 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6864398\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Tabletop Tavern (v1.12.6) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:17C6F00E9AEEA0510D01C695E6A5BC9E3439C49D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Tabletop%20Tavern%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282026%2C%20RTS%29%20%281.12.6%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-11-25T09:00:00Z",
+      "fileSize": "926.2 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6869767\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Tactics Ogre: Reborn [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:416BCDEF6FE41DEB93D9EB0B9DD46321A8704ACC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-11-07T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "11.41 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6284183\">RuTracker Topic Page</a>"
     },
@@ -50800,9 +50854,9 @@
     {
       "title": "Terminator: Resistance (Build 7881686) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:0797B76210DBCA32E17A861E0593EE38B30597B8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0797B76210DBCA32E17A861E0593EE38B30597B8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=Terminator%3A%20Resistance%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282019%2C%20FPS%29%20%287881686%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "25.95 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6148814\">RuTracker Topic Page</a>"
     },
@@ -51034,7 +51088,7 @@
     {
       "title": "That Level Again [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:97E71DEB71EE11DBA201823BCE3BF47C53C023B7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:97E71DEB71EE11DBA201823BCE3BF47C53C023B7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20That%20Level%20Again%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%5D%20%282024%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-11T09:00:00Z",
       "fileSize": "300.3 MB",
@@ -51052,7 +51106,7 @@
     {
       "title": "That's not my Neighbor (v2.0.4) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:CEEFE32E564CDBD53E3046BB0B7B4972F2EBE1A1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:CEEFE32E564CDBD53E3046BB0B7B4972F2EBE1A1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20That%27s%20not%20my%20Neighbor%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%5D%20%282024%2C%20Adventure%29%20%282.0.4%29%20%5BPortable%5D"
       ],
       "uploadDate": "2025-08-29T09:00:00Z",
       "fileSize": "343.3 MB",
@@ -51241,7 +51295,7 @@
     {
       "title": "The Battle for Moscow 1941 [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:0EA1207DBE051F4C1843F6842C566C99E149D4C1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0EA1207DBE051F4C1843F6842C566C99E149D4C1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Battle%20for%20Moscow%201941%20%5BL%5D%20%5BENG%5D%20%282017%2C%20TPS%29%20%5BItch%5D"
       ],
       "uploadDate": "2024-04-08T09:00:00Z",
       "fileSize": "63.7 MB",
@@ -51349,9 +51403,9 @@
     {
       "title": "The Blood of Dawnwalker (v1.2.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:A1EC9AB73FA2FC9AA13AD1065D3E3BB33C342D82&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A1EC9AB73FA2FC9AA13AD1065D3E3BB33C342D82&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Blood%20of%20Dawnwalker%20%5BP%5D%20%5BENG%20%2B%2014%20/%20ENG%20%2B%205%5D%20%282026%2C%20Action%29%20%281.2.0%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "55.54 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6903361\">RuTracker Topic Page</a>"
     },
@@ -51565,7 +51619,7 @@
     {
       "title": "The Choice of Life Middle Ages (v1.0.10) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:2BA713D1FE948AAC565C411472F56570BB7ADBF6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:2BA713D1FE948AAC565C411472F56570BB7ADBF6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Choice%20of%20Life%20Middle%20Ages%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%5D%20%282020%2C%20Adventure%29%20%281.0.10%29%20%5BPortable%5D"
       ],
       "uploadDate": "2024-08-18T09:00:00Z",
       "fileSize": "305.2 MB",
@@ -52296,7 +52350,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0514BEE25C6302C36E07C2C2132B1EA881B7877E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-17T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.02 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6909135\">RuTracker Topic Page</a>"
     },
@@ -52447,7 +52501,7 @@
     {
       "title": "The Island of Dr. Yepstein (v1.0) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:FBF861C16A9A1EAC087E0E1F3D3EA6CE2A06C82D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:FBF861C16A9A1EAC087E0E1F3D3EA6CE2A06C82D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Island%20of%20Dr.%20Yepstein%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20RUS%20%2B%20ENG%5D%20%282021%2C%20FPS%29%20%281.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2023-05-12T09:00:00Z",
       "fileSize": "1.07 GB",
@@ -52557,7 +52611,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6A7F0C0305E647636C34A30CB4873C9FB46C38E0&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.38 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6726987\">RuTracker Topic Page</a>"
     },
@@ -52681,9 +52735,9 @@
     {
       "title": "The Last of Us™ Part I (v1.1.5.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:A488670652827346B108F78DE4AE579156DE2C6C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:A488670652827346B108F78DE4AE579156DE2C6C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Last%20of%20Us%3A%20Part%20I%20%7C%20%D0%9E%D0%B4%D0%BD%D0%B8%20%D0%B8%D0%B7%20%D0%BD%D0%B0%D1%81%3A%20%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20I%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2022%20/%20RUS%20%2B%20ENG%20%2B%2010%5D%20%282023%2C%20TPS%29%20%281.1.5.0%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "78.73 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6343158\">RuTracker Topic Page</a>"
     },
@@ -53203,7 +53257,7 @@
     {
       "title": "The Outer Worlds 2 (v2.1.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:1F0FE229B186989FD60BC8B66EA80BCF4B7497E7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1F0FE229B186989FD60BC8B66EA80BCF4B7497E7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Outer%20Worlds%202%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20/%20ENG%5D%20%282025%2C%20Action%29%20%282.1.0.0%20%2B%207%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "97.91 GB",
@@ -53417,6 +53471,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6632850\">RuTracker Topic Page</a>"
     },
     {
+      "title": "The Royal Writ (v1.0.0.2) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:88F916F575010F015AF2A8E06629B58C39964634&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-11-20T09:00:00Z",
+      "fileSize": "506.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6733606\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "The RPG (v1.021) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:B758B4478C4832CE9BA209B157FE8D2335A020DB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -53496,15 +53559,6 @@
       "uploadDate": "2023-05-29T09:00:00Z",
       "fileSize": "3.29 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6096023\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "The seven days i spent with you (Build 23560874) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:6AC7A490AB6C0538AC8D4242870774672B77E93E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-07-19T09:00:00Z",
-      "fileSize": "349.1 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6884296\">RuTracker Topic Page</a>"
     },
     {
       "title": "The Shadow of Yidhra (v4.19) [Portable]",
@@ -53750,12 +53804,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=430811\">RuTracker Topic Page</a>"
     },
     {
-      "title": "The Séance of Blake Manor (Build 24976181) [Portable]",
+      "title": "The Séance of Blake Manor (Build 26759798) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:75BE6F747434199C06185E851E429A1A0ADF4858&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:B52D870B9DC5567A0663B7284CCA25F0E866768A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-09-15T09:00:00Z",
-      "fileSize": "957.5 MB",
+      "fileSize": "892.6 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6765481\">RuTracker Topic Page</a>"
     },
     {
@@ -54121,9 +54175,9 @@
     {
       "title": "The Wolf Among Us Remastered (Build 25961017) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:855B9D8FF9C224BC4369B81F0371CAF6572F4E07&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:855B9D8FF9C224BC4369B81F0371CAF6572F4E07&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20The%20Wolf%20Among%20Us%20Remastered%20%5BP%5D%20%5BENG%20%2B%203%20/%20ENG%5D%20%282026%2C%20Adventure%29%20%2825961017%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-18T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "16.74 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930059\">RuTracker Topic Page</a>"
     },
@@ -54670,7 +54724,7 @@
     {
       "title": "Tinkertown (v0.8.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:AC50E99407ADB663DA721ADA73B2FC2FF6F7AFF1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AC50E99407ADB663DA721ADA73B2FC2FF6F7AFF1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Tinkertown%20%5BP%5D%20%5BENG%20%2B%203%5D%20%282020%2C%20Arcade%29%20%280.8.1%29%20%5BPortable%5D"
       ],
       "uploadDate": "2020-12-15T09:00:00Z",
       "fileSize": "533.9 MB",
@@ -54868,9 +54922,9 @@
     {
       "title": "Titan Quest II (v0.7.2) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:55817C47FF572A20C5A97B692336C1EA1B20ACFD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:55817C47FF572A20C5A97B692336C1EA1B20ACFD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Titan%20Quest%20II%20%282%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%20/%20ENG%5D%20%282025%2C%20Action%2C%20RPG%29%20%280.7.2%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-10T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "29.55 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6726902\">RuTracker Topic Page</a>"
     },
@@ -55221,7 +55275,7 @@
       "uris": [
         "magnet:?xt=urn:btih:75610EE08F62A6FAB0AF3A308BD6F29C20026208&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-16T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "53.76 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6922317\">RuTracker Topic Page</a>"
     },
@@ -55359,6 +55413,15 @@
       "uploadDate": "2026-05-01T09:00:00Z",
       "fileSize": "2.13 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6395131\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Touhou Russian Roulette (Build 24090676) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:53174944E895A18EEC1EBA293E84D2AA45DD3EC3&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Touhou%20Russian%20Roulette%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%5D%20%282026%2C%20TBS%29%20%2824090676%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-07-20T09:00:00Z",
+      "fileSize": "290.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6881759\">RuTracker Topic Page</a>"
     },
     {
       "title": "Touhou Spell Carnival (v1.00) [Portable]",
@@ -55595,6 +55658,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6937328\">RuTracker Topic Page</a>"
     },
     {
+      "title": "TRADESMAN: Deal to Dealer (Build 26845243) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:122EC1B0702DC659DFD9D850E3A0E857686E51A8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20tradesman%3A%20Deal%20to%20Dealer%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%203%5D%20%282026%2C%20Arcade%29%20%2826845243%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-09T09:00:00Z",
+      "fileSize": "94.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949032\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Trail of Ayash (v0.5) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:06524A14B4A80440D46C8AD238BAB75D2F72ABCA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -55671,7 +55743,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5EFBE2E56971AB6AD0D347C1C507F55D4A642DE9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "562.98 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6906786\">RuTracker Topic Page</a>"
     },
@@ -56650,7 +56722,7 @@
     {
       "title": "Uncharted The Nathan Drake Collection (v1.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:389B2A8BF088FF18639E2A94CE31A6FCB29980F1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:389B2A8BF088FF18639E2A94CE31A6FCB29980F1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Uncharted%20The%20Nathan%20Drake%20Collection%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20RUS%20%2B%20ENG%5D%20%282015%2C%20Action%29%20%281.0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-10-15T10:50:53Z",
       "fileSize": "58.93 GB",
@@ -56713,7 +56785,7 @@
     {
       "title": "Undercroft Warriors (Build 21360665) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:8F20C7C220E1BEAFEDDBC005F8925CBD15ED5584&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:8F20C7C220E1BEAFEDDBC005F8925CBD15ED5584&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=Undercroft%20Warriors%20%5BP%5D%20%5BENG%5D%20%282024%2C%20Arcade%29%20%2821360665%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-01-27T09:00:00Z",
       "fileSize": "98.3 MB",
@@ -56776,7 +56848,7 @@
     {
       "title": "Undisputed (v2.0.6.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:55FFAC6DC17DF396E7D53B4734ECBF72643E1EA8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:55FFAC6DC17DF396E7D53B4734ECBF72643E1EA8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Undisputed%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282024%2C%20Figthing%29%20%282.0.6.0%2C%20UWP%20%2B%208%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-17T09:00:00Z",
       "fileSize": "17.1 GB",
@@ -56925,6 +56997,15 @@
       "uploadDate": "2019-05-01T09:00:00Z",
       "fileSize": "996.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5579053\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Unlucky Mummy (Build 24073488) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:C34276D24FFC78519F3E3070597932C790083664&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Unlucky%20Mummy%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20ENG%5D%20%282026%2C%20Arcade%29%20%2824073488%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-09T09:00:00Z",
+      "fileSize": "223.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949018\">RuTracker Topic Page</a>"
     },
     {
       "title": "Unmourned (Build 20836643) [Portable]",
@@ -57102,7 +57183,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E5A65492E7ACF0B6CFDB8A6C55C66310EA96844A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2015-01-11T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "1.19 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4144799\">RuTracker Topic Page</a>"
     },
@@ -57287,12 +57368,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6641890\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Valor Mortis (Build 26954193) [Portable] (InsaneRamZes)",
+      "title": "Valor Mortis (Build 27271468) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:4AF4902AE17C6F18C3E84342768B4869A2F34DAB&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:D6D0B85DEBA40328BACAC3CF2356E203372C9EFF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Valor%20Mortis%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20RUS%20%2B%20ENG%5D%20%282026%2C%20Action%29%20%2827271468%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
-      "fileSize": "44.36 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "44.38 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6922357\">RuTracker Topic Page</a>"
     },
     {
@@ -57402,6 +57483,15 @@
       "uploadDate": "2026-11-23T09:00:00Z",
       "fileSize": "15.88 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6809809\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Vampy's Big Day (Build 26747922) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:5CACAB406A8877E78F7BD4F1D734A9470EE47AAD&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Vampy%27s%20Big%20Day%20%5BP%5D%20%5BENG%5D%20%282026%2C%20Arcade%29%20%2826747922%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-11-10T09:00:00Z",
+      "fileSize": "38.7 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6935115\">RuTracker Topic Page</a>"
     },
     {
       "title": "Vangers (Build 23482053) [Portable]",
@@ -58367,6 +58457,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6027892\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Waltz and Jam (Build 27198779) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:E2BF45FD5D0F731D87482DEF207D8F945ED95415&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Waltz%20and%20Jam%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%209%5D%20%282026%2C%20Arcade%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-12T09:00:00Z",
+      "fileSize": "3.01 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949962\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Wand & Order: Tidy up the magic shop! (Build 25984406) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:6588A668AAEF96A6C0E423DD81027B695A01F76B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Wand%20and%20Order%3A%20Tidy%20up%20the%20magic%20shop%21%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282026%2C%20Simulation%29%20%2825984406%29%20%5BPortable%5D"
@@ -58574,22 +58673,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6878549\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Warhammer 40,000: Dawn of War IV (v7037.119288) [Portable] (InsaneRamZes)",
+      "title": "Warhammer 40,000: Dawn of War IV (v7087.119646) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:763C43F31909F5070BA639D429B356751A3ED8E7&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:00F092319A4A2EEBEDB610305A6B918FA9E6EE4C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Warhammer%2040%2C000%3A%20Dawn%20of%20War%20IV%20%284%29%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2011%20/%20RUS%20%2B%20ENG%5D%20%282026%2C%20RTS%29%20%287087.119646%20%2B%201%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
-      "fileSize": "127.06 GB",
+      "uploadDate": "2026-12-14T09:00:00Z",
+      "fileSize": "128.06 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945421\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Warhammer 40,000: Gladius - Relics of War (v1.17.0) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:47B1A0B40A5E91197BD1AFE6DEEA466C9DC81C62&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-01-19T09:00:00Z",
-      "fileSize": "4.87 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6804822\">RuTracker Topic Page</a>"
     },
     {
       "title": "Warhammer 40,000: Inquisitor - Martyr (v2.9.4) [Portable]",
@@ -58621,9 +58711,9 @@
     {
       "title": "Warhammer 40,000: Rogue Trader (v1.7.1.2) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:2FD56A55DD1C5CB1357C05566419AB0EB32D6492&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:2FD56A55DD1C5CB1357C05566419AB0EB32D6492&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Warhammer%2040%2C000%3A%20Rogue%20Trader%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%205%20/%20ENG%5D%20%282023%2C%20RPG%29%20%281.7.1.2%20%2B%2012%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "44.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6293603\">RuTracker Topic Page</a>"
     },
@@ -59062,9 +59152,9 @@
     {
       "title": "Welcome to Elderfield (v1.0.3) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:0FD06330411A1D4A23EA8EE8A2A7869D4396938C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:0FD06330411A1D4A23EA8EE8A2A7869D4396938C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Welcome%20to%20Elderfield%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%205%20/%20ENG%5D%20%282026%2C%20RPG%2C%20Horror%29%20%281.0.3b%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-24T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "1.51 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6906871\">RuTracker Topic Page</a>"
     },
@@ -59161,7 +59251,7 @@
     {
       "title": "Wet steps [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:AB24E0DA5D8132BE4254456F6735F6B7E367B8FF&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:AB24E0DA5D8132BE4254456F6735F6B7E367B8FF&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Wet%20steps%20/%20%D0%9C%D0%BE%D0%BA%D1%80%D1%8B%D0%B5%20%D0%A8%D0%B0%D0%B3%D0%B8%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%204%5D%20%282020%2C%20VN%29%20%5BPortable%5D"
       ],
       "uploadDate": "2023-01-21T09:00:00Z",
       "fileSize": "743.1 MB",
@@ -59330,6 +59420,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6731473\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Whisper of the House (v1.3.0.6) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:8C4FC0BE53A52FAEDC846C2E3B301A4A623D0122&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Whisper%20of%20the%20House%20%5BP%5D%20%5BENG%20%2B%203%5D%20%282025%2C%20Arcade%29%20%281.3.0.6%20%2B%20DLC%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-10T09:00:00Z",
+      "fileSize": "581.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6738036\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Whispering Willows (v1.6.4) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:277D453637EFC14D2CC9AAC6FC67654320AB45FE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -59359,7 +59458,7 @@
     {
       "title": "White Album 2 [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:2D37CE8DA1582FCD7A707A5AB1A00DC19ADB319A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:2D37CE8DA1582FCD7A707A5AB1A00DC19ADB319A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20White%20Album%202%20/%20%3F%3F%3F%3F%3F%3F%3F%3F2%20%5BP%5D%20%5BENG%20/%20JPN%5D%20%282010%2C%202021%2C%20VN%2C%20%D0%AD%D1%80%D0%BE%D1%82%D0%B8%D0%BA%D0%B0%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-11-24T09:00:00Z",
       "fileSize": "7.68 GB",
@@ -59620,7 +59719,7 @@
     {
       "title": "Winds Of Arcana: Ruination [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:74641D72DB307AE1D5DAB5B286ED6BCF57DF67FB&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:74641D72DB307AE1D5DAB5B286ED6BCF57DF67FB&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Winds%20of%20Arcana%3A%20Ruination%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282025%2C%20Arcade%2C%20Metroidvania%29%20%5BPortable%5D"
       ],
       "uploadDate": "2025-11-19T09:00:00Z",
       "fileSize": "2.37 GB",
@@ -59661,6 +59760,15 @@
       "uploadDate": "2026-08-25T09:00:00Z",
       "fileSize": "277.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6899818\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Winter Burrow (v1.3.0) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:7ABF189FC9F07ABA006CFF91DDFDF7C1EF763A66&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Winter%20Burrow%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%5D%20%282025%2C%20Arcade%29%20%281.3.0%20%2B%20DLC%29%20%5BPortable%5D"
+      ],
+      "uploadDate": "2026-12-09T09:00:00Z",
+      "fileSize": "520.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6772130\">RuTracker Topic Page</a>"
     },
     {
       "title": "Winter Hubris (v1.0) [Portable]",
@@ -59746,9 +59854,9 @@
     {
       "title": "Witchfire (v0.9.6) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:71F61612A817F12A31ECD5DB517E4B99D883FFB7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:71F61612A817F12A31ECD5DB517E4B99D883FFB7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20%5B%D0%92%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%5D%20Witchfire%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2013%20/%20ENG%5D%20%282023%2C%20FPS%29%20%280.9.6%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-14T09:00:00Z",
       "fileSize": "49.03 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6411649\">RuTracker Topic Page</a>"
     },
@@ -60212,12 +60320,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6278856\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Wreckfest 2 (v0.378977) [Portable] (InsaneRamZes)",
+      "title": "Wreckfest 2 (v0.384373) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:199D446D4A5A22CEA747C977FBE3B3E84444ADC2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:527A208FF00B4B6BAA385801F35CC226FE3ADE8C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-02T09:00:00Z",
-      "fileSize": "18.32 GB",
+      "fileSize": "18.98 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6664869\">RuTracker Topic Page</a>"
     },
     {
@@ -60376,7 +60484,7 @@
     {
       "title": "WWE 2K24 (v1.25) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:F9C9952FCEC63688BF64C64325C75380C67EA5C1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:F9C9952FCEC63688BF64C64325C75380C67EA5C1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20WWE%202K24%20%5BP%5D%20%5BENG%20%2B%205%20/%20ENG%5D%20%282024%2C%20Fighting%29%20%281.25%20%2B%2012%20DLC%29%20%5BPortable%5D"
       ],
       "uploadDate": "2026-01-31T09:00:00Z",
       "fileSize": "94.53 GB",
@@ -60945,7 +61053,7 @@
       "uris": [
         "magnet:?xt=urn:btih:96FE51F74DF16134A67BE663D7C30B2B2A4ABC77&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-13T09:00:00Z",
       "fileSize": "485.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6918199\">RuTracker Topic Page</a>"
     },
@@ -61040,12 +61148,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6219996\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Zero Parades For Dead Spies (v1.1.40910) [Portable] (InsaneRamZes)",
+      "title": "Zero Parades For Dead Spies (v1.1.41164) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:E0BF71E1B2F61BDB19AEB0FFB01D94EBBBF70732&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:1AC8F3DF6DF2558858F9F342C1FE5E202BFCF672&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Zero%20Parades%20For%20Dead%20Spies%20/%20Director%27s%20Cut%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%203%20/%20ENG%5D%20%282026%2C%20RPG%29%20%281.1.41164%20%2B%202%20DLC%29%20%5BPortable%5D"
       ],
-      "uploadDate": "2026-11-22T09:00:00Z",
-      "fileSize": "12.93 GB",
+      "uploadDate": "2026-12-13T09:00:00Z",
+      "fileSize": "12.89 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6860978\">RuTracker Topic Page</a>"
     },
     {
