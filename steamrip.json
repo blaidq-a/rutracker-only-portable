@@ -2,16 +2,571 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Turing Complete (Build 27439135) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/qqmaw7geyzc3"
+      ],
+      "uploadDate": "2026-12-18T02:32:26Z",
+      "fileSize": "274.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/turing-complete-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/turing-complete-free-download",
+        "base": "Turing Complete",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Money for Girls: Amortized (Build 27490074) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/64mf26dokmby"
+      ],
+      "uploadDate": "2026-12-18T02:19:55Z",
+      "fileSize": "1.2 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/money-for-girls-amortized-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/money-for-girls-amortized-free-download",
+        "base": "Money for Girls: Amortized",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Citystate Metropolis (Build 27369800) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/it2l8bcl1osc"
+      ],
+      "uploadDate": "2026-12-18T02:19:37Z",
+      "fileSize": "3 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/citystate-metropolis-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/citystate-metropolis-free-download",
+        "base": "Citystate Metropolis",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Mesmalie (Build 27481216) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/dz2c8iq1gaox"
+      ],
+      "uploadDate": "2026-12-18T02:03:24Z",
+      "fileSize": "176.5 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/mesmalie-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/mesmalie-free-download",
+        "base": "Mesmalie",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Milki Delivery (Build 27170940) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/hm36176jj1o3"
+      ],
+      "uploadDate": "2026-12-18T02:01:40Z",
+      "fileSize": "224.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/milki-delivery-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/milki-delivery-free-download",
+        "base": "Milki Delivery",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Road to Vostok (Build 26332724) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/25b125o3ohb8"
+      ],
+      "uploadDate": "2026-12-18T00:19:50Z",
+      "fileSize": "3.3 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/road-to-vostok-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/road-to-vostok-free-download",
+        "base": "Road to Vostok",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Factorio (v2.1.25) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/3wUSYebH",
+        "https://bzzhr.to/641ow80c8lls"
+      ],
+      "uploadDate": "2026-12-17T23:56:20Z",
+      "fileSize": "4.41 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/factorio-free-download-3o\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/factorio-free-download-3o",
+        "base": "Factorio",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Abyssal Lapidary (Build 27375866) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/2vggj2gra5mm"
+      ],
+      "uploadDate": "2026-12-17T23:26:47Z",
+      "fileSize": "8.13 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/abyssal-lapidary-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/abyssal-lapidary-free-download",
+        "base": "Abyssal Lapidary",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Mimic Party (Build 27338401) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/b1ek39kf8rtg"
+      ],
+      "uploadDate": "2026-12-17T22:37:23Z",
+      "fileSize": "534.6 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/mimic-party-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/mimic-party-free-download",
+        "base": "Mimic Party",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Funeral for the Sun (Build 27203392) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/reyz70pnjb89"
+      ],
+      "uploadDate": "2026-12-17T22:30:57Z",
+      "fileSize": "1018.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/funeral-for-the-sun-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/funeral-for-the-sun-free-download",
+        "base": "Funeral for the Sun",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Drawquarium (Build 27481367) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/s05sw7veep9w"
+      ],
+      "uploadDate": "2026-12-17T22:25:48Z",
+      "fileSize": "397.5 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/drawquarium-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/drawquarium-free-download",
+        "base": "Drawquarium",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Message From Aliens (Build 27436188) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/x7hxf70s5433"
+      ],
+      "uploadDate": "2026-12-17T22:20:31Z",
+      "fileSize": "112.5 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/message-from-aliens-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/message-from-aliens-free-download",
+        "base": "Message From Aliens",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "GrimKeep (Build 27320823) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/in2yo21yhhcf"
+      ],
+      "uploadDate": "2026-12-17T22:16:15Z",
+      "fileSize": "499.7 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/grimkeep-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/grimkeep-free-download",
+        "base": "GrimKeep",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Nocturnal 2 (Build 26737506) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/wswgjnm7u8oq"
+      ],
+      "uploadDate": "2026-12-17T22:14:52Z",
+      "fileSize": "1.3 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/nocturnal-2-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/nocturnal-2-free-download",
+        "base": "Nocturnal 2",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Sushiamo (Build 27147684) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/i7gzv6avryi6"
+      ],
+      "uploadDate": "2026-12-17T22:09:35Z",
+      "fileSize": "183.5 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/sushiamo-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/sushiamo-free-download",
+        "base": "Sushiamo",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Chef Knight (Build 25581683) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/w2lfy6sdvepz"
+      ],
+      "uploadDate": "2026-12-17T21:47:12Z",
+      "fileSize": "161 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/chef-knight-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/chef-knight-free-download",
+        "base": "Chef Knight",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Tabletop Tavern (v1.12.6, Build 27181722) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/de25a95284cba95a",
+        "https://bzzhr.to/r2nomz8c53oj"
+      ],
+      "uploadDate": "2026-12-17T21:37:53Z",
+      "fileSize": "1.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/tabletop-tavern-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/tabletop-tavern-free-download",
+        "base": "Tabletop Tavern",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Life is Strange 2 (Build 4874667 from 04/08/2020) (Note: FOR INTEL 10th gen or newer CPU’s PLEASE RUN THE GAME BY USING; Life Is Strange 2\\LIS2\\Binaries\\Win64\\Intel Core 10th or Newer fix.bat) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/f9u10tkstusn",
+        "https://1fichier.com/?sy9wyg32yk78x2xlpvtd",
+        "https://megadb.net/8a92tu425fkc"
+      ],
+      "uploadDate": "2026-12-17T21:15:48Z",
+      "fileSize": "42 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/life-is-strange-2-free-download-i6\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/life-is-strange-2-free-download-i6",
+        "base": "Life is Strange 2",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "IMPORTANT NOTE FOR INTEL 10th gen or newer CPU’s PLEASE RUN THE GAME BY USING",
+          "Life Is Strange 2\\LIS2\\Binaries\\Win64\\Intel Core 10th or Newer fix.bat."
+        ],
+        "containers": [
+          {
+            "provider": "GOFILE",
+            "host": "filecrypt",
+            "url": "https://filecrypt.cc/Container/1AC2C79F14"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Sinner Maker (Build 27480907) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/5a2f729c3cce9143",
+        "https://bzzhr.to/nonoprgxm9e5"
+      ],
+      "uploadDate": "2026-12-17T21:13:00Z",
+      "fileSize": "280.3 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/sinner-maker-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/sinner-maker-free-download",
+        "base": "Sinner Maker",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "The Binding of Isaac: Rebirth (Build 26934614) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/c05e3a6183b3faf7",
+        "https://bzzhr.to/upiv9jfla6mh"
+      ],
+      "uploadDate": "2026-12-17T21:12:28Z",
+      "fileSize": "1.5 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/the-binding-of-isaac-rebirth-free-download3u\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/the-binding-of-isaac-rebirth-free-download3u",
+        "base": "The Binding of Isaac: Rebirth",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "My Winter Car (Build 27412539) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/ea2046a626dcc1d5",
+        "https://bzzhr.to/ekufov9d1dtm"
+      ],
+      "uploadDate": "2026-12-17T21:09:22Z",
+      "fileSize": "604.5 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/my-winter-car-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/my-winter-car-free-download",
+        "base": "My Winter Car",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Guns'n'Stories: Bulletproof VR (SteamRIP)",
+      "uris": [
+        "https://megadb.net/p0lfacaw2335",
+        "https://bzzhr.to/ksny65ctpgw1"
+      ],
+      "uploadDate": "2026-12-17T21:06:50Z",
+      "fileSize": "3.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/gunsnstories-bulletproof-vr-free-download-1x\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/gunsnstories-bulletproof-vr-free-download-1x",
+        "base": "Guns'n'Stories: Bulletproof VR",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "PC Store Together (v1.4.5, Build 27272116) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/1e152a7a6a76274d"
+      ],
+      "uploadDate": "2026-12-12T06:10:22Z",
+      "fileSize": "1.87 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/pc-store-together-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/pc-store-together-free-download",
+        "base": "PC Store Together",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Kingdom's Deck (Build 21713278) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/0vakm1zbg5ri",
+        "https://megadb.net/d3f03135f9d3bf1b"
+      ],
+      "uploadDate": "2026-12-17T20:55:02Z",
+      "fileSize": "858.9 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/kingdoms-deck-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/kingdoms-deck-free-download",
+        "base": "Kingdom's Deck",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "The Witcher: Enhanced Edition (v1.5) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/7ojn9kp13x5a"
+      ],
+      "uploadDate": "2026-12-17T20:49:45Z",
+      "fileSize": "13.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/the-witcher-enhanced-edition-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/the-witcher-enhanced-edition-free-download",
+        "base": "The Witcher: Enhanced Edition",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": [
+          {
+            "provider": "Gofile",
+            "host": "filecrypt",
+            "url": "https://filecrypt.cc/Container/A4F3404B82"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Small Spaces (Build 27131299) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/lz91dbcpau4p"
+      ],
+      "uploadDate": "2026-12-17T19:29:31Z",
+      "fileSize": "6.2 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/small-spaces-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/small-spaces-free-download",
+        "base": "Small Spaces",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "MOLDRISE (Build 25708103) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/nm52lsejk9dr"
+      ],
+      "uploadDate": "2026-12-17T19:05:23Z",
+      "fileSize": "376.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/moldrise-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/moldrise-free-download",
+        "base": "MOLDRISE",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Grand Theft Auto VI (v1.0.2.1) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/tm6zkbbzs45n",
+        "https://gofile.io/d/Bu91iTlt",
+        "https://transfer.it/t/4N7K1Mx0AQyb"
+      ],
+      "uploadDate": "2026-12-17T18:54:45Z",
+      "fileSize": "194 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/grand-theft-auto-vi-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/grand-theft-auto-vi-free-download",
+        "base": "Grand Theft Auto VI",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "MONOMOON (Build 27098399) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/a2lwn7fd0q47"
+      ],
+      "uploadDate": "2026-12-17T18:08:04Z",
+      "fileSize": "317.9 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/monomoon-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/monomoon-free-download",
+        "base": "MONOMOON",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Meltdown Crew (Build 27416116) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/zf0emp2c6vkt"
+      ],
+      "uploadDate": "2026-12-17T17:52:42Z",
+      "fileSize": "871 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/meltdown-crew-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/meltdown-crew-free-download",
+        "base": "Meltdown Crew",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "REANIMAL (v376329, Build 27414319) (SteamRIP)",
       "uris": [
+        "https://gofile.io/d/NWKzpeGG",
         "https://bzzhr.to/n1l9i4sjkg6f"
       ],
-      "uploadDate": "2026-12-16T23:44:21Z",
+      "uploadDate": "2026-12-17T14:01:03Z",
       "fileSize": "14.4 GB",
       "descriptionHtml": "<a href=\"https://steamrip.com/reanimal-free-download\">Website with instructions for launching the game</a>",
       "debug": {
         "page": "https://steamrip.com/reanimal-free-download",
         "base": "REANIMAL",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Persona 4 Arena Ultimax (Build 9549348) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/zYQLTVwi",
+        "https://bzzhr.to/77gsy7j5c11c"
+      ],
+      "uploadDate": "2026-12-17T14:00:11Z",
+      "fileSize": "15.7 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/persona-4-arena-ultimax-m2\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/persona-4-arena-ultimax-m2",
+        "base": "Persona 4 Arena Ultimax",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -67,24 +622,6 @@
       "debug": {
         "page": "https://steamrip.com/sandcastle-free-download",
         "base": "Sandcastle",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Grand Theft Auto VI (v1.0.2.1) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/tm6zkbbzs45n",
-        "https://gofile.io/d/Bu91iTlt"
-      ],
-      "uploadDate": "2026-12-16T15:29:32Z",
-      "fileSize": "194 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/grand-theft-auto-vi-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/grand-theft-auto-vi-free-download",
-        "base": "Grand Theft Auto VI",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -415,23 +952,6 @@
       }
     },
     {
-      "title": "Kingdom's Deck (Build 21713278) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/0vakm1zbg5ri"
-      ],
-      "uploadDate": "2026-12-14T20:15:17Z",
-      "fileSize": "858.9 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/kingdoms-deck-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/kingdoms-deck-free-download",
-        "base": "Kingdom's Deck",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Big Ambitions (Build 25482473) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/ffdpt3f880ed"
@@ -653,23 +1173,6 @@
       "debug": {
         "page": "https://steamrip.com/10-million-pixels-free-download",
         "base": "10 Million Pixels",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Abyssal Lapidary (Build 27309189) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/oa4x3kvwedhm"
-      ],
-      "uploadDate": "2026-12-13T17:25:43Z",
-      "fileSize": "7.9 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/abyssal-lapidary-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/abyssal-lapidary-free-download",
-        "base": "Abyssal Lapidary",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -989,23 +1492,6 @@
       "debug": {
         "page": "https://steamrip.com/escape-simulator-free-download-q1",
         "base": "Escape Simulator",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "PC Store Together (v1.4.5, Build 27272116) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/1e152a7a6a76274d"
-      ],
-      "uploadDate": "2026-12-12T06:10:22Z",
-      "fileSize": "1.87 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/pc-store-together-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/pc-store-together-free-download",
-        "base": "PC Store Together",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -1408,7 +1894,7 @@
       }
     },
     {
-      "title": "Attack on Titan 3 (Build 26917873) (SteamRIP)",
+      "title": "Attack on Titan 3 / A.O.T. 3 (Build 26917873) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/qslREM7Z",
         "https://bzzhr.to/o1ue3g72hgx8"
@@ -1418,7 +1904,7 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/attack-on-titan-3-free-download\">Website with instructions for launching the game</a>",
       "debug": {
         "page": "https://steamrip.com/attack-on-titan-3-free-download",
-        "base": "Attack on Titan 3",
+        "base": "Attack on Titan 3 / A.O.T. 3",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -1629,23 +2115,6 @@
       "debug": {
         "page": "https://steamrip.com/teardown-free-download-t3",
         "base": "Teardown",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Tabletop Tavern (v1.12.6, Build 27181722) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/64e24d92dc4ae159"
-      ],
-      "uploadDate": "2026-12-07T13:10:20Z",
-      "fileSize": "1.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/tabletop-tavern-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/tabletop-tavern-free-download",
-        "base": "Tabletop Tavern",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -4138,23 +4607,6 @@
       }
     },
     {
-      "title": "Mimic Party (Build 26008035) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/chybpvr3285m"
-      ],
-      "uploadDate": "2026-11-15T15:26:53Z",
-      "fileSize": "367.5 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/mimic-party-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/mimic-party-free-download",
-        "base": "Mimic Party",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Tokyo Xtreme Racer (Build 26149004) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/aoi3KSLF",
@@ -6357,34 +6809,6 @@
         "section": null,
         "notes": [],
         "containers": []
-      }
-    },
-    {
-      "title": "Life is Strange 2 (Build 4874667 from 04/08/2020) (Note: FOR INTEL 10th gen or newer CPU’s PLEASE RUN THE GAME BY USING; Life Is Strange 2\\LIS2\\Binaries\\Win64\\Intel Core 10th or Newer fix.bat) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/myblzkp46or7",
-        "https://1fichier.com/?sy9wyg32yk78x2xlpvtd",
-        "https://megadb.net/8a92tu425fkc"
-      ],
-      "uploadDate": "2026-11-04T13:40:41Z",
-      "fileSize": "42 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/life-is-strange-2-free-download-i6\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/life-is-strange-2-free-download-i6",
-        "base": "Life is Strange 2",
-        "kind": "main",
-        "section": null,
-        "notes": [
-          "IMPORTANT NOTE FOR INTEL 10th gen or newer CPU’s PLEASE RUN THE GAME BY USING",
-          "Life Is Strange 2\\LIS2\\Binaries\\Win64\\Intel Core 10th or Newer fix.bat."
-        ],
-        "containers": [
-          {
-            "provider": "GOFILE",
-            "host": "filecrypt",
-            "url": "https://filecrypt.cc/Container/1AC2C79F14"
-          }
-        ]
       }
     },
     {
@@ -12881,24 +13305,6 @@
       }
     },
     {
-      "title": "The Binding of Isaac: Rebirth (v1.9.7.17) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/69cb40100e006f90",
-        "https://bzzhr.to/rg7ypoccciwp"
-      ],
-      "uploadDate": "2026-10-05T02:24:22Z",
-      "fileSize": "1.9 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/the-binding-of-isaac-rebirth-free-download3u\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/the-binding-of-isaac-rebirth-free-download3u",
-        "base": "The Binding of Isaac: Rebirth",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "No Rest for the Wicked (v26973, Build 21728008) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/dfunvc3x5j7q",
@@ -15130,23 +15536,6 @@
       "debug": {
         "page": "https://steamrip.com/persona-5-strikers-f2",
         "base": "Persona® 5 Strikers",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Persona 4 Arena Ultimax (v1.0.1) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/vhjpaodl8m39"
-      ],
-      "uploadDate": "2026-09-28T13:03:25Z",
-      "fileSize": "15.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/persona-4-arena-ultimax-m2\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/persona-4-arena-ultimax-m2",
-        "base": "Persona 4 Arena Ultimax",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -17615,24 +18004,6 @@
       "debug": {
         "page": "https://steamrip.com/shantae-and-the-seven-sirens-free-download",
         "base": "Shantae and the Seven Sirens",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "My Winter Car (v260917-03, Build 25421154) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/EBVp18mk",
-        "https://megadb.net/cad7253a443a95df"
-      ],
-      "uploadDate": "2026-09-21T14:23:16Z",
-      "fileSize": "545 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/my-winter-car-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/my-winter-car-free-download",
-        "base": "My Winter Car",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -37568,23 +37939,6 @@
       }
     },
     {
-      "title": "Sinner Maker (Build 23958994) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/du83sey0xzn4"
-      ],
-      "uploadDate": "2026-07-04T16:49:11Z",
-      "fileSize": "136 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/sinner-maker-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/sinner-maker-free-download",
-        "base": "Sinner Maker",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Dragon Age™ Inquisition (v1.12, Build 10351640) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/C0p2Ay",
@@ -38757,24 +39111,6 @@
       "debug": {
         "page": "https://steamrip.com/orb-of-creation-free-download",
         "base": "Orb of Creation",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Factorio (v2.0.77) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/n834Wa",
-        "https://bzzhr.to/dqlqyofrcjjm"
-      ],
-      "uploadDate": "2026-06-24T15:10:46Z",
-      "fileSize": "8.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/factorio-free-download-3o\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/factorio-free-download-3o",
-        "base": "Factorio",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -43467,24 +43803,6 @@
       "debug": {
         "page": "https://steamrip.com/demeo-pc-edition-free-download-1r",
         "base": "Demeo: PC Edition",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Road to Vostok (v0.1.1.3) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/NImajR",
-        "https://megadb.net/0ddrcgvlwsww"
-      ],
-      "uploadDate": "2026-05-09T21:15:19Z",
-      "fileSize": "2.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/road-to-vostok-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/road-to-vostok-free-download",
-        "base": "Road to Vostok",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -50013,24 +50331,6 @@
       }
     },
     {
-      "title": "The Witcher: Enhanced Edition (v1.5) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/7ojn9kp13x5a",
-        "https://gofile.io/d/XsKaxk"
-      ],
-      "uploadDate": "2026-02-23T16:59:42Z",
-      "fileSize": "13.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/the-witcher-enhanced-edition-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/the-witcher-enhanced-edition-free-download",
-        "base": "The Witcher: Enhanced Edition",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Apex Rush (Build 22006936) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/v93ztej7bnv0"
@@ -52739,7 +53039,7 @@
       }
     },
     {
-      "title": "Attack on Titan 2 Final Battle (v1.0.0) (SteamRIP)",
+      "title": "Attack on Titan 2 - A.O.T.2 Final Battle (v1.0.0) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/031o81xwavuq",
         "https://megadb.net/f0ul6p2go7zj",
@@ -52750,7 +53050,7 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/attack-on-titan-2-final-battle-free-download-1s\">Website with instructions for launching the game</a>",
       "debug": {
         "page": "https://steamrip.com/attack-on-titan-2-final-battle-free-download-1s",
-        "base": "Attack on Titan 2 Final Battle",
+        "base": "Attack on Titan 2 - A.O.T.2 Final Battle",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -59369,7 +59669,7 @@
       }
     },
     {
-      "title": "Attack on Titan: Wings of Freedom (Build 1361480) (SteamRIP)",
+      "title": "Attack on Titan / A.O.T. Wings of Freedom (Build 1361480) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/4a1YHy",
         "https://bzzhr.to/ymlytfre2tls"
@@ -59379,7 +59679,7 @@
       "descriptionHtml": "<a href=\"https://steamrip.com/attack-on-titan-wings-of-freedom-free-download\">Website with instructions for launching the game</a>",
       "debug": {
         "page": "https://steamrip.com/attack-on-titan-wings-of-freedom-free-download",
-        "base": "Attack on Titan: Wings of Freedom",
+        "base": "Attack on Titan / A.O.T. Wings of Freedom",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -75178,23 +75478,6 @@
       "debug": {
         "page": "https://steamrip.com/good-company-free-download-1x",
         "base": "Good Company",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Guns'n'Stories: Bulletproof VR (SteamRIP)",
-      "uris": [
-        "https://megadb.net/p0lfacaw2335"
-      ],
-      "uploadDate": "2024-03-11T17:37:35Z",
-      "fileSize": "3.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/gunsnstories-bulletproof-vr-free-download-1x\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/gunsnstories-bulletproof-vr-free-download-1x",
-        "base": "Guns'n'Stories: Bulletproof VR",
         "kind": "main",
         "section": null,
         "notes": [],
