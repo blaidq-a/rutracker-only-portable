@@ -6,7 +6,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2BE157D3F0911086888CDD1BC1534263CFF00472&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "53.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6868805\">RuTracker Topic Page</a>"
     },
@@ -33,7 +33,7 @@
       "uris": [
         "magnet:?xt=urn:btih:BF1BE8C5DF1BA4D4BEA05B9FA7FCE2F7E000ECE4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "637.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950285\">RuTracker Topic Page</a>"
     },
@@ -177,7 +177,7 @@
       "uris": [
         "magnet:?xt=urn:btih:34B1F07E153A08F2C1939B444CE8BE49C9F1E8AB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "17.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6899882\">RuTracker Topic Page</a>"
     },
@@ -454,7 +454,7 @@
     {
       "title": "5 nights at Timokha 4: School (v1.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5E9905477E94D27B0754D6CF5D28D3EA186436F7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%205%20nights%20at%20Timokha%204%3A%20School%20/%205%20%D0%9D%D0%BE%D1%87%D0%B5%D0%B9%20%D0%A1%20%D0%A2%D0%B8%D0%BC%D0%BE%D1%85%D0%BE%D0%B9%204%3A%20%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0%20%5BP%5D%20%5BRUS%20%2B%20ENG%20/%20RUS%5D%20%282024%2C%20FPS%29%20%281.2%20FIX%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:5E9905477E94D27B0754D6CF5D28D3EA186436F7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-04-21T09:00:00Z",
       "fileSize": "562.7 MB",
@@ -1194,7 +1194,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A4B818562F852AA5D9D592A1AD63A778B507993E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "123.29 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6954300\">RuTracker Topic Page</a>"
     },
@@ -1446,7 +1446,7 @@
       "uris": [
         "magnet:?xt=urn:btih:58CA83936B486F20D9B7675A14D29BDA03729C0D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-09T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "41.22 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6947117\">RuTracker Topic Page</a>"
     },
@@ -1903,7 +1903,7 @@
     {
       "title": "AKIBA LOST (Build 26263785) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:930592D82DE34EC4620C8E9EBCC75BC231A8167C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Akiba%20Lost%20%5BP%5D%20%5BENG%20%2B%203%20/%20JPN%5D%20%282026%2C%20Adventure%29%20%2826263785%20%2B%202%20DLC%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:930592D82DE34EC4620C8E9EBCC75BC231A8167C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-18T09:00:00Z",
       "fileSize": "53.66 GB",
@@ -2529,6 +2529,15 @@
       "uploadDate": "2024-02-10T09:00:00Z",
       "fileSize": "117.5 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5790385\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Ancestors: The Humankind Odyssey (Build 27489737) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:8DC08D2995DE3C7D0837711EDA88AE2DB3AF9652&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-22T09:00:00Z",
+      "fileSize": "7.65 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6956005\">RuTracker Topic Page</a>"
     },
     {
       "title": "Ancient Abyss (Build 6811086) [Portable]",
@@ -3345,7 +3354,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F9517BA0A7091DDFC1FF3BBC23968FCDA08BD71E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "7.69 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6943267\">RuTracker Topic Page</a>"
     },
@@ -3444,7 +3453,7 @@
       "uris": [
         "magnet:?xt=urn:btih:05929DA8BA1064EEBD6EB1B187F915393818EEF3&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-26T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "82.46 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5301677\">RuTracker Topic Page</a>"
     },
@@ -4034,6 +4043,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6611898\">RuTracker Topic Page</a>"
     },
     {
+      "title": "ATMOSFAR (v1.1) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:F972ED7AF32A55F92B327BE5963D947F2BF2D21E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-18T09:00:00Z",
+      "fileSize": "12.09 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930021\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Atom Zombie Smasher (v1.84) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:FFC9D5F3E3A1445181CFA639EA22E4520263AF26&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -4074,7 +4092,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E8E7F8BBEC6E4CAAEF3D41F3FEFC36E0C76B8538&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "163.41 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6324931\">RuTracker Topic Page</a>"
     },
@@ -4218,7 +4236,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E1F67C7031516A871DB9861FF65FEED33D442A35&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "13.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6748686\">RuTracker Topic Page</a>"
     },
@@ -4227,7 +4245,7 @@
       "uris": [
         "magnet:?xt=urn:btih:BDE8C48DCF7DD0660A1653E26D66A570B5EBFE87&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "144.88 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6871132\">RuTracker Topic Page</a>"
     },
@@ -4776,7 +4794,7 @@
       "uris": [
         "magnet:?xt=urn:btih:21AD02E46A4E645BF87504AAA10D085BE320C483&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "385.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6618932\">RuTracker Topic Page</a>"
     },
@@ -5100,7 +5118,7 @@
       "uris": [
         "magnet:?xt=urn:btih:B1C1B0767B9DC4239F6AB3BD866A06F418818ED9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-20T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "81.65 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949714\">RuTracker Topic Page</a>"
     },
@@ -5109,7 +5127,7 @@
       "uris": [
         "magnet:?xt=urn:btih:950F3D04823BCCA3A5B4CA3126F77BD52EEBF92D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "36.73 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6954148\">RuTracker Topic Page</a>"
     },
@@ -5469,7 +5487,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5C17893E0954582532CE1DF52CD33D3F9E13FCF2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "334.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6953520\">RuTracker Topic Page</a>"
     },
@@ -5847,7 +5865,7 @@
       "uris": [
         "magnet:?xt=urn:btih:B474706F92A91B0B201BA0D9157D8ABC7E1F4B62&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "23.16 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950128\">RuTracker Topic Page</a>"
     },
@@ -6399,6 +6417,15 @@
       "uploadDate": "2025-10-25T09:00:00Z",
       "fileSize": "34.72 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6754433\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Blood of Rome (v1.021) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:F10D7C4811FEF2387FEC8C5794A96C6EB02C736F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-14T09:00:00Z",
+      "fileSize": "807.8 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949504\">RuTracker Topic Page</a>"
     },
     {
       "title": "Blood Rage: Digital Edition (v1.4) [Portable]",
@@ -9888,7 +9915,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C14AD4FFC5EDAEC7B1359D0FFB9D815F30CC1C31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-12T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "13.9 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945923\">RuTracker Topic Page</a>"
     },
@@ -10419,7 +10446,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F26AF4A335903E39C7F599B20B94FF92BBEBE81C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "36.01 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6779206\">RuTracker Topic Page</a>"
     },
@@ -10617,7 +10644,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F39CD66D9756FF8758EF0A63E40BA62BB3BDE407&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "107.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6912737\">RuTracker Topic Page</a>"
     },
@@ -11463,7 +11490,7 @@
       "uris": [
         "magnet:?xt=urn:btih:EF38E913021AB1BD53300CF96B6661341C4F210E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-17T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "7.96 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6589065\">RuTracker Topic Page</a>"
     },
@@ -12012,7 +12039,7 @@
       "uris": [
         "magnet:?xt=urn:btih:07364CDAF1D7C507EBE12ACA64F2CD41A0CDCE5E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-07-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "1.6 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6690868\">RuTracker Topic Page</a>"
     },
@@ -12381,7 +12408,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1ABE6C49C71130B26F781B40FA1A4F581A6C4090&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "2.88 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6940468\">RuTracker Topic Page</a>"
     },
@@ -13146,7 +13173,7 @@
       "uris": [
         "magnet:?xt=urn:btih:9F4A0D05807373C18B285D9D433A2FD17B141256&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "6.08 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6952852\">RuTracker Topic Page</a>"
     },
@@ -13389,7 +13416,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C7017CDEF138A405B5A998383D31CB469354FDC7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-20T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "3.47 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6721128\">RuTracker Topic Page</a>"
     },
@@ -13479,7 +13506,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2AF00EB6727E20B64CE1A423896537032ADEF247&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "356.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955035\">RuTracker Topic Page</a>"
     },
@@ -13630,7 +13657,7 @@
     {
       "title": "Deus Ex Go (v2.1.88971) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:5A78B7A04F06692249F1F9CF760D8E8E7EE54794&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Deus%20Ex%20Go%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%5D%20%282017%2C%20Puzzle%29%20%282.1.88971%2C%20UWP%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:5A78B7A04F06692249F1F9CF760D8E8E7EE54794&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-05-01T09:00:00Z",
       "fileSize": "335.4 MB",
@@ -13731,7 +13758,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3ED137426268A433E008EEB451190EF568988BC0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-22T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "38.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6818061\">RuTracker Topic Page</a>"
     },
@@ -13986,15 +14013,6 @@
       "uploadDate": "2025-04-30T09:00:00Z",
       "fileSize": "3.32 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6685910\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Dimhaven - The Lost Source (v1.11) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:B769F3D364A50A95FA551D4541D48F9E8029E4D1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-12T09:00:00Z",
-      "fileSize": "2.17 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6874368\">RuTracker Topic Page</a>"
     },
     {
       "title": "Dimraeth (v0.107.7839) [Portable]",
@@ -15115,9 +15133,9 @@
     {
       "title": "Dragon's Dogma 2 (v4.2.0.0) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:BE4DE3940DF2247F4F1D5D96D86B953075395884&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Dragon%27s%20Dogma%202%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2012%20/%20ENG%20%2B%201%5D%20%282024%2C%20RPG%29%20%284.2.0.0%20%2B%2024%20DLC%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:BE4DE3940DF2247F4F1D5D96D86B953075395884&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "92.66 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6850114\">RuTracker Topic Page</a>"
     },
@@ -15468,7 +15486,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5D32E2D42D67A0A572C0BD039D3505C49A58CEEF&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-20T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "485.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6952814\">RuTracker Topic Page</a>"
     },
@@ -15489,6 +15507,15 @@
       "uploadDate": "2026-04-05T09:00:00Z",
       "fileSize": "866.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6840837\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Drunken Goddess Reflux (v1.0.2) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:C07E97D1C1F8A07C3814D6AD1C79FBD9D4BBF6E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-20T09:00:00Z",
+      "fileSize": "1.47 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6949013\">RuTracker Topic Page</a>"
     },
     {
       "title": "Drunken Rogue (Build 20261013) [Portable]",
@@ -15621,7 +15648,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1B80E2EC650BDFE1E723A8D19D917340C4441C47&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-06-02T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "9.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=768229\">RuTracker Topic Page</a>"
     },
@@ -15648,7 +15675,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6CAF09DE3E52712F97377B263CEA35D226A333C4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "45.66 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6910216\">RuTracker Topic Page</a>"
     },
@@ -16177,7 +16204,7 @@
     {
       "title": "Eagle Flight (v5.4.1) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:F3C2516D7B71662952D4F3EE122B6C93E25D9D50&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Eagle%20Flight%20%5BP%5D%20%5BRUS%20/%20RUS%5D%20%282016%2C%20FPS%2C%20VR%20Only%29%20%285.4.1%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:F3C2516D7B71662952D4F3EE122B6C93E25D9D50&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2023-09-17T09:00:00Z",
       "fileSize": "5.34 GB",
@@ -16962,7 +16989,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C0D28DA3CD4E59261089F58DE8596932BB246BC2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-17T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "15.82 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6919878\">RuTracker Topic Page</a>"
     },
@@ -18321,7 +18348,7 @@
       "uris": [
         "magnet:?xt=urn:btih:AD2252BABC24137DDDAB3E5F9E249CE73774527E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "55.62 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6598162\">RuTracker Topic Page</a>"
     },
@@ -19113,7 +19140,7 @@
       "uris": [
         "magnet:?xt=urn:btih:FE9B4B7627794820383D8ED48CF359F5579EF1D8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-22T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "302.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955647\">RuTracker Topic Page</a>"
     },
@@ -19986,7 +20013,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DDB0E07DB86F00E854F724A47403A95EA3BD30FA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "159.67 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6857080\">RuTracker Topic Page</a>"
     },
@@ -20679,7 +20706,7 @@
       "uris": [
         "magnet:?xt=urn:btih:57BDC22A7C92FEBF2DFB4E04BE120B991E6B23DE&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-06-14T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "610.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6829070\">RuTracker Topic Page</a>"
     },
@@ -20700,6 +20727,15 @@
       "uploadDate": "2025-10-08T09:00:00Z",
       "fileSize": "6.47 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6599896\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Galaxy Unwritten (v1.0.4) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:E7D2333FE0E04AF9E14560F71A8E19E1AB669182&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-22T09:00:00Z",
+      "fileSize": "59.74 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955030\">RuTracker Topic Page</a>"
     },
     {
       "title": "Galcon Legends [Portable]",
@@ -21006,6 +21042,15 @@
       "uploadDate": "2026-12-17T09:00:00Z",
       "fileSize": "71.11 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6736923\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "GEARSMITH (v1.1.4) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:D10B0FBED5C74B93C1FDD5ECEFFD95CE68422205&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-15T09:00:00Z",
+      "fileSize": "334.2 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950813\">RuTracker Topic Page</a>"
     },
     {
       "title": "Gecko Gods [Portable]",
@@ -21728,6 +21773,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6834144\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Going my way? (v1.1.0) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:C103A924E1E41F3480CDD483EBC09A029B73CB16&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-21T09:00:00Z",
+      "fileSize": "1.44 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945954\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Going Under (v1.0.4.5) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:E736798EC67CEBBECE63D144C8B92C20CC20770A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -22056,7 +22110,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1670BB6DFADB09B92D2A394E49EC9414C4CD61FB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "22.03 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6466668\">RuTracker Topic Page</a>"
     },
@@ -22644,6 +22698,15 @@
       "uploadDate": "2022-06-21T09:00:00Z",
       "fileSize": "969.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6228004\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "GUILTY GEAR -STRIVE- (v2.04) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:5DA23E1408F794E7F15218BD3EBE0C01784184E2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-14T09:00:00Z",
+      "fileSize": "34.47 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6619383\">RuTracker Topic Page</a>"
     },
     {
       "title": "GUILTY GEAR Xrd REV 2 (v2.10) [Portable]",
@@ -23613,7 +23676,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D995E435162980E2AEC267E7F8A8779F99B92403&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "11.41 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945933\">RuTracker Topic Page</a>"
     },
@@ -24018,7 +24081,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D891A81626C121BFD569CC9B6861A5C259892114&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "4.97 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6913212\">RuTracker Topic Page</a>"
     },
@@ -24732,6 +24795,15 @@
       "uploadDate": "2026-08-22T09:00:00Z",
       "fileSize": "62.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6897662\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Horse Racing Manager (v1.0.0.8) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:BB3DE7075BB7BB353FB38927544220016EA847BB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-22T09:00:00Z",
+      "fileSize": "860.7 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6896896\">RuTracker Topic Page</a>"
     },
     {
       "title": "Horse Tales: Emerald Valley Ranch (v1.1.1) [Portable]",
@@ -25843,7 +25915,7 @@
     {
       "title": "INAZUMA ELEVEN: Victory Road (v7.2.2) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:1AA84F923C90E1F41B0C65880EF651F15D70B59B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Inazuma%20Eleven%3A%20Victory%20Road%20%5BP%5D%20%5BENG%20%2B%208%20/%20ENG%20%2B%20JPN%5D%20%282025%2C%20Sport%2C%20RPG%29%20%287.2.2%20%2B%202%20DLC%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:1AA84F923C90E1F41B0C65880EF651F15D70B59B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-11-20T09:00:00Z",
       "fileSize": "57.43 GB",
@@ -28626,7 +28698,7 @@
       "uris": [
         "magnet:?xt=urn:btih:690572DC75042B8F913007EEEA12AA74CA98286F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "23.37 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6832570\">RuTracker Topic Page</a>"
     },
@@ -28788,7 +28860,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4F9E74632206754C5258AE4D29313075C1168A63&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-20T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "51.4 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6664722\">RuTracker Topic Page</a>"
     },
@@ -29367,6 +29439,15 @@
       "uploadDate": "2019-04-14T09:00:00Z",
       "fileSize": "17.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5718872\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "lily's world XD (v1.0.1) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:AA32C51813349ECE5A14604E46D455145CD68001&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-09-21T09:00:00Z",
+      "fileSize": "999.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6910341\">RuTracker Topic Page</a>"
     },
     {
       "title": "Limbo + Inside (v1.0.1) [Portable]",
@@ -29985,7 +30066,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4AB703E98A947B1463F477B9C088F8FD37303C1D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-16T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "33.1 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6421573\">RuTracker Topic Page</a>"
     },
@@ -30024,6 +30105,15 @@
       "uploadDate": "2026-10-12T09:00:00Z",
       "fileSize": "1.59 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6827987\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Lost Bitcoin (Build 27190244) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:4E9FF5C87455B18E7915161B7BEE154B040D34C4&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-22T09:00:00Z",
+      "fileSize": "711 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6947171\">RuTracker Topic Page</a>"
     },
     {
       "title": "Lost But Found (v1.0.6) [Portable]",
@@ -31344,7 +31434,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3FDDDBF032995898292607B60B2B1672B48C1B46&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "58.83 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6842938\">RuTracker Topic Page</a>"
     },
@@ -31871,11 +31961,20 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6298380\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Meltdown Crew (Build 27416116) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:1050826EFB45A7044624915AF2B9DE5C3E30A832&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-20T09:00:00Z",
+      "fileSize": "965.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6950018\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Melvor Idle [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:6C20413AE89E3A95660620A6E86F4F53C8C60E55&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-18T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "65.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6140405\">RuTracker Topic Page</a>"
     },
@@ -32406,7 +32505,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4E0F19649DF3FF20D60D9A89B09766C8307AAE3C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "9.17 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955049\">RuTracker Topic Page</a>"
     },
@@ -32946,7 +33045,7 @@
       "uris": [
         "magnet:?xt=urn:btih:700EBD63C4F37B60490F2159693FA5E206484D6E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "232.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955047\">RuTracker Topic Page</a>"
     },
@@ -32960,6 +33059,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6893513\">RuTracker Topic Page</a>"
     },
     {
+      "title": "MMOS: MMO Simulator (v1.0.3) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:B317008D600C5BF8F47D9D59AC2B91DD480ED932&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-20T09:00:00Z",
+      "fileSize": "586.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6951167\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "MO: Astray (v1.3.2) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:0050E44484E29D97D587AD466AB832074D2CD350&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -32967,6 +33075,15 @@
       "uploadDate": "2026-11-21T09:00:00Z",
       "fileSize": "949.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5795859\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Moadra (v1.1.0) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:2B0FBECB9133C4EB0F02EA9D5035A685DCB8933F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-20T09:00:00Z",
+      "fileSize": "8.21 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6926372\">RuTracker Topic Page</a>"
     },
     {
       "title": "Modulus: Factory Automation (v1.1.0) [Portable]",
@@ -34553,15 +34670,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6107938\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Neat! (v1.41) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:9DA6E2F10D2B5A992248203D8A88EBE6079F2274&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-09-22T09:00:00Z",
-      "fileSize": "1011.9 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6912343\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "NebulArena (v1.05) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:8E0FB4F25455D50C417B6D34EA2A3604EFF9C8A1&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -35430,7 +35538,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E697C93577BE636718E286423BA95F70F075DBE7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "23.45 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6776836\">RuTracker Topic Page</a>"
     },
@@ -35538,7 +35646,7 @@
       "uris": [
         "magnet:?xt=urn:btih:1948B81435DD7DADC8F43C64D07809EE541C4051&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "140.91 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6812883\">RuTracker Topic Page</a>"
     },
@@ -35709,7 +35817,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A9EBAD0E65EC67CF8C5B79B3FC89E9C607679FA6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-07T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "797.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6937788\">RuTracker Topic Page</a>"
     },
@@ -36069,7 +36177,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A16767D9D4D6A1B658EB00DA87DCF047F5D7FF51&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-26T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "6.39 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6337847\">RuTracker Topic Page</a>"
     },
@@ -37748,15 +37856,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6523607\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Paradise Marsh (Build 9717085) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:0FEF3F4B58AFFFA56401E6D4764A3323EC3BED95&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2022-10-27T09:00:00Z",
-      "fileSize": "318.8 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6275775\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Paradise Pet Salon [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:F7A87966D8032CC65E489E5DE315A147FC716587&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -39174,7 +39273,7 @@
       "uris": [
         "magnet:?xt=urn:btih:77A25EECFAA9DCD313E00EDFD4F7E02A44A8F00A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-03-22T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "747.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6828262\">RuTracker Topic Page</a>"
     },
@@ -39876,7 +39975,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0D8270F180B286C01CE861BF03710D0F10D47306&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-07-31T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "988.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5796463\">RuTracker Topic Page</a>"
     },
@@ -40380,7 +40479,7 @@
       "uris": [
         "magnet:?xt=urn:btih:59594A3F10BF5C367FA57BF5EDEE32515BF18D8C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "2.37 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955766\">RuTracker Topic Page</a>"
     },
@@ -40754,6 +40853,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6913197\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Quadrillion Carrots (v3.1) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:25A304C90BF40CCA44C1A2FDE23828F2A7598792&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-15T09:00:00Z",
+      "fileSize": "2.83 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6947165\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Quadrium 2 [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:4E9C602F521E97BC58F3E0C427AC6AF24EABF98C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -40893,7 +41001,7 @@
       "uris": [
         "magnet:?xt=urn:btih:662B9C6968306B9C000A3D7A0F574399F277E1BE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "2.8 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6889262\">RuTracker Topic Page</a>"
     },
@@ -41352,7 +41460,7 @@
       "uris": [
         "magnet:?xt=urn:btih:0F057B0DA5681B307BE3BD2466DDD13ED8E9A71B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "48.12 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6390568\">RuTracker Topic Page</a>"
     },
@@ -43913,6 +44021,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4340806\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Sailwind (v1.0.2) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:DA19FA0CB6D8AB591AE70F14DBD6EE52DC41F55E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-12T09:00:00Z",
+      "fileSize": "4.66 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6948236\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Saints And Sinners Bowling [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:4A317DE4A5846EFE4B357CCA3BC75E10694E31F1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -44313,7 +44430,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E98919E2AF3D2D3824AFB603B571CEE543CA389C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-17T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "891.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6904223\">RuTracker Topic Page</a>"
     },
@@ -44907,7 +45024,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5E86F08EC611CA3E5D55527B644E3429D90F7292&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-07-27T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "3.72 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6047284\">RuTracker Topic Page</a>"
     },
@@ -44919,6 +45036,15 @@
       "uploadDate": "2017-11-05T09:00:00Z",
       "fileSize": "115.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=2249725\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Serious Sam Fusion (Build 792192) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:65F186A33D216B0910AB8D37C1264933FEC40948&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-19T09:00:00Z",
+      "fileSize": "10.93 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6127530\">RuTracker Topic Page</a>"
     },
     {
       "title": "Serious Sam: Shatterverse (v1.0.5.1855265) [Portable] (InsaneRamZes)",
@@ -46950,7 +47076,7 @@
       "uris": [
         "magnet:?xt=urn:btih:5A172EC4E41CF980E09B7B68F7A76889457C9FB8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "3 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6939446\">RuTracker Topic Page</a>"
     },
@@ -48944,13 +49070,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6112733\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Storyteller (v1.1.18) [Portable]",
+      "title": "Storyteller (v1.9.911) [Portable]",
       "uris": [
-        "magnet:?xt=urn:btih:CFA7F0407A7EAD4D1E27FC4AE4582F8862FB166E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BA711E6FA53DA3F496C4E4C2A0A9FF3AC89B1C79&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-16T09:00:00Z",
-      "fileSize": "1.27 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6425762\">RuTracker Topic Page</a>"
+      "uploadDate": "2026-12-04T09:00:00Z",
+      "fileSize": "2.49 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6942872\">RuTracker Topic Page</a>"
     },
     {
       "title": "Stowaway (v1.2.4) [Portable]",
@@ -49137,7 +49263,7 @@
       "uris": [
         "magnet:?xt=urn:btih:DC0278C7FDEF4D614D26B8D005876F5C2D538E4C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-14T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "17.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6837463\">RuTracker Topic Page</a>"
     },
@@ -49304,15 +49430,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6226906\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Subterrain: Mines of Titan (v1.39) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:E5FA26F7B65A6555BF84F2940349920745C68CA7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-06-12T09:00:00Z",
-      "fileSize": "408.2 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6223278\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "SubwaySim 2 (Build 20260507) [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:97D097791A0EA2C6EC77116830A2FDC6A99F0D26&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -49416,7 +49533,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E09688D841CB23D0AD01B774A65ADE8549543803&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-31T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "10.24 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6625115\">RuTracker Topic Page</a>"
     },
@@ -49941,6 +50058,15 @@
       "uploadDate": "2026-11-02T09:00:00Z",
       "fileSize": "16.23 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930521\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "SurrounDead (Build 19622939) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:D049C751673241370718436E4CE47FCE5B8CA5F7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-19T09:00:00Z",
+      "fileSize": "1.41 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6254659\">RuTracker Topic Page</a>"
     },
     {
       "title": "Survival Log (v1.1.22650) [Portable]",
@@ -51061,9 +51187,9 @@
     {
       "title": "Terminator: Resistance (Build 7881686) [Portable] (InsaneRamZes)",
       "uris": [
-        "magnet:?xt=urn:btih:0797B76210DBCA32E17A861E0593EE38B30597B8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=Terminator%3A%20Resistance%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%208%20/%20ENG%5D%20%282019%2C%20FPS%29%20%287881686%20%2B%202%20DLC%29%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:0797B76210DBCA32E17A861E0593EE38B30597B8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "25.95 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6148814\">RuTracker Topic Page</a>"
     },
@@ -51498,6 +51624,15 @@
       "uploadDate": "2026-03-16T09:00:00Z",
       "fileSize": "11.57 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6560726\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "The Backrooms : Threshold (v0.10.18) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:584E060FB820B299618BA3BB2D22347703E77982&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-22T09:00:00Z",
+      "fileSize": "11.37 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955615\">RuTracker Topic Page</a>"
     },
     {
       "title": "The Bathhouse (v1.12) [Portable]",
@@ -52692,7 +52827,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2EE35C7AE0451318508FB6B215C3397C30BC0E9F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-05T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "1.77 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6882497\">RuTracker Topic Page</a>"
     },
@@ -52971,7 +53106,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A488670652827346B108F78DE4AE579156DE2C6C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-14T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "78.73 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6343158\">RuTracker Topic Page</a>"
     },
@@ -53106,7 +53241,7 @@
       "uris": [
         "magnet:?xt=urn:btih:E79808F43955FC8D9429EB77B877302AB006EC8B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "3.36 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6884716\">RuTracker Topic Page</a>"
     },
@@ -53484,7 +53619,7 @@
       "uris": [
         "magnet:?xt=urn:btih:CCBD678992C41761B506F783415CFE8DA475689A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "97.99 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6762542\">RuTracker Topic Page</a>"
     },
@@ -53772,7 +53907,7 @@
       "uris": [
         "magnet:?xt=urn:btih:9018ADF8EC437FBECB792B5DB83772667F6423DD&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-20T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "813.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955056\">RuTracker Topic Page</a>"
     },
@@ -56166,7 +56301,7 @@
       "uris": [
         "magnet:?xt=urn:btih:20AD6FE96A7BAAF007E22634E77C433CD9062B60&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "72.71 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6915882\">RuTracker Topic Page</a>"
     },
@@ -56481,7 +56616,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F9A69992E58F52A343031AAF3B8E6D75CF900DA0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-16T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "16.69 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6147190\">RuTracker Topic Page</a>"
     },
@@ -57111,7 +57246,7 @@
       "uris": [
         "magnet:?xt=urn:btih:55FFAC6DC17DF396E7D53B4734ECBF72643E1EA8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "17.1 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6868284\">RuTracker Topic Page</a>"
     },
@@ -57615,7 +57750,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6F2CBBCC9368E838537C05C184D8C5D81F970D70&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "4.24 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6906168\">RuTracker Topic Page</a>"
     },
@@ -57642,7 +57777,7 @@
       "uris": [
         "magnet:?xt=urn:btih:4513CEC7BB5F2777395937CC95257A53D5DAF407&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "44.72 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6922357\">RuTracker Topic Page</a>"
     },
@@ -58056,7 +58191,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6A06FB80A463A767A1EE6729B43AE749C085FEC2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-01T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "201.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945802\">RuTracker Topic Page</a>"
     },
@@ -58659,7 +58794,7 @@
       "uris": [
         "magnet:?xt=urn:btih:80DDF274CB58E209ACB0E5608D1448D966A31C7E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-31T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "163.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6805294\">RuTracker Topic Page</a>"
     },
@@ -58839,7 +58974,7 @@
       "uris": [
         "magnet:?xt=urn:btih:21816B7F8C54E75243FF1141689CA6DD98F40731&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "107.77 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6955837\">RuTracker Topic Page</a>"
     },
@@ -58938,7 +59073,7 @@
       "uris": [
         "magnet:?xt=urn:btih:94804839C5077316ED78D8E301449A27CD32269C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-21T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "128.05 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6945421\">RuTracker Topic Page</a>"
     },
@@ -59136,7 +59271,7 @@
       "uris": [
         "magnet:?xt=urn:btih:71C7E8AFED26FBBB800940F0374FD33F9BD5E453&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-20T09:00:00Z",
+      "uploadDate": "2026-12-22T09:00:00Z",
       "fileSize": "34.79 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6144542\">RuTracker Topic Page</a>"
     },
@@ -59298,7 +59433,7 @@
       "uris": [
         "magnet:?xt=urn:btih:495F521D3F4A4114F621D1B19E4C5AB246B527D6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-08T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "2.13 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6913569\">RuTracker Topic Page</a>"
     },
@@ -60095,6 +60230,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6809935\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Wish Upon A Llama (Build 27328402) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:CC98B53992FD4BB2E892E9343EBB6F49D253148A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-19T09:00:00Z",
+      "fileSize": "88.5 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6954745\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Witch Cabin Cleanup [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:2D56C17206F6A893285E20A22F01CC2D692B55A3&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -60846,7 +60990,7 @@
       "uris": [
         "magnet:?xt=urn:btih:8058F882860B4F8730A22FA0B207EDA2170EC5A1&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-28T09:00:00Z",
+      "uploadDate": "2026-12-23T09:00:00Z",
       "fileSize": "40.42 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6736075\">RuTracker Topic Page</a>"
     },
@@ -61337,6 +61481,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5716619\">RuTracker Topic Page</a>"
     },
     {
+      "title": "ZED ZONE (v1.1.1) [Portable]",
+      "uris": [
+        "magnet:?xt=urn:btih:CD3D78C31008C9CAEA34A72598F1879726CF1A48&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-21T09:00:00Z",
+      "fileSize": "503.2 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6918199\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Zeebarf Games [Portable]",
       "uris": [
         "magnet:?xt=urn:btih:0DCCF2356168DB27C62776F5B41EA3867B93E810&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -61452,15 +61605,6 @@
       "uploadDate": "2026-09-12T09:00:00Z",
       "fileSize": "306 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6285157\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Zero Stress King: Idle Defense (v2.0) [Portable]",
-      "uris": [
-        "magnet:?xt=urn:btih:73510898AF9039563184FAFE9CB0F186DE6AAA4B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-09-24T09:00:00Z",
-      "fileSize": "34.1 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6839222\">RuTracker Topic Page</a>"
     },
     {
       "title": "ZeroRanger (Build 9619204) [Portable]",
