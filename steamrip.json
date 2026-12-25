@@ -2,6 +2,23 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Abyssal Lapidary (Build 27480323, Build 27375866) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/hg4iwb9qfesr"
+      ],
+      "uploadDate": "2026-12-24T14:35:00Z",
+      "fileSize": "4.8 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/abyssal-lapidary-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/abyssal-lapidary-free-download",
+        "base": "Abyssal Lapidary",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "The Forever Winter (Build 27212049) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/WGdukY25",
@@ -1037,24 +1054,6 @@
       "debug": {
         "page": "https://steamrip.com/never-sort-by-color-free-download",
         "base": "Never Sort By Color",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Abyssal Lapidary (Build 27480323, Build 27375866) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/6ppu6h7bkbxl",
-        "https://gofile.io/d/px7jxZK2"
-      ],
-      "uploadDate": "2026-12-20T12:16:54Z",
-      "fileSize": "4.9 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/abyssal-lapidary-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/abyssal-lapidary-free-download",
-        "base": "Abyssal Lapidary",
         "kind": "main",
         "section": null,
         "notes": [],
