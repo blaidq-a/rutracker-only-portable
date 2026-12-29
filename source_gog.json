@@ -2,15 +2,6 @@
   "name": "GOG Installers",
   "downloads": [
     {
-      "title": "#DRIVE Rally (v1.5.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:FCEE955FA8ADCA05D97F28F3D40BE27F6E5746A4&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-05T09:00:00Z",
-      "fileSize": "1.14 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6598431\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "1000xRESIST (v1.16488) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:262256287B48A70F102ED66C1BA73941A70135B7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -168,7 +159,7 @@
       "uris": [
         "magnet:?xt=urn:btih:044E4B131BC00BC6596D4B10354E191B06B91C94&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-26T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "3.68 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6261443\">RuTracker Topic Page</a>"
     },
@@ -1203,18 +1194,9 @@
       "uris": [
         "magnet:?xt=urn:btih:28538BC15E1F2DBBAFBBC0FD2DEAA749F5AB3109&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-13T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "5.62 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6951454\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "AMANATSU ~Perfect Edition~ (v1.0.2) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:0A4A40326F4DD5A8978DD94CE0391DCD24F4C6C5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-02-25T09:00:00Z",
-      "fileSize": "3.88 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6529274\">RuTracker Topic Page</a>"
     },
     {
       "title": "Amanita Design: Samorost 1, 2, 3 (v1.12) [Installer] (GOG)",
@@ -2756,15 +2738,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6582858\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Below the Stone (v0.9.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:293CDB18102C24B8B9D946671EE2A285A02BEBE9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2024-05-01T09:00:00Z",
-      "fileSize": "246.5 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6521503\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Ben There, Dan That! + Time Gentlemen, Please! + Devil's Kiss + Lair of the Clockwork God (v1.0) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:9E27A9AFA461F9ED5C1A9ED47B8ADF41FD99E24E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -3174,7 +3147,7 @@
       "uris": [
         "magnet:?xt=urn:btih:84CD287378085DC9D65E85CC0BE97BBDF3F86573&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2022-11-21T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "15.48 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6259004\">RuTracker Topic Page</a>"
     },
@@ -3687,7 +3660,7 @@
       "uris": [
         "magnet:?xt=urn:btih:16133224B57A500E3EBA53151E37552F04FDC68D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-16T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "32.87 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6227166\">RuTracker Topic Page</a>"
     },
@@ -4052,6 +4025,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5509315\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Caromble! (v1.0.6) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:B6DB7F0D61F785C8D0BA445DF5EFE4BFE167409C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-08-28T09:00:00Z",
+      "fileSize": "403.3 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6900997\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "CARRION (v1.0.5) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:619D76F68D1096EFF8AD355DC3A02BCB7CD1B7E2&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -4340,15 +4322,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6217254\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Chicken Police - Paint it RED! (v438.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:73FF8C34D900D1625B4DBED5DF16047446491781&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2025-10-16T09:00:00Z",
-      "fileSize": "3.88 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5965101\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Chihiro Himukai Always Walks Away (v1.0.1) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:E02363E25735FB9751E55CBE82AF5CC2F62EECD4&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -4484,6 +4457,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5598580\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Citadel Remonstered (v1.0.8) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:B50BB08DC99F871C5E49E2664ED1C1BD586FEFF3&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-05-04T09:00:00Z",
+      "fileSize": "220 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6853417\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Citadelum (v2.0.3.5) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:BAB2D590D33ADFB2890CE1F1C4F76B8BC5F7796E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -4509,15 +4491,6 @@
       "uploadDate": "2023-07-12T09:00:00Z",
       "fileSize": "1.12 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6383215\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "City Game Studio: Your Game Dev Adventure Begins (v1.28.0) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:85E9295F4FC1FDD38EA49DC91B7266ABE414E821&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-23T09:00:00Z",
-      "fileSize": "555.2 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6102454\">RuTracker Topic Page</a>"
     },
     {
       "title": "City of Beats [Installer] (GOG)",
@@ -4826,15 +4799,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5584181\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Concordia: Digital Edition (v1.3.8.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:FD63F91E8B476568F1B1017F8DDD03D62075EA83&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-11-28T09:00:00Z",
-      "fileSize": "426.9 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6155482\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Conflict Desert Storm™ (v1.0.0.1) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:3D1DC52EA32A7C44B71D4B3B2938D1048C569C96&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -4977,15 +4941,6 @@
       "uploadDate": "2023-10-07T09:00:00Z",
       "fileSize": "4.29 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5452891\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "COP BASTARD (v1.00) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:0EB2635AB7D0A93B2E92EB930DA1858BD61C7850&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-04T09:00:00Z",
-      "fileSize": "2.38 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6930225\">RuTracker Topic Page</a>"
     },
     {
       "title": "Cornerstone: The Song of Tyrim (v3.1.7) [Installer] (GOG)",
@@ -5303,13 +5258,13 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5315504\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Crying Suns (v3.0.1) [Installer] (GOG)",
+      "title": "Crying Suns (v2.0.0) [Installer] (GOG)",
       "uris": [
-        "magnet:?xt=urn:btih:5165889FD750E2EDB591E59CCDAA1814DAF4C0DD&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:BDE1AC533291D093BD59507439FF310C1281F7E6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-08-03T09:00:00Z",
-      "fileSize": "1.24 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6368715\">RuTracker Topic Page</a>"
+      "uploadDate": "2021-12-17T09:00:00Z",
+      "fileSize": "810.5 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5779985\">RuTracker Topic Page</a>"
     },
     {
       "title": "Cryogear (v1.2.0.1) [Installer] (GOG)",
@@ -5364,15 +5319,6 @@
       "uploadDate": "2026-12-26T09:00:00Z",
       "fileSize": "12.36 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5302885\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Ctrl Alt Ego (v1.5.8) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:7A021380EC5DA80EC72544755F26F14C2C7FD12D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-04-15T09:00:00Z",
-      "fileSize": "6.68 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6371292\">RuTracker Topic Page</a>"
     },
     {
       "title": "Cube Escape Collection (v1.0) [Installer] (GOG)",
@@ -6210,15 +6156,6 @@
       "uploadDate": "2025-07-09T09:00:00Z",
       "fileSize": "2.51 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5377618\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Delta V: Rings of Saturn (v1.90.12) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:D55E6DEBA75D98BC569E97CF9FE5D70EB3D6ABAE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-15T09:00:00Z",
-      "fileSize": "1.57 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6234556\">RuTracker Topic Page</a>"
     },
     {
       "title": "Democracy 4 (v1.67) [Installer] (GOG)",
@@ -7836,7 +7773,7 @@
       "uris": [
         "magnet:?xt=urn:btih:D782F8D0E837E3FBD2CA026C13BD84A79982CEE2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-26T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "3.28 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6683675\">RuTracker Topic Page</a>"
     },
@@ -7875,15 +7812,6 @@
       "uploadDate": "2026-12-06T09:00:00Z",
       "fileSize": "653.1 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6946437\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Emperor of the Fading Suns Enhanced (v1.5.2) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:6FDF3315255042F6B72276A479904F4420D67A3A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-08-17T09:00:00Z",
-      "fileSize": "1.18 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6518139\">RuTracker Topic Page</a>"
     },
     {
       "title": "Empire Earth: Gold Edition [Installer] (GOG)",
@@ -8408,15 +8336,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5302215\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Fabled Lands (v3.0.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:75D0D8B2194C3A81C78E1C2BFAD924404094EE1D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-25T09:00:00Z",
-      "fileSize": "838.6 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6229822\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Faces of War [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:DAB336B1FA16511098A482C07A58C343B4560F14&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -8541,15 +8460,6 @@
       "uploadDate": "2026-08-20T09:00:00Z",
       "fileSize": "3.49 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5606435\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "False Myth [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:00C57AEDDA1E274060AF4424A256E5AEAC6F789E&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2023-02-18T09:00:00Z",
-      "fileSize": "587.4 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6324652\">RuTracker Topic Page</a>"
     },
     {
       "title": "False Skies (v1.12) [Installer] (GOG)",
@@ -9654,7 +9564,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3525FE1D3432059FC326B116E616F97788B36CCC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-14T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "1 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5841140\">RuTracker Topic Page</a>"
     },
@@ -9747,15 +9657,6 @@
       "uploadDate": "2025-01-15T09:00:00Z",
       "fileSize": "92.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5034046\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Gex Trilogy: Gex, Enter the Gecko, Deep Cover Gecko (v1.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:ABEDD68B556B779A4AEA5E2DC2B60071F20D5B9A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-10-25T09:00:00Z",
-      "fileSize": "2.83 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6710445\">RuTracker Topic Page</a>"
     },
     {
       "title": "Ghost Master® (Build 20171020) [Installer] (GOG)",
@@ -10131,7 +10032,7 @@
       "uris": [
         "magnet:?xt=urn:btih:7B5CAEFF60FDF875D0093FF183828BAA5E176F55&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-23T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "16.39 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6177353\">RuTracker Topic Page</a>"
     },
@@ -10464,7 +10365,7 @@
       "uris": [
         "magnet:?xt=urn:btih:07E7FE1FF798CB05871B9EDB66E95DC054EB1802&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-28T09:00:00Z",
+      "uploadDate": "2026-05-02T09:00:00Z",
       "fileSize": "5.85 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6391312\">RuTracker Topic Page</a>"
     },
@@ -10944,6 +10845,15 @@
       "uploadDate": "2023-06-05T09:00:00Z",
       "fileSize": "37.76 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5032414\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Heretic + Hexen [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:3902A902C0ED8A892DBD3649838223BEF231BB4C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-27T09:00:00Z",
+      "fileSize": "1.08 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5059593\">RuTracker Topic Page</a>"
     },
     {
       "title": "Heretic: Shadow of the Serpent Riders, Hexen: Beyond Heretic, HeXen: Deathkings of the Dark Citadel, HeXen II (v1.1) [Installer] (GOG)",
@@ -12890,12 +12800,12 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6104093\">RuTracker Topic Page</a>"
     },
     {
-      "title": "KKND: Krush, Kill 'N' Destroy Xtreme + KKND2: Krush Kill 'N Destroy 2: Krossfire [Installer] (GOG)",
+      "title": "KKND: Krush, Kill 'N' Destroy Xtreme + KKND2: Krush Kill 'N Destroy 2: Krossfire (v2.1.4) [Installer] (GOG)",
       "uris": [
-        "magnet:?xt=urn:btih:349193F128D9ABD706678041190DA17B52B98F4B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+        "magnet:?xt=urn:btih:E9EB1494648071F885DCB5548C635A835BA0BC91&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-09-19T09:00:00Z",
-      "fileSize": "1.52 GB",
+      "uploadDate": "2026-12-28T09:00:00Z",
+      "fileSize": "4.01 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5132795\">RuTracker Topic Page</a>"
     },
     {
@@ -13113,15 +13023,6 @@
       "uploadDate": "2026-12-05T09:00:00Z",
       "fileSize": "686.8 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5641551\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "La-Mulana + La-Mulana 2 (v1.6.6.1) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:C4FC6672158D3019805B91D050582F3ED79EBF78&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-08-18T09:00:00Z",
-      "fileSize": "1.54 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6259792\">RuTracker Topic Page</a>"
     },
     {
       "title": "Lacuna – A Sci-Fi Noir Adventure (v1.4.0) [Installer] (GOG)",
@@ -14181,7 +14082,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F1EFD781BFE46B663B417560BF911E9FEE673B7F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-22T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "15.12 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5542194\">RuTracker Topic Page</a>"
     },
@@ -14199,7 +14100,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C84E21FCEF51F5DDFFA7BDAFFB14711EB8ABA5FB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-16T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "121.19 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6250122\">RuTracker Topic Page</a>"
     },
@@ -14663,6 +14564,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5734774\">RuTracker Topic Page</a>"
     },
     {
+      "title": "Maximum Action (v0.95) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:BC3240A1E0A0BB202BBE822F6D5559D9E82DD146&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-27T09:00:00Z",
+      "fileSize": "1.45 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5956912\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "Mayhem in Single Valley (v4.0.8) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:FB38F5D95A26A803CD9B4D871CBE7D58FDD20451&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -14796,6 +14706,15 @@
       "uploadDate": "2026-11-21T09:00:00Z",
       "fileSize": "1.85 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6855516\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Memoranda (v1.1) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:512DFD7BCE9D0DC05025FC7BEA78B5ADAB143ED7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2021-04-22T09:00:00Z",
+      "fileSize": "757.8 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5347185\">RuTracker Topic Page</a>"
     },
     {
       "title": "Men of Valor (v1.3) [Installer] (GOG)",
@@ -15495,7 +15414,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3F1C5E5C431AEFFD9D2353970114501F6BAF7953&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-11T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "224.9 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4938520\">RuTracker Topic Page</a>"
     },
@@ -16364,15 +16283,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6380406\">RuTracker Topic Page</a>"
     },
     {
-      "title": "NORCO (v1.5.0) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:DA2FF660778F1D057B937A741CBA9BB54C374A9E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2025-02-28T09:00:00Z",
-      "fileSize": "2.38 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6223314\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Noreya: The Gold Project (v1.3.39) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:0B2A798B79857BDBB20C7B3AEA72525E6544F684&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -16620,7 +16530,7 @@
       "uris": [
         "magnet:?xt=urn:btih:3A8195D223AA5C78C25A82D335D3E1D8055D030E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2025-11-10T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "4.1 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4949177\">RuTracker Topic Page</a>"
     },
@@ -17322,7 +17232,7 @@
       "uris": [
         "magnet:?xt=urn:btih:74E2241BBAE1802507178EC71F83F3B7A69526D6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-04T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "883.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5248881\">RuTracker Topic Page</a>"
     },
@@ -17619,7 +17529,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C2BC29B023A3805AB9A02C4CB6D4207F6FD68ADA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-27T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "24.35 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5559160\">RuTracker Topic Page</a>"
     },
@@ -17649,15 +17559,6 @@
       "uploadDate": "2025-11-16T09:00:00Z",
       "fileSize": "461.2 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6581260\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Pine (v13) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:31DFB13C86C8B8D6E563A14031151C953C189E11&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2024-05-11T09:00:00Z",
-      "fileSize": "2.19 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5789714\">RuTracker Topic Page</a>"
     },
     {
       "title": "Pinstripe (v2.1.0) [Installer] (GOG)",
@@ -18006,7 +17907,7 @@
       "uris": [
         "magnet:?xt=urn:btih:98BF9C179747E20987FB701AF8422CF0CB134D3C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-19T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "46.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5011799\">RuTracker Topic Page</a>"
     },
@@ -18702,6 +18603,15 @@
       "uploadDate": "2021-12-03T09:00:00Z",
       "fileSize": "553.7 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=3972645\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Reality Break (v1.1.1.1) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:163E346F6E7419521853E496A3EFEE4C24549DA5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-11-13T09:00:00Z",
+      "fileSize": "2.31 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6644786\">RuTracker Topic Page</a>"
     },
     {
       "title": "Realms of Arkania [Installer] (GOG)",
@@ -19401,7 +19311,7 @@
       "uris": [
         "magnet:?xt=urn:btih:23016B6D8AF3C8792A359A7AD4854E6B765BD5D8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-26T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "663 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6514749\">RuTracker Topic Page</a>"
     },
@@ -19914,7 +19824,7 @@
       "uris": [
         "magnet:?xt=urn:btih:C8ED393A4365A1CD3C9C81E77EAD6713884CE75C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-10-11T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "8.59 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5401429\">RuTracker Topic Page</a>"
     },
@@ -20007,6 +19917,15 @@
       "uploadDate": "2026-06-27T09:00:00Z",
       "fileSize": "17.93 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6442620\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Sandwalkers (v2.2.7) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:9B9563B7032A8F4A23FF2474CE8855DF1EAB53D4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-09-28T09:00:00Z",
+      "fileSize": "783.4 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6675284\">RuTracker Topic Page</a>"
     },
     {
       "title": "Sang-Froid - Tales of Werewolves (v1.13) [Installer] (GOG)",
@@ -22479,7 +22398,7 @@
       "uris": [
         "magnet:?xt=urn:btih:F717E99700E5D455AB9C558353594FA877D27307&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-23T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "10.31 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6226800\">RuTracker Topic Page</a>"
     },
@@ -23109,7 +23028,7 @@
       "uris": [
         "magnet:?xt=urn:btih:2A0176F211B0E3C735EFD54D2B52A041C7589F24&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-11-03T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "695 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4942987\">RuTracker Topic Page</a>"
     },
@@ -24959,6 +24878,15 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5805099\">RuTracker Topic Page</a>"
     },
     {
+      "title": "The Legend of Crystal Valley (v1.6.0.3) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:B45BB8EEC62C056664F9C68D974508A0F528B7A6&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2026-12-27T09:00:00Z",
+      "fileSize": "838.1 MB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6538282\">RuTracker Topic Page</a>"
+    },
+    {
       "title": "The Legend of Heroes: Trails from Zero (v1.5.7) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:98D8E5A2E3783A17478786EF3DF824EA14842F9E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
@@ -25980,7 +25908,7 @@
       "uris": [
         "magnet:?xt=urn:btih:BEB4104D4AA47A8A25E0C7F8F3DA6840AC0D2301&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-26T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "85.23 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5791121\">RuTracker Topic Page</a>"
     },
@@ -26043,7 +25971,7 @@
       "uris": [
         "magnet:?xt=urn:btih:ABD39E590DA23A757A0A4856F112B70818BBF52B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-16T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "2.74 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5774744\">RuTracker Topic Page</a>"
     },
@@ -27591,7 +27519,7 @@
       "uris": [
         "magnet:?xt=urn:btih:91A168090ACCABE6041AC707A291287FFD814D20&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-19T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "5.39 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5215141\">RuTracker Topic Page</a>"
     },
@@ -27702,15 +27630,6 @@
       "uploadDate": "2025-06-15T09:00:00Z",
       "fileSize": "523.3 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6460969\">RuTracker Topic Page</a>"
-    },
-    {
-      "title": "Venom - Codename: Outbreak [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:937AB2FCB004D506797D2A2E0052146D41D5DF29&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-06-12T09:00:00Z",
-      "fileSize": "1019.7 MB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5044652\">RuTracker Topic Page</a>"
     },
     {
       "title": "Vernal Edge (v1.5.1) [Installer] (GOG)",
@@ -28118,15 +28037,6 @@
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5920594\">RuTracker Topic Page</a>"
     },
     {
-      "title": "Warhammer 40,000: Gladius - Relics of War (v1.19.01) [Installer] (GOG)",
-      "uris": [
-        "magnet:?xt=urn:btih:0FAE5221C9E8441B0476134AD63615C1303083CF&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
-      ],
-      "uploadDate": "2026-12-15T09:00:00Z",
-      "fileSize": "5.95 GB",
-      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5586584\">RuTracker Topic Page</a>"
-    },
-    {
       "title": "Warhammer 40,000: Mechanicus (v1.4.10.0) [Installer] (GOG)",
       "uris": [
         "magnet:?xt=urn:btih:51BAB8A166C60E5125D2A4484AF7060D45F03DB4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
@@ -28158,7 +28068,7 @@
       "uris": [
         "magnet:?xt=urn:btih:6EDA237D19D71C311B2A9F5B998F043F7C043F75&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-01-05T09:00:00Z",
+      "uploadDate": "2026-12-28T09:00:00Z",
       "fileSize": "13.06 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6238123\">RuTracker Topic Page</a>"
     },
@@ -28530,6 +28440,15 @@
       "uploadDate": "2018-07-25T09:00:00Z",
       "fileSize": "82.4 MB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=4759935\">RuTracker Topic Page</a>"
+    },
+    {
+      "title": "Where the Water Tastes Like Wine (v1.4.2) [Installer] (GOG)",
+      "uris": [
+        "magnet:?xt=urn:btih:6C136B90864262736C7F7BE4DED7930AD26CF9D7&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2024-03-01T09:00:00Z",
+      "fileSize": "6.28 GB",
+      "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=5527572\">RuTracker Topic Page</a>"
     },
     {
       "title": "Whispers of a Machine Blue Edition (v1.0.6) [Installer] (GOG)",
@@ -29130,7 +29049,7 @@
       "uris": [
         "magnet:?xt=urn:btih:A3993755592B014CD90872DAFA6057B7D0357ABB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
-      "uploadDate": "2026-12-23T09:00:00Z",
+      "uploadDate": "2026-12-27T09:00:00Z",
       "fileSize": "228.75 GB",
       "descriptionHtml": "<a href=\"https://rutracker.org/forum/viewtopic.php?t=6393351\">RuTracker Topic Page</a>"
     },
