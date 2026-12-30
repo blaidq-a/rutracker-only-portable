@@ -2,6 +2,323 @@
   "name": "SteamRIP",
   "downloads": [
     {
+      "title": "Tiny Rogues (Build 20241007) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/imc7y5slmury"
+      ],
+      "uploadDate": "2026-12-29T20:15:24Z",
+      "fileSize": "465 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/tiny-rogues-free-download-t1\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/tiny-rogues-free-download-t1",
+        "base": "Tiny Rogues",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "How to Hunt (Build 27135476) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/dplgmpr51wv4"
+      ],
+      "uploadDate": "2026-12-29T20:11:57Z",
+      "fileSize": "236.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/how-to-hunt-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/how-to-hunt-free-download",
+        "base": "How to Hunt",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Mayday Airways (Build 27206478) (Note: Run unsteam_loader64.exe) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/9mzt9f5pmxzt"
+      ],
+      "uploadDate": "2026-12-29T19:58:11Z",
+      "fileSize": "194.3 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/mayday-airways-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/mayday-airways-free-download",
+        "base": "Mayday Airways",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "Note: Run unsteam_loader64.exe"
+        ],
+        "containers": []
+      }
+    },
+    {
+      "title": "Driving Is Hard (Build 18025178) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/sign210mbij3"
+      ],
+      "uploadDate": "2026-12-29T19:37:15Z",
+      "fileSize": "1.4 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/driving-is-hard-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/driving-is-hard-free-download",
+        "base": "Driving Is Hard",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Grape Stomper (Build 27737394) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/z64ek8ml94zs"
+      ],
+      "uploadDate": "2026-12-29T18:23:22Z",
+      "fileSize": "446.3 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/grape-stomper-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/grape-stomper-free-download",
+        "base": "Grape Stomper",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Aviassembly (Build 27480188) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/6y8i4vtn9b8d"
+      ],
+      "uploadDate": "2026-12-29T18:14:02Z",
+      "fileSize": "147.9 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/aviassembly-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/aviassembly-free-download",
+        "base": "Aviassembly",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Tower Factory (Build 27453185) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/twp9eob3pkdh"
+      ],
+      "uploadDate": "2026-12-29T17:51:30Z",
+      "fileSize": "251 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/tower-factory-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/tower-factory-free-download",
+        "base": "Tower Factory",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Warhammer 40,000: Boltgun (v1.22.68871.33, Build 14893097) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/3f1SFoOi",
+        "https://bzzhr.to/zsbez1igr8ig"
+      ],
+      "uploadDate": "2026-12-29T17:18:01Z",
+      "fileSize": "5.99 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/warhammer-40000-boltgun-free-download-y1\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/warhammer-40000-boltgun-free-download-y1",
+        "base": "Warhammer 40,000: Boltgun",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Bendy and the Ink Machine (v2.1.1, Build 26299341) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/674b2f38b89e7825",
+        "https://bzzhr.to/xpejalhuppf2"
+      ],
+      "uploadDate": "2026-12-29T16:31:10Z",
+      "fileSize": "1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/bendy-and-the-ink-machine-complete-edition-free-download-1w\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/bendy-and-the-ink-machine-complete-edition-free-download-1w",
+        "base": "Bendy and the Ink Machine",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Resident Evil Requiem (Build 27285300) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/4i0xom656d5t"
+      ],
+      "uploadDate": "2026-12-29T14:48:18Z",
+      "fileSize": "78.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/resident-evil-requiem-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/resident-evil-requiem-free-download",
+        "base": "Resident Evil Requiem",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "STAR WARS™ Battlefront™ II (v1.1.8.16426, Build 27129374) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/43mz70ohx1a2"
+      ],
+      "uploadDate": "2026-12-29T14:41:45Z",
+      "fileSize": "86.1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/star-wars-battlefront-ii-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/star-wars-battlefront-ii-free-download",
+        "base": "STAR WARS™ Battlefront™ II",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Watch_Dogs® 2 (v1.017.189.2.1088394) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/bvgdrq0bi2hz",
+        "https://gofile.io/d/xvyHEa0q"
+      ],
+      "uploadDate": "2026-12-29T14:14:52Z",
+      "fileSize": "30.1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/watch-dogs-2-free-download-p5\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/watch-dogs-2-free-download-p5",
+        "base": "Watch_Dogs® 2",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "MISERY (Build 27681139) (SteamRIP)",
+      "uris": [
+        "https://megadb.net/32c510f3fb77c954"
+      ],
+      "uploadDate": "2026-12-29T14:04:20Z",
+      "fileSize": "3.9 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/misery-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/misery-free-download",
+        "base": "MISERY",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "CarX Street (v1.17.0, Build 27730444) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/bl0g8YEe",
+        "https://bzzhr.to/vyf7s9lw4yiz"
+      ],
+      "uploadDate": "2026-12-29T13:57:10Z",
+      "fileSize": "17.1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/carx-street-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/carx-street-free-download",
+        "base": "CarX Street",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "DataCenter Tycoon (Build 27671594) (Note: Run the game with AITycoon\\Binaries\\Win64\\unsteam_loader64.exe) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/seylvv65aceu"
+      ],
+      "uploadDate": "2026-12-29T13:26:07Z",
+      "fileSize": "508.1 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/datacenter-tycoon-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/datacenter-tycoon-free-download",
+        "base": "DataCenter Tycoon",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "Note: Run the game with AITycoon\\Binaries\\Win64\\unsteam_loader64.exe"
+        ],
+        "containers": []
+      }
+    },
+    {
+      "title": "Schedule I (v0.4.9f5, Build 27661134) (SteamRIP)",
+      "uris": [
+        "https://gofile.io/d/DiBV6kgJ",
+        "https://bzzhr.to/7xjakekexjee"
+      ],
+      "uploadDate": "2026-12-29T11:46:38Z",
+      "fileSize": "2.25 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/schedule-i-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/schedule-i-free-download",
+        "base": "Schedule I",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
+      "title": "Dirt Town (Build 27535554) (Note: Run the game with unsteam_loader64.exe) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/d2nywk5qme1d"
+      ],
+      "uploadDate": "2026-12-29T11:26:20Z",
+      "fileSize": "345.7 MB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/dirt-town-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/dirt-town-free-download",
+        "base": "Dirt Town",
+        "kind": "main",
+        "section": null,
+        "notes": [
+          "Note: Run the game with unsteam_loader64.exe"
+        ],
+        "containers": []
+      }
+    },
+    {
+      "title": "Defilade (Build 27745943) (SteamRIP)",
+      "uris": [
+        "https://bzzhr.to/52jul6tb910a"
+      ],
+      "uploadDate": "2026-12-29T11:11:02Z",
+      "fileSize": "7.1 GB",
+      "descriptionHtml": "<a href=\"https://steamrip.com/defilade-free-download\">Website with instructions for launching the game</a>",
+      "debug": {
+        "page": "https://steamrip.com/defilade-free-download",
+        "base": "Defilade",
+        "kind": "main",
+        "section": null,
+        "notes": [],
+        "containers": []
+      }
+    },
+    {
       "title": "Muri: Wildwoods (Build 27571684) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/a8vtbc8leoyk"
@@ -63,23 +380,6 @@
       "debug": {
         "page": "https://steamrip.com/wish-upon-a-llama-free-download",
         "base": "Wish Upon A Llama",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Dirt Town (Build 27535554, Build 27140130) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/d2nywk5qme1d"
-      ],
-      "uploadDate": "2026-12-28T21:49:04Z",
-      "fileSize": "345.7 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/dirt-town-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/dirt-town-free-download",
-        "base": "Dirt Town",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -456,23 +756,6 @@
       }
     },
     {
-      "title": "Defilade (Build 27690032) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/wzpb0jgtr8vl"
-      ],
-      "uploadDate": "2026-12-27T17:09:41Z",
-      "fileSize": "6.5 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/defilade-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/defilade-free-download",
-        "base": "Defilade",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Playrooms (Build 27572704) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/nXKsOK0Q",
@@ -840,23 +1123,6 @@
       }
     },
     {
-      "title": "Schedule I (v0.4.8f10, Build 27464112) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/vrj6eytfxcm6"
-      ],
-      "uploadDate": "2026-12-25T12:47:13Z",
-      "fileSize": "2.03 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/schedule-i-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/schedule-i-free-download",
-        "base": "Schedule I",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Standard Procedures (Build 27664263) (SteamRIP)",
       "uris": [
         "https://bzzhr.to/ulpv5i5m4ruj"
@@ -1024,23 +1290,6 @@
       "debug": {
         "page": "https://steamrip.com/mad-father-free-download",
         "base": "Mad Father",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Mayday Airways (Build 27206478) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/33nkc88u87wr"
-      ],
-      "uploadDate": "2026-12-23T16:27:29Z",
-      "fileSize": "194.9 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/mayday-airways-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/mayday-airways-free-download",
-        "base": "Mayday Airways",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -2143,25 +2392,6 @@
         "kind": "main",
         "section": null,
         "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "DataCenter Tycoon (Build 27475435) (Note: Run ‘AITycoon\\Binaries\\Win64\\unsteam_loader64.exe’) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/1sdr5uh46noj"
-      ],
-      "uploadDate": "2026-12-18T17:38:27Z",
-      "fileSize": "507.9 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/datacenter-tycoon-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/datacenter-tycoon-free-download",
-        "base": "DataCenter Tycoon",
-        "kind": "main",
-        "section": null,
-        "notes": [
-          "Note: Run ‘AITycoon\\Binaries\\Win64\\unsteam_loader64.exe’"
-        ],
         "containers": []
       }
     },
@@ -6351,23 +6581,6 @@
       "debug": {
         "page": "https://steamrip.com/marvel-cosmic-invasion-free-download",
         "base": "MARVEL Cosmic Invasion",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Aviassembly (Build 26619158) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/68e46cd63392aaae"
-      ],
-      "uploadDate": "2026-11-15T02:45:42Z",
-      "fileSize": "141 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/aviassembly-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/aviassembly-free-download",
-        "base": "Aviassembly",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -12854,26 +13067,6 @@
       }
     },
     {
-      "title": "Watch_Dogs® 2 (v1.17) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/2u96bsppi26y",
-        "https://gofile.io/d/wW77bP",
-        "https://1fichier.com/?arm13osqcbfgqqfm93d2",
-        "https://megadb.net/y65vvlcvq7q0"
-      ],
-      "uploadDate": "2026-10-10T00:53:09Z",
-      "fileSize": "44 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/watch-dogs-2-free-download-p5\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/watch-dogs-2-free-download-p5",
-        "base": "Watch_Dogs® 2",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "HOT WHEELS UNLEASHED™ (SteamRIP)",
       "uris": [
         "https://bzzhr.to/eiktrmbx5rqd"
@@ -17626,23 +17819,6 @@
       "debug": {
         "page": "https://steamrip.com/tavern-manager-simulator-free-download",
         "base": "Tavern Manager Simulator 🍻",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "CarX Street (v1.15.1, Build 25189228) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/b8v26og5i61l"
-      ],
-      "uploadDate": "2026-09-27T16:35:24Z",
-      "fileSize": "16.8 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/carx-street-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/carx-street-free-download",
-        "base": "CarX Street",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -25131,23 +25307,6 @@
       }
     },
     {
-      "title": "Bendy and the Ink Machine (v2.1.0 Complete Edition, Build 23764460) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/bdeb645c155b063f"
-      ],
-      "uploadDate": "2026-08-28T17:13:03Z",
-      "fileSize": "1.29 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/bendy-and-the-ink-machine-complete-edition-free-download-1w\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/bendy-and-the-ink-machine-complete-edition-free-download-1w",
-        "base": "Bendy and the Ink Machine",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "PBA Pro Bowling 2026 (Build 24127279) (SteamRIP)",
       "uris": [
         "https://gofile.io/d/s7ww83xX",
@@ -28880,25 +29039,6 @@
       "debug": {
         "page": "https://steamrip.com/dialtown-phone-dating-sim-free-download",
         "base": "Dialtown: Phone Dating Sim",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Resident Evil Requiem (Build 22277314) (SteamRIP)",
-      "uris": [
-        "https://bzzhr.to/an2jlvvr9vne",
-        "https://gofile.io/d/1SPnrN",
-        "https://fileditchfiles.st/alpha25/ed6d7238ec1ac94b2aa6/RE9-Requiem-SteamRIP.com.rar"
-      ],
-      "uploadDate": "2026-08-12T05:20:14Z",
-      "fileSize": "76.7 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/resident-evil-requiem-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/resident-evil-requiem-free-download",
-        "base": "Resident Evil Requiem",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -42128,24 +42268,6 @@
       }
     },
     {
-      "title": "STAR WARS™ Battlefront™ II (v1.1.8.16162, Build 5433720) (SteamRIP)",
-      "uris": [
-        "https://gofile.io/d/J7lIIf",
-        "https://bzzhr.to/y54pdzcmsh09"
-      ],
-      "uploadDate": "2026-06-07T18:37:32Z",
-      "fileSize": "90.0 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/star-wars-battlefront-ii-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/star-wars-battlefront-ii-free-download",
-        "base": "STAR WARS™ Battlefront™ II",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
       "title": "Espresso Tycoon (SteamRIP)",
       "uris": [
         "https://megadb.net/yganjnmraj05",
@@ -43609,23 +43731,6 @@
       "debug": {
         "page": "https://steamrip.com/no-backup-free-download",
         "base": "NO BACKUP",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "MISERY (Build 23376813) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/kugh5opzeoxh"
-      ],
-      "uploadDate": "2026-05-26T23:44:21Z",
-      "fileSize": "2.4 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/misery-free-download\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/misery-free-download",
-        "base": "MISERY",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -52874,24 +52979,6 @@
       "debug": {
         "page": "https://steamrip.com/gloomwood-free-download-g1",
         "base": "Gloomwood",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Warhammer 40,000: Boltgun (v1.18.41193.510) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/8w8zjudvdfwf",
-        "https://bzzhr.to/bh6idq9j61sv"
-      ],
-      "uploadDate": "2026-01-02T20:58:34Z",
-      "fileSize": "4.5 GB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/warhammer-40000-boltgun-free-download-y1\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/warhammer-40000-boltgun-free-download-y1",
-        "base": "Warhammer 40,000: Boltgun",
         "kind": "main",
         "section": null,
         "notes": [],
@@ -72005,23 +72092,6 @@
       "debug": {
         "page": "https://steamrip.com/athenian-rhapsody-free-download",
         "base": "Athenian Rhapsody",
-        "kind": "main",
-        "section": null,
-        "notes": [],
-        "containers": []
-      }
-    },
-    {
-      "title": "Tiny Rogues (v0.2.5) (SteamRIP)",
-      "uris": [
-        "https://megadb.net/sif6hkxx29sb"
-      ],
-      "uploadDate": "2024-09-04T19:15:01Z",
-      "fileSize": "463 MB",
-      "descriptionHtml": "<a href=\"https://steamrip.com/tiny-rogues-free-download-t1\">Website with instructions for launching the game</a>",
-      "debug": {
-        "page": "https://steamrip.com/tiny-rogues-free-download-t1",
-        "base": "Tiny Rogues",
         "kind": "main",
         "section": null,
         "notes": [],
